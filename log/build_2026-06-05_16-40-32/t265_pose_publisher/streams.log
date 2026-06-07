@@ -1,0 +1,23 @@
+[0.027s] Invoking command in '/home/lac/ros2_ws2/build/t265_pose_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2
+[0.154s] [35m[1mConsolidate compiler generated dependencies of target pose[0m
+[0.187s] [ 50%] [32mBuilding CXX object CMakeFiles/pose.dir/src/pose.cpp.o[0m
+[4.361s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.361s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.362s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.362s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.363s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.363s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.363s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.363s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.363s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.363s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.363s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.364s]                  from [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:2[m[K:
+[4.364s] [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:[m[K In member function ‘[01m[Kvoid PosePublisher::process_pose_data(const rs2::pose_frame&)[m[K’:
+[4.364s] [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:123:29:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf2[m[K’ has not been declared
+[4.364s]   123 |                             [01;31m[Ktf2[m[K::getYaw(odom_msg.pose.pose.orientation));
+[4.364s]       |                             [01;31m[K^~~[m[K
+[5.900s] gmake[2]: *** [CMakeFiles/pose.dir/build.make:76: CMakeFiles/pose.dir/src/pose.cpp.o] Error 1
+[5.900s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pose.dir/all] Error 2
+[5.902s] gmake: *** [Makefile:146: all] Error 2
+[5.903s] Invoked command in '/home/lac/ros2_ws2/build/t265_pose_publisher' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2

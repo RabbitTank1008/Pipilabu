@@ -1,0 +1,4 @@
+Invoking command in '/home/lac/ros2_ws2/build/t265_camera': /usr/bin/cmake /home/lac/ros2_ws2/src/t265_camera -DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/t265_camera
+Invoked command in '/home/lac/ros2_ws2/build/t265_camera' returned '0': /usr/bin/cmake /home/lac/ros2_ws2/src/t265_camera -DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/t265_camera
+Invoking command in '/home/lac/ros2_ws2/build/t265_camera': /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_camera -- -j2 -l2
+Invoked command in '/home/lac/ros2_ws2/build/t265_camera' returned '0': /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_camera -- -j2 -l2

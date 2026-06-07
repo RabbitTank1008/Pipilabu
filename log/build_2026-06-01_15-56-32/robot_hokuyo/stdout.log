@@ -1,0 +1,162 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found rviz_common: 11.2.26 (/opt/ros/humble/share/rviz_common/cmake)
+-- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'
+-- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+-- Found OGRE
+--   static     : OFF
+--   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+--   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+--   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media
+-- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+-- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib
+-- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+-- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE
+-- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+-- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+-- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+-- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+-- Could not find freeimage library
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+-- Found X11: /usr/include   
+-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for remove
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Looking for IceConnectionNumber in ICE
+-- Looking for IceConnectionNumber in ICE - found
+-- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found rviz_default_plugins: 11.2.26 (/opt/ros/humble/share/rviz_default_plugins/cmake)
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/c;/home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/cpp;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/lidar;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/robot;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/ros;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/rviz;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/slam
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/lac/ros2_ws2/build/robot_hokuyo
+[  3%] [34m[1mAutomatic MOC and UIC for target publish_lidar[0m
+[  7%] [34m[1mAutomatic MOC and UIC for target tcp_client[0m
+[  7%] Built target tcp_client_autogen
+[ 10%] [34m[1mAutomatic MOC and UIC for target fake_odom[0m
+[ 10%] Built target publish_lidar_autogen
+[ 14%] [34m[1mAutomatic MOC and UIC for target robot_gui[0m
+[ 14%] Built target fake_odom_autogen
+AutoGen warning: "SRC:/QTApp/robot_gui/ros/ros_manager.h" is empty.
+
+[ 17%] [32mBuilding CXX object CMakeFiles/publish_lidar.dir/publish_lidar_autogen/mocs_compilation.cpp.o[0m
+AutoUic: /home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget1'.
+[ 21%] [32mBuilding CXX object CMakeFiles/publish_lidar.dir/src/publish_lidar.cpp.o[0m
+[ 21%] Built target robot_gui_autogen
+[ 25%] [32mBuilding CXX object CMakeFiles/tcp_client.dir/tcp_client_autogen/mocs_compilation.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/tcp_client.dir/src/tcp_client.cpp.o[0m
+[ 32%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_sensor.c.o[0m
+[ 35%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_utils.c.o[0m
+[ 39%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_connection.c.o[0m
+[ 42%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_serial.c.o[0m
+[ 46%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_tcpclient.c.o[0m
+[ 50%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_ring_buffer.c.o[0m
+[ 53%] [32m[1mLinking CXX executable publish_lidar[0m
+[ 53%] Built target publish_lidar
+[ 57%] [32mBuilding CXX object CMakeFiles/fake_odom.dir/fake_odom_autogen/mocs_compilation.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/fake_odom.dir/src/fake_odom.cpp.o[0m
+[ 64%] [32m[1mLinking CXX executable tcp_client[0m
+[ 64%] Built target tcp_client
+[ 67%] [32m[1mLinking CXX executable fake_odom[0m
+[ 67%] Built target fake_odom
+[ 71%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/robot_gui_autogen/mocs_compilation.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/main.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/mainwindow.cpp.o[0m
+[ 82%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/lidar/lidar_manager.cpp.o[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/robot/robot_manager.cpp.o[0m
+[ 89%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/ros/ros_manager.cpp.o[0m
+[ 92%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/rviz/rviz_manager.cpp.o[0m
+[ 96%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/slam/slam_manager.cpp.o[0m
+[100%] [32m[1mLinking CXX executable robot_gui[0m
+[100%] Built target robot_gui
+-- Install configuration: ""
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/publish_lidar
+-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/publish_lidar" to ""
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/tcp_client
+-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/tcp_client" to ""
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/fake_odom
+-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/fake_odom" to ""
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/robot_gui
+-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/robot_gui" to ""
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/urdf
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/urdf/Final_Assembly2.xacro
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/right_wheel.STL
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/base_link.STL
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/front_caster.STL
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/laser_link.STL
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/left_wheel.STL
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/back_caster.STL
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch/gazebo.launch.py
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch/display.launch.py
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/rviz
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/rviz/display.rviz
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/map.txt
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/nav2_params.yaml
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/mapper_params_online_sync.yaml
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/package_run_dependencies/robot_hokuyo
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/parent_prefix_path/robot_hokuyo
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/ament_prefix_path.sh
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/ament_prefix_path.dsv
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/path.sh
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/path.dsv
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.bash
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.sh
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.zsh
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.dsv
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/package.dsv
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/packages/robot_hokuyo
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/cmake/robot_hokuyoConfig.cmake
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/cmake/robot_hokuyoConfig-version.cmake
+-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/package.xml

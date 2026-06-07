@@ -1,0 +1,4 @@
+Invoking command in '/home/lac/ros2_ws2/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/realsense2_camera_msgs -- -j2 -l2
+Invoked command in '/home/lac/ros2_ws2/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/realsense2_camera_msgs -- -j2 -l2
+Invoking command in '/home/lac/ros2_ws2/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/realsense2_camera_msgs
+Invoked command in '/home/lac/ros2_ws2/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/realsense2_camera_msgs

@@ -1,0 +1,59 @@
+[0.053s] Invoking command in '/home/lac/ros2_ws2/build/robot_hokuyo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/robot_hokuyo -- -j2 -l2
+[0.412s] [  3%] [34m[1mAutomatic MOC and UIC for target publish_lidar[0m
+[0.513s] [  3%] Built target publish_lidar_autogen
+[0.601s] [  7%] [34m[1mAutomatic MOC and UIC for target tcp_client[0m
+[0.716s] [  7%] Built target tcp_client_autogen
+[0.890s] [ 10%] [34m[1mAutomatic MOC and UIC for target fake_odom[0m
+[1.042s] [ 10%] Built target fake_odom_autogen
+[1.149s] [ 14%] [34m[1mAutomatic MOC and UIC for target robot_gui[0m
+[1.346s] [ 14%] Built target robot_gui_autogen
+[1.547s] [ 46%] Built target publish_lidar
+[1.732s] [ 57%] Built target tcp_client
+[1.892s] [ 67%] Built target fake_odom
+[2.064s] [100%] Built target robot_gui
+[2.174s] Invoked command in '/home/lac/ros2_ws2/build/robot_hokuyo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/robot_hokuyo -- -j2 -l2
+[2.179s] Invoking command in '/home/lac/ros2_ws2/build/robot_hokuyo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/robot_hokuyo
+[2.225s] -- Install configuration: ""
+[2.226s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/publish_lidar
+[2.232s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/tcp_client
+[2.237s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/fake_odom
+[2.237s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/robot_gui
+[2.237s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/load_map.py
+[2.237s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/a_star.py
+[2.237s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/AStar_Navigation.py
+[2.237s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/urdf
+[2.237s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/urdf/Final_Assembly2.xacro
+[2.240s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes
+[2.241s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/right_wheel.STL
+[2.241s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/base_link.STL
+[2.241s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/front_caster.STL
+[2.241s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/laser_link.STL
+[2.241s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/left_wheel.STL
+[2.241s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/back_caster.STL
+[2.242s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch
+[2.242s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch/gazebo.launch.py
+[2.242s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch/display.launch.py
+[2.242s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/rviz
+[2.242s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/rviz/display.rviz
+[2.242s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps
+[2.242s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/my_map_save.pgm
+[2.242s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/config_map
+[2.242s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/config_map/test.txt
+[2.247s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/my_map_serial.data
+[2.256s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/my_map_save.yaml
+[2.256s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/package_run_dependencies/robot_hokuyo
+[2.256s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/parent_prefix_path/robot_hokuyo
+[2.256s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/ament_prefix_path.sh
+[2.256s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/ament_prefix_path.dsv
+[2.259s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/path.sh
+[2.260s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/path.dsv
+[2.260s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.bash
+[2.260s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.sh
+[2.260s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.zsh
+[2.268s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.dsv
+[2.268s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/package.dsv
+[2.268s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/packages/robot_hokuyo
+[2.268s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/cmake/robot_hokuyoConfig.cmake
+[2.268s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/cmake/robot_hokuyoConfig-version.cmake
+[2.268s] -- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/package.xml
+[2.268s] Invoked command in '/home/lac/ros2_ws2/build/robot_hokuyo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/robot_hokuyo

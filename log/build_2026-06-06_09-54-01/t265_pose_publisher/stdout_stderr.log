@@ -1,0 +1,21 @@
+[35m[1mConsolidate compiler generated dependencies of target pose[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/pose.dir/src/pose.cpp.o[0m
+[01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:[m[K In member function ‘[01m[Kvoid PoseTfPublisher::loop()[m[K’:
+[01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:46:52:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krs2::pipeline::poll_for_frames()[m[K’
+   46 |                 auto frames = [01;31m[Kpipe_.poll_for_frames()[m[K;  // non‑blocking
+      |                               [01;31m[K~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/usr/local/include/librealsense2/rs.hpp:15[m[K,
+                 from [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:1[m[K:
+[01m[K/usr/local/include/librealsense2/hpp/rs_pipeline.hpp:533:14:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool rs2::pipeline::poll_for_frames(rs2::frameset*) const[m[K’
+  533 |         bool [01;36m[Kpoll_for_frames[m[K(frameset* f) const
+      |              [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/usr/local/include/librealsense2/hpp/rs_pipeline.hpp:533:14:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:48:54:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+   48 |                     auto pose = pf.as<rs2::pose_frame[01;31m[K>[m[K().get_pose_data();
+      |                                                      [01;31m[K^[m[K
+[01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:48:56:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+   48 |                     auto pose = pf.as<rs2::pose_frame>([01;31m[K)[m[K.get_pose_data();
+      |                                                        [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/pose.dir/build.make:76: CMakeFiles/pose.dir/src/pose.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pose.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

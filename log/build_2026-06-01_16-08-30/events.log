@@ -1,0 +1,1233 @@
+[0.000000] (-) TimerEvent: {}
+[0.001587] (-) JobUnselected: {'identifier': 'realsense2_camera'}
+[0.001795] (-) JobUnselected: {'identifier': 'realsense2_camera_msgs'}
+[0.001865] (-) JobUnselected: {'identifier': 'realsense2_description'}
+[0.001915] (robot_hokuyo) JobQueued: {'identifier': 'robot_hokuyo', 'dependencies': OrderedDict()}
+[0.001971] (robot_hokuyo) JobStarted: {'identifier': 'robot_hokuyo'}
+[0.018929] (robot_hokuyo) JobProgress: {'identifier': 'robot_hokuyo', 'progress': 'cmake'}
+[0.020061] (robot_hokuyo) JobProgress: {'identifier': 'robot_hokuyo', 'progress': 'build'}
+[0.021841] (robot_hokuyo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lac/ros2_ws2/build/robot_hokuyo', '--', '-j2', '-l2'], 'cwd': '/home/lac/ros2_ws2/build/robot_hokuyo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac/ros2_ws2/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1139'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=3742d5a92e400c4720080bda6a1d35aa'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1139,unix/lac-virtual-machine:/tmp/.ICE-unix/1139'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/442e76b5_7f30_42bc_bd05_a277c559257a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.QVM4P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.175'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/robot_hokuyo'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=3742d5a92e400c4720080bda6a1d35aa'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100668] (-) TimerEvent: {}
+[0.104613] (robot_hokuyo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.201490] (-) TimerEvent: {}
+[0.304713] (-) TimerEvent: {}
+[0.405473] (-) TimerEvent: {}
+[0.440655] (robot_hokuyo) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.490619] (robot_hokuyo) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.494585] (robot_hokuyo) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.506015] (-) TimerEvent: {}
+[0.509966] (robot_hokuyo) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.525848] (robot_hokuyo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.557059] (robot_hokuyo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.606583] (-) TimerEvent: {}
+[0.631983] (robot_hokuyo) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.635039] (robot_hokuyo) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.678593] (robot_hokuyo) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.706939] (-) TimerEvent: {}
+[0.788255] (robot_hokuyo) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.807556] (-) TimerEvent: {}
+[0.893682] (robot_hokuyo) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.908648] (-) TimerEvent: {}
+[0.933354] (robot_hokuyo) StdoutLine: {'line': b'-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)\n'}
+[0.940522] (robot_hokuyo) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[1.009860] (-) TimerEvent: {}
+[1.103784] (robot_hokuyo) StdoutLine: {'line': b'-- Found rviz_common: 11.2.26 (/opt/ros/humble/share/rviz_common/cmake)\n'}
+[1.111019] (-) TimerEvent: {}
+[1.112556] (robot_hokuyo) StdoutLine: {'line': b"-- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'\n"}
+[1.117190] (robot_hokuyo) StdoutLine: {'line': b"-- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'\n"}
+[1.118874] (robot_hokuyo) StdoutLine: {'line': b'-- Found OGRE\n'}
+[1.119038] (robot_hokuyo) StdoutLine: {'line': b'--   static     : OFF\n'}
+[1.119116] (robot_hokuyo) StdoutLine: {'line': b'--   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume\n'}
+[1.119184] (robot_hokuyo) StdoutLine: {'line': b'--   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI\n'}
+[1.119513] (robot_hokuyo) StdoutLine: {'line': b'--   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media\n'}
+[1.119719] (robot_hokuyo) StdoutLine: {'line': b'-- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain\n'}
+[1.119810] (robot_hokuyo) StdoutLine: {'line': b'-- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib\n'}
+[1.119975] (robot_hokuyo) StdoutLine: {'line': b'-- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI\n'}
+[1.120131] (robot_hokuyo) StdoutLine: {'line': b'-- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE\n'}
+[1.120202] (robot_hokuyo) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so\n'}
+[1.120293] (robot_hokuyo) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so\n'}
+[1.120980] (robot_hokuyo) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so\n'}
+[1.121191] (robot_hokuyo) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so\n'}
+[1.129896] (robot_hokuyo) StdoutLine: {'line': b'-- Could not find freeimage library\n'}
+[1.211387] (-) TimerEvent: {}
+[1.267952] (robot_hokuyo) StdoutLine: {'line': b'-- library: /usr/lib/x86_64-linux-gnu/libcurl.so\n'}
+[1.312155] (-) TimerEvent: {}
+[1.316933] (robot_hokuyo) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.336927] (robot_hokuyo) StdoutLine: {'line': b'-- Found rviz_default_plugins: 11.2.26 (/opt/ros/humble/share/rviz_default_plugins/cmake)\n'}
+[1.412366] (-) TimerEvent: {}
+[1.513332] (-) TimerEvent: {}
+[1.575786] (robot_hokuyo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.613773] (-) TimerEvent: {}
+[1.714510] (-) TimerEvent: {}
+[1.768327] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.771903] (robot_hokuyo) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/c;/home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/cpp;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/lidar;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/robot;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/ros;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/rviz;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/slam\n'}
+[1.772207] (robot_hokuyo) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.776645] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.789580] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.794102] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.815454] (-) TimerEvent: {}
+[1.824702] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.825019] (robot_hokuyo) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.828249] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.829392] (robot_hokuyo) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.916372] (-) TimerEvent: {}
+[2.008158] (robot_hokuyo) StdoutLine: {'line': b'-- Generating done\n'}
+[2.017671] (-) TimerEvent: {}
+[2.053820] (robot_hokuyo) StdoutLine: {'line': b'-- Build files have been written to: /home/lac/ros2_ws2/build/robot_hokuyo\n'}
+[2.117965] (-) TimerEvent: {}
+[2.187336] (robot_hokuyo) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target tcp_client\x1b[0m\n'}
+[2.202607] (robot_hokuyo) StdoutLine: {'line': b'[  7%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target publish_lidar\x1b[0m\n'}
+[2.218667] (-) TimerEvent: {}
+[2.242933] (robot_hokuyo) StdoutLine: {'line': b'[  7%] Built target tcp_client_autogen\n'}
+[2.266369] (robot_hokuyo) StdoutLine: {'line': b'[  7%] Built target publish_lidar_autogen\n'}
+[2.302758] (robot_hokuyo) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target fake_odom\x1b[0m\n'}
+[2.318276] (robot_hokuyo) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target robot_gui\x1b[0m\n'}
+[2.318578] (-) TimerEvent: {}
+[2.350088] (robot_hokuyo) StdoutLine: {'line': b'AutoGen warning: "SRC:/QTApp/robot_gui/ros/ros_manager.h" is empty.\n'}
+[2.350517] (robot_hokuyo) StdoutLine: {'line': b'\n'}
+[2.361188] (robot_hokuyo) StdoutLine: {'line': b'[ 14%] Built target fake_odom_autogen\n'}
+[2.389384] (robot_hokuyo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target publish_lidar\x1b[0m\n'}
+[2.421309] (-) TimerEvent: {}
+[2.430671] (robot_hokuyo) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/publish_lidar.dir/src/publish_lidar.cpp.o\x1b[0m\n'}
+[2.521686] (-) TimerEvent: {}
+[2.624372] (-) TimerEvent: {}
+[2.733473] (-) TimerEvent: {}
+[2.836865] (-) TimerEvent: {}
+[2.937680] (-) TimerEvent: {}
+[3.042136] (-) TimerEvent: {}
+[3.143964] (-) TimerEvent: {}
+[3.244937] (-) TimerEvent: {}
+[3.347950] (-) TimerEvent: {}
+[3.448796] (-) TimerEvent: {}
+[3.549570] (-) TimerEvent: {}
+[3.650812] (-) TimerEvent: {}
+[3.752774] (-) TimerEvent: {}
+[3.854725] (-) TimerEvent: {}
+[3.955259] (-) TimerEvent: {}
+[4.057785] (-) TimerEvent: {}
+[4.161657] (-) TimerEvent: {}
+[4.263863] (-) TimerEvent: {}
+[4.364827] (-) TimerEvent: {}
+[4.466331] (-) TimerEvent: {}
+[4.568874] (-) TimerEvent: {}
+[4.670695] (-) TimerEvent: {}
+[4.771721] (-) TimerEvent: {}
+[4.874997] (-) TimerEvent: {}
+[4.978135] (-) TimerEvent: {}
+[5.080742] (-) TimerEvent: {}
+[5.182881] (-) TimerEvent: {}
+[5.283758] (robot_hokuyo) StdoutLine: {'line': b"AutoUic: /home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget1'.\n"}
+[5.284006] (-) TimerEvent: {}
+[5.384759] (-) TimerEvent: {}
+[5.487856] (-) TimerEvent: {}
+[5.588804] (-) TimerEvent: {}
+[5.635908] (robot_hokuyo) StdoutLine: {'line': b'[ 17%] Built target robot_gui_autogen\n'}
+[5.668759] (robot_hokuyo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tcp_client\x1b[0m\n'}
+[5.691199] (-) TimerEvent: {}
+[5.723722] (robot_hokuyo) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/tcp_client.dir/src/tcp_client.cpp.o\x1b[0m\n'}
+[5.791998] (-) TimerEvent: {}
+[5.894534] (-) TimerEvent: {}
+[5.995868] (-) TimerEvent: {}
+[6.101548] (-) TimerEvent: {}
+[6.202937] (-) TimerEvent: {}
+[6.304495] (-) TimerEvent: {}
+[6.405571] (-) TimerEvent: {}
+[6.507213] (-) TimerEvent: {}
+[6.608182] (-) TimerEvent: {}
+[6.710796] (-) TimerEvent: {}
+[6.812978] (-) TimerEvent: {}
+[6.913481] (-) TimerEvent: {}
+[7.016798] (-) TimerEvent: {}
+[7.119724] (-) TimerEvent: {}
+[7.223397] (-) TimerEvent: {}
+[7.324581] (-) TimerEvent: {}
+[7.429421] (-) TimerEvent: {}
+[7.533523] (-) TimerEvent: {}
+[7.636690] (-) TimerEvent: {}
+[7.737697] (-) TimerEvent: {}
+[7.838388] (-) TimerEvent: {}
+[7.953636] (-) TimerEvent: {}
+[8.054397] (-) TimerEvent: {}
+[8.154989] (-) TimerEvent: {}
+[8.256068] (-) TimerEvent: {}
+[8.359493] (-) TimerEvent: {}
+[8.460125] (-) TimerEvent: {}
+[8.560897] (-) TimerEvent: {}
+[8.661853] (-) TimerEvent: {}
+[8.763055] (-) TimerEvent: {}
+[8.866317] (-) TimerEvent: {}
+[8.966889] (-) TimerEvent: {}
+[9.067459] (-) TimerEvent: {}
+[9.168154] (-) TimerEvent: {}
+[9.268856] (-) TimerEvent: {}
+[9.371711] (-) TimerEvent: {}
+[9.472863] (-) TimerEvent: {}
+[9.574700] (-) TimerEvent: {}
+[9.676652] (-) TimerEvent: {}
+[9.778695] (-) TimerEvent: {}
+[9.879438] (-) TimerEvent: {}
+[9.980948] (-) TimerEvent: {}
+[10.083412] (-) TimerEvent: {}
+[10.185873] (-) TimerEvent: {}
+[10.288841] (-) TimerEvent: {}
+[10.390209] (-) TimerEvent: {}
+[10.492593] (-) TimerEvent: {}
+[10.593476] (-) TimerEvent: {}
+[10.694028] (-) TimerEvent: {}
+[10.794881] (-) TimerEvent: {}
+[10.897836] (-) TimerEvent: {}
+[10.998988] (-) TimerEvent: {}
+[11.099622] (-) TimerEvent: {}
+[11.204182] (-) TimerEvent: {}
+[11.306576] (-) TimerEvent: {}
+[11.409174] (-) TimerEvent: {}
+[11.510067] (-) TimerEvent: {}
+[11.615628] (-) TimerEvent: {}
+[11.716161] (-) TimerEvent: {}
+[11.816819] (-) TimerEvent: {}
+[11.917498] (-) TimerEvent: {}
+[12.018936] (-) TimerEvent: {}
+[12.121089] (-) TimerEvent: {}
+[12.221900] (-) TimerEvent: {}
+[12.322937] (-) TimerEvent: {}
+[12.426504] (-) TimerEvent: {}
+[12.527947] (-) TimerEvent: {}
+[12.629080] (-) TimerEvent: {}
+[12.732362] (-) TimerEvent: {}
+[12.834657] (-) TimerEvent: {}
+[12.935255] (-) TimerEvent: {}
+[13.037805] (-) TimerEvent: {}
+[13.138687] (-) TimerEvent: {}
+[13.239468] (-) TimerEvent: {}
+[13.341813] (-) TimerEvent: {}
+[13.443008] (-) TimerEvent: {}
+[13.544782] (-) TimerEvent: {}
+[13.645566] (-) TimerEvent: {}
+[13.748578] (-) TimerEvent: {}
+[13.852025] (-) TimerEvent: {}
+[13.955511] (-) TimerEvent: {}
+[14.056641] (-) TimerEvent: {}
+[14.157453] (-) TimerEvent: {}
+[14.258567] (-) TimerEvent: {}
+[14.364881] (-) TimerEvent: {}
+[14.466283] (-) TimerEvent: {}
+[14.566776] (-) TimerEvent: {}
+[14.581311] (robot_hokuyo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lac/ros2_ws2/src/robot_hokuyo/src/publish_lidar.cpp:22:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid print_data(urg_t*, long int*, int, long int)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[14.581904] (robot_hokuyo) StderrLine: {'line': b'   22 | static void \x1b[01;35m\x1b[Kprint_data\x1b[m\x1b[K(urg_t *urg, long data[], int data_n, long time_stamp)\n'}
+[14.582086] (robot_hokuyo) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[14.672294] (-) TimerEvent: {}
+[14.775029] (-) TimerEvent: {}
+[14.877467] (-) TimerEvent: {}
+[14.979558] (-) TimerEvent: {}
+[15.082782] (-) TimerEvent: {}
+[15.183592] (-) TimerEvent: {}
+[15.284449] (-) TimerEvent: {}
+[15.386873] (-) TimerEvent: {}
+[15.490229] (-) TimerEvent: {}
+[15.592815] (-) TimerEvent: {}
+[15.695683] (-) TimerEvent: {}
+[15.797366] (-) TimerEvent: {}
+[15.898631] (-) TimerEvent: {}
+[16.001165] (-) TimerEvent: {}
+[16.102600] (-) TimerEvent: {}
+[16.205641] (-) TimerEvent: {}
+[16.307388] (-) TimerEvent: {}
+[16.408447] (-) TimerEvent: {}
+[16.510756] (-) TimerEvent: {}
+[16.612705] (-) TimerEvent: {}
+[16.713279] (-) TimerEvent: {}
+[16.813890] (-) TimerEvent: {}
+[16.915496] (-) TimerEvent: {}
+[17.018169] (-) TimerEvent: {}
+[17.118727] (-) TimerEvent: {}
+[17.219296] (-) TimerEvent: {}
+[17.320063] (-) TimerEvent: {}
+[17.423731] (-) TimerEvent: {}
+[17.524357] (-) TimerEvent: {}
+[17.625987] (-) TimerEvent: {}
+[17.726977] (-) TimerEvent: {}
+[17.829123] (-) TimerEvent: {}
+[17.944462] (-) TimerEvent: {}
+[18.049785] (-) TimerEvent: {}
+[18.153183] (-) TimerEvent: {}
+[18.254381] (-) TimerEvent: {}
+[18.354964] (-) TimerEvent: {}
+[18.456142] (-) TimerEvent: {}
+[18.514864] (robot_hokuyo) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_sensor.c.o\x1b[0m\n'}
+[18.557081] (-) TimerEvent: {}
+[18.660096] (-) TimerEvent: {}
+[18.681208] (robot_hokuyo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/c/urg_sensor.c:1349:8:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktype qualifiers ignored on function return type [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers\x07-Wignored-qualifiers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[18.681709] (robot_hokuyo) StderrLine: {'line': b' 1349 | static \x1b[01;35m\x1b[Kconst\x1b[m\x1b[K int receive_II_command_response(urg_t *urg,\n'}
+[18.682064] (robot_hokuyo) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[18.762707] (-) TimerEvent: {}
+[18.860326] (robot_hokuyo) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_utils.c.o\x1b[0m\n'}
+[18.863127] (-) TimerEvent: {}
+[18.977607] (-) TimerEvent: {}
+[19.080840] (-) TimerEvent: {}
+[19.102043] (robot_hokuyo) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_connection.c.o\x1b[0m\n'}
+[19.183092] (-) TimerEvent: {}
+[19.287589] (-) TimerEvent: {}
+[19.319038] (robot_hokuyo) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_serial.c.o\x1b[0m\n'}
+[19.393696] (-) TimerEvent: {}
+[19.500355] (-) TimerEvent: {}
+[19.537015] (robot_hokuyo) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_tcpclient.c.o\x1b[0m\n'}
+[19.600644] (-) TimerEvent: {}
+[19.701010] (-) TimerEvent: {}
+[19.721620] (robot_hokuyo) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_ring_buffer.c.o\x1b[0m\n'}
+[19.799010] (robot_hokuyo) StdoutLine: {'line': b'[ 46%] \x1b[32m\x1b[1mLinking CXX executable publish_lidar\x1b[0m\n'}
+[19.801458] (-) TimerEvent: {}
+[19.904416] (-) TimerEvent: {}
+[20.005102] (-) TimerEvent: {}
+[20.106293] (-) TimerEvent: {}
+[20.210070] (-) TimerEvent: {}
+[20.310816] (-) TimerEvent: {}
+[20.416219] (-) TimerEvent: {}
+[20.521900] (-) TimerEvent: {}
+[20.623131] (-) TimerEvent: {}
+[20.640868] (robot_hokuyo) StdoutLine: {'line': b'[ 50%] Built target publish_lidar\n'}
+[20.682932] (robot_hokuyo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fake_odom\x1b[0m\n'}
+[20.723431] (-) TimerEvent: {}
+[20.726406] (robot_hokuyo) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/fake_odom.dir/src/fake_odom.cpp.o\x1b[0m\n'}
+[20.824091] (-) TimerEvent: {}
+[20.926127] (-) TimerEvent: {}
+[21.029481] (-) TimerEvent: {}
+[21.130665] (-) TimerEvent: {}
+[21.233506] (-) TimerEvent: {}
+[21.334772] (-) TimerEvent: {}
+[21.436800] (-) TimerEvent: {}
+[21.537390] (-) TimerEvent: {}
+[21.638037] (-) TimerEvent: {}
+[21.740506] (-) TimerEvent: {}
+[21.841316] (-) TimerEvent: {}
+[21.944545] (-) TimerEvent: {}
+[22.092289] (-) TimerEvent: {}
+[22.194675] (-) TimerEvent: {}
+[22.304839] (-) TimerEvent: {}
+[22.408031] (-) TimerEvent: {}
+[22.512615] (-) TimerEvent: {}
+[22.615230] (-) TimerEvent: {}
+[22.715900] (-) TimerEvent: {}
+[22.816972] (-) TimerEvent: {}
+[22.917774] (-) TimerEvent: {}
+[23.023693] (-) TimerEvent: {}
+[23.125191] (-) TimerEvent: {}
+[23.227171] (-) TimerEvent: {}
+[23.330779] (-) TimerEvent: {}
+[23.433278] (-) TimerEvent: {}
+[23.534103] (-) TimerEvent: {}
+[23.634905] (-) TimerEvent: {}
+[23.736499] (-) TimerEvent: {}
+[23.838251] (-) TimerEvent: {}
+[23.945560] (-) TimerEvent: {}
+[24.049038] (-) TimerEvent: {}
+[24.151266] (-) TimerEvent: {}
+[24.252525] (-) TimerEvent: {}
+[24.353344] (-) TimerEvent: {}
+[24.454817] (-) TimerEvent: {}
+[24.557930] (-) TimerEvent: {}
+[24.595370] (robot_hokuyo) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX executable tcp_client\x1b[0m\n'}
+[24.658111] (-) TimerEvent: {}
+[24.761196] (-) TimerEvent: {}
+[24.864192] (-) TimerEvent: {}
+[24.966986] (-) TimerEvent: {}
+[25.067958] (-) TimerEvent: {}
+[25.170129] (-) TimerEvent: {}
+[25.272860] (-) TimerEvent: {}
+[25.374069] (-) TimerEvent: {}
+[25.478801] (-) TimerEvent: {}
+[25.558699] (robot_hokuyo) StdoutLine: {'line': b'[ 60%] Built target tcp_client\n'}
+[25.579532] (-) TimerEvent: {}
+[25.593597] (robot_hokuyo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target robot_gui\x1b[0m\n'}
+[25.680017] (-) TimerEvent: {}
+[25.688948] (robot_hokuyo) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/robot_gui_autogen/mocs_compilation.cpp.o\x1b[0m\n'}
+[25.780355] (-) TimerEvent: {}
+[25.882299] (-) TimerEvent: {}
+[25.986016] (-) TimerEvent: {}
+[26.090272] (-) TimerEvent: {}
+[26.191270] (-) TimerEvent: {}
+[26.294663] (-) TimerEvent: {}
+[26.395277] (-) TimerEvent: {}
+[26.496065] (-) TimerEvent: {}
+[26.596508] (-) TimerEvent: {}
+[26.699588] (-) TimerEvent: {}
+[26.800492] (-) TimerEvent: {}
+[26.900847] (-) TimerEvent: {}
+[27.003058] (-) TimerEvent: {}
+[27.103581] (-) TimerEvent: {}
+[27.206268] (-) TimerEvent: {}
+[27.313454] (-) TimerEvent: {}
+[27.418695] (-) TimerEvent: {}
+[27.519595] (-) TimerEvent: {}
+[27.621086] (-) TimerEvent: {}
+[27.724584] (-) TimerEvent: {}
+[27.826669] (-) TimerEvent: {}
+[27.928576] (-) TimerEvent: {}
+[28.031352] (-) TimerEvent: {}
+[28.133367] (-) TimerEvent: {}
+[28.236894] (-) TimerEvent: {}
+[28.339348] (-) TimerEvent: {}
+[28.439848] (-) TimerEvent: {}
+[28.542459] (-) TimerEvent: {}
+[28.643939] (-) TimerEvent: {}
+[28.749508] (-) TimerEvent: {}
+[28.853298] (-) TimerEvent: {}
+[28.954258] (-) TimerEvent: {}
+[29.054901] (-) TimerEvent: {}
+[29.155781] (-) TimerEvent: {}
+[29.260209] (-) TimerEvent: {}
+[29.369642] (-) TimerEvent: {}
+[29.473296] (-) TimerEvent: {}
+[29.574223] (-) TimerEvent: {}
+[29.676215] (-) TimerEvent: {}
+[29.779115] (-) TimerEvent: {}
+[29.885007] (-) TimerEvent: {}
+[29.985860] (-) TimerEvent: {}
+[30.087526] (-) TimerEvent: {}
+[30.190289] (-) TimerEvent: {}
+[30.292122] (-) TimerEvent: {}
+[30.393159] (-) TimerEvent: {}
+[30.495837] (-) TimerEvent: {}
+[30.596681] (-) TimerEvent: {}
+[30.697417] (-) TimerEvent: {}
+[30.802097] (-) TimerEvent: {}
+[30.926347] (-) TimerEvent: {}
+[31.027642] (-) TimerEvent: {}
+[31.132588] (-) TimerEvent: {}
+[31.233369] (-) TimerEvent: {}
+[31.334702] (-) TimerEvent: {}
+[31.436911] (-) TimerEvent: {}
+[31.537467] (-) TimerEvent: {}
+[31.641873] (-) TimerEvent: {}
+[31.745664] (-) TimerEvent: {}
+[31.846592] (-) TimerEvent: {}
+[31.949504] (-) TimerEvent: {}
+[32.050777] (-) TimerEvent: {}
+[32.155076] (-) TimerEvent: {}
+[32.256207] (-) TimerEvent: {}
+[32.356892] (-) TimerEvent: {}
+[32.459829] (-) TimerEvent: {}
+[32.562266] (-) TimerEvent: {}
+[32.663096] (-) TimerEvent: {}
+[32.763579] (-) TimerEvent: {}
+[32.864449] (-) TimerEvent: {}
+[32.968033] (-) TimerEvent: {}
+[33.069140] (-) TimerEvent: {}
+[33.169840] (-) TimerEvent: {}
+[33.274222] (-) TimerEvent: {}
+[33.375959] (-) TimerEvent: {}
+[33.476812] (-) TimerEvent: {}
+[33.578119] (-) TimerEvent: {}
+[33.687257] (-) TimerEvent: {}
+[33.788876] (-) TimerEvent: {}
+[33.893894] (-) TimerEvent: {}
+[33.999812] (-) TimerEvent: {}
+[34.102072] (-) TimerEvent: {}
+[34.249226] (-) TimerEvent: {}
+[34.522730] (-) TimerEvent: {}
+[34.627762] (-) TimerEvent: {}
+[34.728897] (-) TimerEvent: {}
+[34.833312] (-) TimerEvent: {}
+[34.935294] (-) TimerEvent: {}
+[35.039704] (-) TimerEvent: {}
+[35.147762] (-) TimerEvent: {}
+[35.250066] (-) TimerEvent: {}
+[35.354650] (-) TimerEvent: {}
+[35.458018] (-) TimerEvent: {}
+[35.559154] (-) TimerEvent: {}
+[35.660615] (-) TimerEvent: {}
+[35.763464] (-) TimerEvent: {}
+[35.864539] (-) TimerEvent: {}
+[35.973990] (-) TimerEvent: {}
+[36.075157] (-) TimerEvent: {}
+[36.177781] (-) TimerEvent: {}
+[36.280505] (-) TimerEvent: {}
+[36.381039] (-) TimerEvent: {}
+[36.481721] (-) TimerEvent: {}
+[36.582989] (-) TimerEvent: {}
+[36.685567] (-) TimerEvent: {}
+[36.787369] (-) TimerEvent: {}
+[36.890135] (-) TimerEvent: {}
+[36.990642] (-) TimerEvent: {}
+[37.091426] (-) TimerEvent: {}
+[37.193932] (-) TimerEvent: {}
+[37.297038] (-) TimerEvent: {}
+[37.398509] (-) TimerEvent: {}
+[37.501222] (-) TimerEvent: {}
+[37.602476] (-) TimerEvent: {}
+[37.706389] (-) TimerEvent: {}
+[37.809761] (-) TimerEvent: {}
+[37.975807] (-) TimerEvent: {}
+[38.077772] (-) TimerEvent: {}
+[38.179072] (-) TimerEvent: {}
+[38.282222] (-) TimerEvent: {}
+[38.383499] (-) TimerEvent: {}
+[38.484555] (-) TimerEvent: {}
+[38.588365] (-) TimerEvent: {}
+[38.689170] (-) TimerEvent: {}
+[38.792052] (-) TimerEvent: {}
+[38.893151] (-) TimerEvent: {}
+[38.994020] (-) TimerEvent: {}
+[39.095818] (-) TimerEvent: {}
+[39.196527] (-) TimerEvent: {}
+[39.298686] (-) TimerEvent: {}
+[39.399794] (-) TimerEvent: {}
+[39.503847] (-) TimerEvent: {}
+[39.605926] (-) TimerEvent: {}
+[39.706797] (-) TimerEvent: {}
+[39.808280] (-) TimerEvent: {}
+[39.924811] (-) TimerEvent: {}
+[40.027036] (-) TimerEvent: {}
+[40.127555] (-) TimerEvent: {}
+[40.228579] (-) TimerEvent: {}
+[40.330176] (-) TimerEvent: {}
+[40.430670] (-) TimerEvent: {}
+[40.534800] (-) TimerEvent: {}
+[40.635937] (-) TimerEvent: {}
+[40.739487] (-) TimerEvent: {}
+[40.841466] (-) TimerEvent: {}
+[40.942991] (-) TimerEvent: {}
+[41.045400] (-) TimerEvent: {}
+[41.146095] (-) TimerEvent: {}
+[41.248561] (-) TimerEvent: {}
+[41.349700] (-) TimerEvent: {}
+[41.450229] (-) TimerEvent: {}
+[41.554371] (-) TimerEvent: {}
+[41.655117] (-) TimerEvent: {}
+[41.760602] (-) TimerEvent: {}
+[41.861549] (-) TimerEvent: {}
+[41.962383] (-) TimerEvent: {}
+[42.064543] (-) TimerEvent: {}
+[42.168263] (-) TimerEvent: {}
+[42.271590] (-) TimerEvent: {}
+[42.373472] (-) TimerEvent: {}
+[42.477752] (-) TimerEvent: {}
+[42.578520] (-) TimerEvent: {}
+[42.679935] (-) TimerEvent: {}
+[42.784240] (-) TimerEvent: {}
+[42.885713] (-) TimerEvent: {}
+[42.994359] (-) TimerEvent: {}
+[43.098665] (-) TimerEvent: {}
+[43.201373] (-) TimerEvent: {}
+[43.302011] (-) TimerEvent: {}
+[43.402650] (-) TimerEvent: {}
+[43.503764] (-) TimerEvent: {}
+[43.606985] (-) TimerEvent: {}
+[43.707664] (-) TimerEvent: {}
+[43.709009] (robot_hokuyo) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/main.cpp.o\x1b[0m\n'}
+[43.807893] (-) TimerEvent: {}
+[43.920962] (-) TimerEvent: {}
+[44.024917] (-) TimerEvent: {}
+[44.125857] (-) TimerEvent: {}
+[44.229157] (-) TimerEvent: {}
+[44.329967] (-) TimerEvent: {}
+[44.430672] (-) TimerEvent: {}
+[44.531528] (-) TimerEvent: {}
+[44.638419] (-) TimerEvent: {}
+[44.740506] (-) TimerEvent: {}
+[44.842372] (-) TimerEvent: {}
+[44.943393] (-) TimerEvent: {}
+[45.045894] (-) TimerEvent: {}
+[45.146896] (-) TimerEvent: {}
+[45.250106] (-) TimerEvent: {}
+[45.351085] (-) TimerEvent: {}
+[45.453708] (-) TimerEvent: {}
+[45.556934] (-) TimerEvent: {}
+[45.657825] (-) TimerEvent: {}
+[45.758719] (-) TimerEvent: {}
+[45.859509] (-) TimerEvent: {}
+[45.959984] (-) TimerEvent: {}
+[46.065104] (-) TimerEvent: {}
+[46.167765] (-) TimerEvent: {}
+[46.268753] (-) TimerEvent: {}
+[46.369849] (-) TimerEvent: {}
+[46.481971] (-) TimerEvent: {}
+[46.584021] (-) TimerEvent: {}
+[46.686798] (-) TimerEvent: {}
+[46.787531] (-) TimerEvent: {}
+[46.888987] (-) TimerEvent: {}
+[46.989953] (-) TimerEvent: {}
+[47.098109] (-) TimerEvent: {}
+[47.200668] (-) TimerEvent: {}
+[47.301845] (-) TimerEvent: {}
+[47.404645] (-) TimerEvent: {}
+[47.508394] (-) TimerEvent: {}
+[47.609493] (-) TimerEvent: {}
+[47.711409] (-) TimerEvent: {}
+[47.814425] (-) TimerEvent: {}
+[47.919087] (-) TimerEvent: {}
+[48.019812] (-) TimerEvent: {}
+[48.120460] (-) TimerEvent: {}
+[48.223320] (-) TimerEvent: {}
+[48.324192] (-) TimerEvent: {}
+[48.425023] (-) TimerEvent: {}
+[48.526281] (-) TimerEvent: {}
+[48.629877] (-) TimerEvent: {}
+[48.730717] (-) TimerEvent: {}
+[48.831500] (-) TimerEvent: {}
+[48.934299] (-) TimerEvent: {}
+[49.035748] (-) TimerEvent: {}
+[49.137133] (-) TimerEvent: {}
+[49.238108] (-) TimerEvent: {}
+[49.343140] (-) TimerEvent: {}
+[49.443964] (-) TimerEvent: {}
+[49.544618] (-) TimerEvent: {}
+[49.647322] (-) TimerEvent: {}
+[49.748402] (-) TimerEvent: {}
+[49.849579] (-) TimerEvent: {}
+[49.951005] (-) TimerEvent: {}
+[50.053752] (-) TimerEvent: {}
+[50.154577] (-) TimerEvent: {}
+[50.255464] (-) TimerEvent: {}
+[50.357814] (-) TimerEvent: {}
+[50.460497] (-) TimerEvent: {}
+[50.561347] (-) TimerEvent: {}
+[50.662192] (-) TimerEvent: {}
+[50.763042] (-) TimerEvent: {}
+[50.863590] (-) TimerEvent: {}
+[50.967844] (-) TimerEvent: {}
+[51.073184] (-) TimerEvent: {}
+[51.175679] (-) TimerEvent: {}
+[51.276401] (-) TimerEvent: {}
+[51.379847] (-) TimerEvent: {}
+[51.481827] (-) TimerEvent: {}
+[51.585065] (-) TimerEvent: {}
+[51.686116] (-) TimerEvent: {}
+[51.788792] (-) TimerEvent: {}
+[51.889627] (-) TimerEvent: {}
+[51.990036] (-) TimerEvent: {}
+[52.096823] (-) TimerEvent: {}
+[52.199359] (-) TimerEvent: {}
+[52.300051] (-) TimerEvent: {}
+[52.400848] (-) TimerEvent: {}
+[52.508168] (-) TimerEvent: {}
+[52.609367] (-) TimerEvent: {}
+[52.710775] (-) TimerEvent: {}
+[52.812047] (-) TimerEvent: {}
+[52.912724] (-) TimerEvent: {}
+[53.016743] (-) TimerEvent: {}
+[53.117581] (-) TimerEvent: {}
+[53.218328] (-) TimerEvent: {}
+[53.320231] (-) TimerEvent: {}
+[53.423205] (-) TimerEvent: {}
+[53.526359] (-) TimerEvent: {}
+[53.629698] (-) TimerEvent: {}
+[53.730342] (-) TimerEvent: {}
+[53.831196] (-) TimerEvent: {}
+[53.932018] (-) TimerEvent: {}
+[54.033612] (-) TimerEvent: {}
+[54.138251] (-) TimerEvent: {}
+[54.244460] (-) TimerEvent: {}
+[54.345434] (-) TimerEvent: {}
+[54.447249] (-) TimerEvent: {}
+[54.552845] (-) TimerEvent: {}
+[54.653944] (-) TimerEvent: {}
+[54.756214] (-) TimerEvent: {}
+[54.857265] (-) TimerEvent: {}
+[54.913104] (robot_hokuyo) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX executable fake_odom\x1b[0m\n'}
+[54.957691] (-) TimerEvent: {}
+[55.059182] (-) TimerEvent: {}
+[55.159957] (-) TimerEvent: {}
+[55.262862] (-) TimerEvent: {}
+[55.367258] (-) TimerEvent: {}
+[55.469360] (-) TimerEvent: {}
+[55.572650] (-) TimerEvent: {}
+[55.673409] (-) TimerEvent: {}
+[55.776672] (-) TimerEvent: {}
+[55.879400] (-) TimerEvent: {}
+[55.980183] (-) TimerEvent: {}
+[56.081324] (-) TimerEvent: {}
+[56.182909] (-) TimerEvent: {}
+[56.286530] (-) TimerEvent: {}
+[56.388784] (-) TimerEvent: {}
+[56.489896] (-) TimerEvent: {}
+[56.590375] (-) TimerEvent: {}
+[56.612437] (robot_hokuyo) StdoutLine: {'line': b'[ 75%] Built target fake_odom\n'}
+[56.636973] (robot_hokuyo) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/mainwindow.cpp.o\x1b[0m\n'}
+[56.691616] (-) TimerEvent: {}
+[56.794209] (-) TimerEvent: {}
+[56.898732] (-) TimerEvent: {}
+[57.001243] (-) TimerEvent: {}
+[57.101728] (-) TimerEvent: {}
+[57.202328] (-) TimerEvent: {}
+[57.302808] (-) TimerEvent: {}
+[57.404127] (-) TimerEvent: {}
+[57.504525] (-) TimerEvent: {}
+[57.605440] (-) TimerEvent: {}
+[57.707807] (-) TimerEvent: {}
+[57.808858] (-) TimerEvent: {}
+[57.922221] (-) TimerEvent: {}
+[58.022705] (-) TimerEvent: {}
+[58.123801] (-) TimerEvent: {}
+[58.224448] (-) TimerEvent: {}
+[58.327356] (-) TimerEvent: {}
+[58.428603] (-) TimerEvent: {}
+[58.530919] (-) TimerEvent: {}
+[58.634654] (-) TimerEvent: {}
+[58.736747] (-) TimerEvent: {}
+[58.839858] (-) TimerEvent: {}
+[58.945401] (-) TimerEvent: {}
+[59.047449] (-) TimerEvent: {}
+[59.147944] (-) TimerEvent: {}
+[59.249773] (-) TimerEvent: {}
+[59.354663] (-) TimerEvent: {}
+[59.455195] (-) TimerEvent: {}
+[59.556526] (-) TimerEvent: {}
+[59.657021] (-) TimerEvent: {}
+[59.763155] (-) TimerEvent: {}
+[59.863848] (-) TimerEvent: {}
+[59.967737] (-) TimerEvent: {}
+[60.008275] (robot_hokuyo) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/lidar/lidar_manager.cpp.o\x1b[0m\n'}
+[60.069461] (-) TimerEvent: {}
+[60.170397] (-) TimerEvent: {}
+[60.273350] (-) TimerEvent: {}
+[60.376817] (-) TimerEvent: {}
+[60.478497] (-) TimerEvent: {}
+[60.581228] (-) TimerEvent: {}
+[60.685101] (-) TimerEvent: {}
+[60.785944] (-) TimerEvent: {}
+[60.888144] (-) TimerEvent: {}
+[60.991053] (-) TimerEvent: {}
+[61.093155] (-) TimerEvent: {}
+[61.199276] (-) TimerEvent: {}
+[61.304058] (-) TimerEvent: {}
+[61.405787] (-) TimerEvent: {}
+[61.506206] (-) TimerEvent: {}
+[61.607281] (-) TimerEvent: {}
+[61.712609] (-) TimerEvent: {}
+[61.814115] (-) TimerEvent: {}
+[61.918306] (-) TimerEvent: {}
+[62.018791] (-) TimerEvent: {}
+[62.119266] (-) TimerEvent: {}
+[62.219758] (-) TimerEvent: {}
+[62.322124] (-) TimerEvent: {}
+[62.426012] (-) TimerEvent: {}
+[62.529026] (-) TimerEvent: {}
+[62.632221] (-) TimerEvent: {}
+[62.735138] (-) TimerEvent: {}
+[62.836096] (-) TimerEvent: {}
+[62.940580] (-) TimerEvent: {}
+[63.046327] (-) TimerEvent: {}
+[63.147644] (-) TimerEvent: {}
+[63.249218] (-) TimerEvent: {}
+[63.352264] (-) TimerEvent: {}
+[63.452895] (-) TimerEvent: {}
+[63.553468] (-) TimerEvent: {}
+[63.655146] (-) TimerEvent: {}
+[63.755644] (-) TimerEvent: {}
+[63.857168] (-) TimerEvent: {}
+[63.961026] (-) TimerEvent: {}
+[64.061465] (-) TimerEvent: {}
+[64.161948] (-) TimerEvent: {}
+[64.263709] (-) TimerEvent: {}
+[64.364198] (-) TimerEvent: {}
+[64.464671] (-) TimerEvent: {}
+[64.567536] (-) TimerEvent: {}
+[64.668263] (-) TimerEvent: {}
+[64.770677] (-) TimerEvent: {}
+[64.872382] (-) TimerEvent: {}
+[64.975355] (-) TimerEvent: {}
+[65.076626] (-) TimerEvent: {}
+[65.178506] (-) TimerEvent: {}
+[65.279350] (-) TimerEvent: {}
+[65.379979] (-) TimerEvent: {}
+[65.480882] (-) TimerEvent: {}
+[65.582636] (-) TimerEvent: {}
+[65.690063] (-) TimerEvent: {}
+[65.791947] (-) TimerEvent: {}
+[65.893048] (-) TimerEvent: {}
+[65.993761] (-) TimerEvent: {}
+[66.095715] (-) TimerEvent: {}
+[66.200022] (-) TimerEvent: {}
+[66.301294] (-) TimerEvent: {}
+[66.402099] (-) TimerEvent: {}
+[66.504359] (-) TimerEvent: {}
+[66.605196] (-) TimerEvent: {}
+[66.705855] (-) TimerEvent: {}
+[66.807080] (-) TimerEvent: {}
+[66.909836] (-) TimerEvent: {}
+[67.011164] (-) TimerEvent: {}
+[67.111730] (-) TimerEvent: {}
+[67.212578] (-) TimerEvent: {}
+[67.313560] (-) TimerEvent: {}
+[67.415174] (-) TimerEvent: {}
+[67.515930] (-) TimerEvent: {}
+[67.616780] (-) TimerEvent: {}
+[67.717618] (-) TimerEvent: {}
+[67.818462] (-) TimerEvent: {}
+[67.935212] (-) TimerEvent: {}
+[68.036286] (-) TimerEvent: {}
+[68.137219] (-) TimerEvent: {}
+[68.237977] (-) TimerEvent: {}
+[68.338809] (-) TimerEvent: {}
+[68.440139] (-) TimerEvent: {}
+[68.541263] (-) TimerEvent: {}
+[68.642172] (-) TimerEvent: {}
+[68.742862] (-) TimerEvent: {}
+[68.843698] (-) TimerEvent: {}
+[68.944682] (-) TimerEvent: {}
+[69.045246] (-) TimerEvent: {}
+[69.146220] (-) TimerEvent: {}
+[69.247529] (-) TimerEvent: {}
+[69.348317] (-) TimerEvent: {}
+[69.449262] (-) TimerEvent: {}
+[69.550020] (-) TimerEvent: {}
+[69.650965] (-) TimerEvent: {}
+[69.752004] (-) TimerEvent: {}
+[69.855511] (-) TimerEvent: {}
+[69.956684] (-) TimerEvent: {}
+[70.057536] (-) TimerEvent: {}
+[70.158487] (-) TimerEvent: {}
+[70.259439] (-) TimerEvent: {}
+[70.362179] (-) TimerEvent: {}
+[70.463681] (-) TimerEvent: {}
+[70.566223] (-) TimerEvent: {}
+[70.667992] (-) TimerEvent: {}
+[70.772401] (-) TimerEvent: {}
+[70.874066] (-) TimerEvent: {}
+[70.974863] (-) TimerEvent: {}
+[71.076506] (-) TimerEvent: {}
+[71.177868] (-) TimerEvent: {}
+[71.280365] (-) TimerEvent: {}
+[71.381029] (-) TimerEvent: {}
+[71.482365] (-) TimerEvent: {}
+[71.583447] (-) TimerEvent: {}
+[71.684299] (-) TimerEvent: {}
+[71.785136] (-) TimerEvent: {}
+[71.885973] (-) TimerEvent: {}
+[71.986839] (-) TimerEvent: {}
+[72.088647] (-) TimerEvent: {}
+[72.190372] (-) TimerEvent: {}
+[72.293502] (-) TimerEvent: {}
+[72.311795] (robot_hokuyo) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/robot/robot_manager.cpp.o\x1b[0m\n'}
+[72.394048] (-) TimerEvent: {}
+[72.494875] (-) TimerEvent: {}
+[72.595776] (-) TimerEvent: {}
+[72.696796] (-) TimerEvent: {}
+[72.799768] (-) TimerEvent: {}
+[72.901143] (-) TimerEvent: {}
+[73.004651] (-) TimerEvent: {}
+[73.106302] (-) TimerEvent: {}
+[73.207641] (-) TimerEvent: {}
+[73.309081] (-) TimerEvent: {}
+[73.411905] (-) TimerEvent: {}
+[73.513035] (-) TimerEvent: {}
+[73.619656] (-) TimerEvent: {}
+[73.721108] (-) TimerEvent: {}
+[73.822416] (-) TimerEvent: {}
+[73.923878] (-) TimerEvent: {}
+[74.026275] (-) TimerEvent: {}
+[74.127463] (-) TimerEvent: {}
+[74.230939] (-) TimerEvent: {}
+[74.331975] (-) TimerEvent: {}
+[74.433003] (-) TimerEvent: {}
+[74.533753] (-) TimerEvent: {}
+[74.634813] (-) TimerEvent: {}
+[74.735689] (-) TimerEvent: {}
+[74.836827] (-) TimerEvent: {}
+[74.940961] (-) TimerEvent: {}
+[75.201933] (-) TimerEvent: {}
+[75.305163] (-) TimerEvent: {}
+[75.405940] (-) TimerEvent: {}
+[75.438442] (robot_hokuyo) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/ros/ros_manager.cpp.o\x1b[0m\n'}
+[75.487552] (robot_hokuyo) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/rviz/rviz_manager.cpp.o\x1b[0m\n'}
+[75.508086] (-) TimerEvent: {}
+[75.608935] (-) TimerEvent: {}
+[75.709666] (-) TimerEvent: {}
+[75.810882] (-) TimerEvent: {}
+[75.913304] (-) TimerEvent: {}
+[76.436828] (-) TimerEvent: {}
+[76.539223] (-) TimerEvent: {}
+[76.643422] (-) TimerEvent: {}
+[76.744012] (-) TimerEvent: {}
+[76.844876] (-) TimerEvent: {}
+[76.947757] (-) TimerEvent: {}
+[77.048516] (-) TimerEvent: {}
+[77.149531] (-) TimerEvent: {}
+[77.251301] (-) TimerEvent: {}
+[77.354330] (-) TimerEvent: {}
+[77.455597] (-) TimerEvent: {}
+[77.556047] (-) TimerEvent: {}
+[77.656927] (-) TimerEvent: {}
+[77.759191] (-) TimerEvent: {}
+[77.860361] (-) TimerEvent: {}
+[77.962087] (-) TimerEvent: {}
+[78.062943] (-) TimerEvent: {}
+[78.164431] (-) TimerEvent: {}
+[78.266306] (-) TimerEvent: {}
+[78.370061] (-) TimerEvent: {}
+[78.472202] (-) TimerEvent: {}
+[78.573059] (-) TimerEvent: {}
+[78.674538] (-) TimerEvent: {}
+[78.776050] (-) TimerEvent: {}
+[78.878005] (-) TimerEvent: {}
+[78.984954] (-) TimerEvent: {}
+[79.087040] (-) TimerEvent: {}
+[79.188582] (-) TimerEvent: {}
+[79.289140] (-) TimerEvent: {}
+[79.390665] (-) TimerEvent: {}
+[79.492606] (-) TimerEvent: {}
+[79.593407] (-) TimerEvent: {}
+[79.698680] (-) TimerEvent: {}
+[79.799207] (-) TimerEvent: {}
+[79.900467] (-) TimerEvent: {}
+[80.001440] (-) TimerEvent: {}
+[80.102188] (-) TimerEvent: {}
+[80.206993] (-) TimerEvent: {}
+[80.308259] (-) TimerEvent: {}
+[80.408742] (-) TimerEvent: {}
+[80.509742] (-) TimerEvent: {}
+[80.610760] (-) TimerEvent: {}
+[80.712034] (-) TimerEvent: {}
+[80.815090] (-) TimerEvent: {}
+[80.915852] (-) TimerEvent: {}
+[81.016656] (-) TimerEvent: {}
+[81.117546] (-) TimerEvent: {}
+[81.219284] (-) TimerEvent: {}
+[81.320194] (-) TimerEvent: {}
+[81.424589] (-) TimerEvent: {}
+[81.528564] (-) TimerEvent: {}
+[81.629092] (-) TimerEvent: {}
+[81.730495] (-) TimerEvent: {}
+[81.831922] (-) TimerEvent: {}
+[81.935713] (-) TimerEvent: {}
+[82.037254] (-) TimerEvent: {}
+[82.140902] (-) TimerEvent: {}
+[82.243838] (-) TimerEvent: {}
+[82.345774] (-) TimerEvent: {}
+[82.448152] (-) TimerEvent: {}
+[82.549128] (-) TimerEvent: {}
+[82.655192] (-) TimerEvent: {}
+[82.757295] (-) TimerEvent: {}
+[82.857651] (-) TimerEvent: {}
+[82.958031] (-) TimerEvent: {}
+[83.058955] (-) TimerEvent: {}
+[83.164047] (-) TimerEvent: {}
+[83.266515] (-) TimerEvent: {}
+[83.367666] (-) TimerEvent: {}
+[83.469315] (-) TimerEvent: {}
+[83.570091] (-) TimerEvent: {}
+[83.673244] (-) TimerEvent: {}
+[83.778408] (-) TimerEvent: {}
+[83.881363] (-) TimerEvent: {}
+[83.982601] (-) TimerEvent: {}
+[84.086102] (-) TimerEvent: {}
+[84.188363] (-) TimerEvent: {}
+[84.293237] (-) TimerEvent: {}
+[84.396034] (-) TimerEvent: {}
+[84.496724] (-) TimerEvent: {}
+[84.599401] (-) TimerEvent: {}
+[84.700089] (-) TimerEvent: {}
+[84.801116] (-) TimerEvent: {}
+[84.903010] (-) TimerEvent: {}
+[85.006015] (-) TimerEvent: {}
+[85.106756] (-) TimerEvent: {}
+[85.207634] (-) TimerEvent: {}
+[85.309251] (-) TimerEvent: {}
+[85.412925] (-) TimerEvent: {}
+[85.518100] (-) TimerEvent: {}
+[85.619096] (-) TimerEvent: {}
+[85.719708] (-) TimerEvent: {}
+[85.820855] (-) TimerEvent: {}
+[85.922612] (-) TimerEvent: {}
+[86.054103] (-) TimerEvent: {}
+[86.156726] (-) TimerEvent: {}
+[86.257474] (-) TimerEvent: {}
+[86.358392] (-) TimerEvent: {}
+[86.462222] (-) TimerEvent: {}
+[86.562911] (-) TimerEvent: {}
+[86.663633] (-) TimerEvent: {}
+[86.765915] (-) TimerEvent: {}
+[86.866837] (-) TimerEvent: {}
+[86.970831] (-) TimerEvent: {}
+[87.076754] (-) TimerEvent: {}
+[87.178092] (-) TimerEvent: {}
+[87.279198] (-) TimerEvent: {}
+[87.379762] (-) TimerEvent: {}
+[87.480958] (-) TimerEvent: {}
+[87.581933] (-) TimerEvent: {}
+[87.686931] (-) TimerEvent: {}
+[87.789079] (-) TimerEvent: {}
+[87.891930] (-) TimerEvent: {}
+[87.997375] (-) TimerEvent: {}
+[88.100259] (-) TimerEvent: {}
+[88.202860] (-) TimerEvent: {}
+[88.303358] (-) TimerEvent: {}
+[88.403812] (-) TimerEvent: {}
+[88.504346] (-) TimerEvent: {}
+[88.606141] (-) TimerEvent: {}
+[88.710248] (-) TimerEvent: {}
+[88.811320] (-) TimerEvent: {}
+[88.911724] (-) TimerEvent: {}
+[89.012175] (-) TimerEvent: {}
+[89.113817] (-) TimerEvent: {}
+[89.215363] (-) TimerEvent: {}
+[89.316050] (-) TimerEvent: {}
+[89.419182] (-) TimerEvent: {}
+[89.520100] (-) TimerEvent: {}
+[89.620806] (-) TimerEvent: {}
+[89.721947] (-) TimerEvent: {}
+[89.826568] (-) TimerEvent: {}
+[89.931883] (-) TimerEvent: {}
+[90.032640] (-) TimerEvent: {}
+[90.133547] (-) TimerEvent: {}
+[90.234241] (-) TimerEvent: {}
+[90.339809] (-) TimerEvent: {}
+[90.440686] (-) TimerEvent: {}
+[90.542044] (-) TimerEvent: {}
+[90.642820] (-) TimerEvent: {}
+[90.745625] (-) TimerEvent: {}
+[90.849453] (-) TimerEvent: {}
+[90.953677] (-) TimerEvent: {}
+[91.054870] (-) TimerEvent: {}
+[91.160279] (-) TimerEvent: {}
+[91.263385] (-) TimerEvent: {}
+[91.364932] (-) TimerEvent: {}
+[91.466709] (-) TimerEvent: {}
+[91.567246] (-) TimerEvent: {}
+[91.667858] (-) TimerEvent: {}
+[91.769589] (-) TimerEvent: {}
+[91.870571] (-) TimerEvent: {}
+[91.974052] (-) TimerEvent: {}
+[92.078513] (-) TimerEvent: {}
+[92.180907] (-) TimerEvent: {}
+[92.284973] (-) TimerEvent: {}
+[92.387537] (-) TimerEvent: {}
+[92.489481] (-) TimerEvent: {}
+[92.592694] (-) TimerEvent: {}
+[92.693447] (-) TimerEvent: {}
+[92.794018] (-) TimerEvent: {}
+[92.894679] (-) TimerEvent: {}
+[92.995442] (-) TimerEvent: {}
+[93.098469] (-) TimerEvent: {}
+[93.199225] (-) TimerEvent: {}
+[93.299896] (-) TimerEvent: {}
+[93.400917] (-) TimerEvent: {}
+[93.506798] (-) TimerEvent: {}
+[93.607973] (-) TimerEvent: {}
+[93.709064] (-) TimerEvent: {}
+[93.812526] (-) TimerEvent: {}
+[93.913517] (-) TimerEvent: {}
+[94.015891] (-) TimerEvent: {}
+[94.116488] (-) TimerEvent: {}
+[94.219493] (-) TimerEvent: {}
+[94.323418] (-) TimerEvent: {}
+[94.424021] (-) TimerEvent: {}
+[94.526236] (-) TimerEvent: {}
+[94.627491] (-) TimerEvent: {}
+[94.728699] (-) TimerEvent: {}
+[94.829976] (-) TimerEvent: {}
+[94.931399] (-) TimerEvent: {}
+[95.033083] (-) TimerEvent: {}
+[95.134955] (-) TimerEvent: {}
+[95.237343] (-) TimerEvent: {}
+[95.340150] (-) TimerEvent: {}
+[95.442997] (-) TimerEvent: {}
+[95.543562] (-) TimerEvent: {}
+[95.645240] (-) TimerEvent: {}
+[95.746740] (-) TimerEvent: {}
+[95.847638] (-) TimerEvent: {}
+[95.948220] (-) TimerEvent: {}
+[96.049343] (-) TimerEvent: {}
+[96.149902] (-) TimerEvent: {}
+[96.252154] (-) TimerEvent: {}
+[96.352861] (-) TimerEvent: {}
+[96.453968] (-) TimerEvent: {}
+[96.555312] (-) TimerEvent: {}
+[96.656237] (-) TimerEvent: {}
+[96.756835] (-) TimerEvent: {}
+[96.858033] (-) TimerEvent: {}
+[96.964736] (-) TimerEvent: {}
+[97.065615] (-) TimerEvent: {}
+[97.167400] (-) TimerEvent: {}
+[97.268360] (-) TimerEvent: {}
+[97.369773] (-) TimerEvent: {}
+[97.472129] (-) TimerEvent: {}
+[97.573009] (-) TimerEvent: {}
+[97.673841] (-) TimerEvent: {}
+[97.774937] (-) TimerEvent: {}
+[97.875881] (-) TimerEvent: {}
+[97.977635] (-) TimerEvent: {}
+[98.079186] (-) TimerEvent: {}
+[98.180901] (-) TimerEvent: {}
+[98.281983] (-) TimerEvent: {}
+[98.382498] (-) TimerEvent: {}
+[98.483131] (-) TimerEvent: {}
+[98.583697] (-) TimerEvent: {}
+[98.685060] (-) TimerEvent: {}
+[98.786170] (-) TimerEvent: {}
+[98.887445] (-) TimerEvent: {}
+[98.988559] (-) TimerEvent: {}
+[99.089481] (-) TimerEvent: {}
+[99.189974] (-) TimerEvent: {}
+[99.290975] (-) TimerEvent: {}
+[99.391517] (-) TimerEvent: {}
+[99.492487] (-) TimerEvent: {}
+[99.593127] (-) TimerEvent: {}
+[99.693773] (-) TimerEvent: {}
+[99.794686] (-) TimerEvent: {}
+[99.895863] (-) TimerEvent: {}
+[99.997002] (-) TimerEvent: {}
+[100.097879] (-) TimerEvent: {}
+[100.198566] (-) TimerEvent: {}
+[100.299732] (-) TimerEvent: {}
+[100.400611] (-) TimerEvent: {}
+[100.501562] (-) TimerEvent: {}
+[100.602558] (-) TimerEvent: {}
+[100.705239] (-) TimerEvent: {}
+[100.806416] (-) TimerEvent: {}
+[100.907157] (-) TimerEvent: {}
+[101.007943] (-) TimerEvent: {}
+[101.108799] (-) TimerEvent: {}
+[101.156873] (robot_hokuyo) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/slam/slam_manager.cpp.o\x1b[0m\n'}
+[101.209525] (-) TimerEvent: {}
+[101.310932] (-) TimerEvent: {}
+[101.413684] (-) TimerEvent: {}
+[101.514575] (-) TimerEvent: {}
+[101.615306] (-) TimerEvent: {}
+[101.716752] (-) TimerEvent: {}
+[101.817614] (-) TimerEvent: {}
+[101.918829] (-) TimerEvent: {}
+[102.020083] (-) TimerEvent: {}
+[102.120870] (-) TimerEvent: {}
+[102.221697] (-) TimerEvent: {}
+[102.322459] (-) TimerEvent: {}
+[102.423557] (-) TimerEvent: {}
+[102.525180] (-) TimerEvent: {}
+[102.626395] (-) TimerEvent: {}
+[102.727697] (-) TimerEvent: {}
+[102.828518] (-) TimerEvent: {}
+[102.929408] (-) TimerEvent: {}
+[103.030789] (-) TimerEvent: {}
+[103.132539] (-) TimerEvent: {}
+[103.233098] (-) TimerEvent: {}
+[103.334100] (-) TimerEvent: {}
+[103.434693] (-) TimerEvent: {}
+[103.535194] (-) TimerEvent: {}
+[103.636239] (-) TimerEvent: {}
+[103.737118] (-) TimerEvent: {}
+[103.839221] (-) TimerEvent: {}
+[103.957864] (-) TimerEvent: {}
+[104.024329] (robot_hokuyo) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable robot_gui\x1b[0m\n'}
+[104.059143] (-) TimerEvent: {}
+[104.164934] (-) TimerEvent: {}
+[104.267415] (-) TimerEvent: {}
+[104.368227] (-) TimerEvent: {}
+[104.469253] (-) TimerEvent: {}
+[104.570017] (-) TimerEvent: {}
+[104.672885] (-) TimerEvent: {}
+[104.773557] (-) TimerEvent: {}
+[104.874278] (-) TimerEvent: {}
+[104.975841] (-) TimerEvent: {}
+[105.076583] (-) TimerEvent: {}
+[105.177443] (-) TimerEvent: {}
+[105.280821] (-) TimerEvent: {}
+[105.381953] (-) TimerEvent: {}
+[105.483014] (-) TimerEvent: {}
+[105.587469] (-) TimerEvent: {}
+[105.688633] (-) TimerEvent: {}
+[105.791360] (-) TimerEvent: {}
+[105.892491] (-) TimerEvent: {}
+[105.995281] (-) TimerEvent: {}
+[106.096410] (-) TimerEvent: {}
+[106.197328] (-) TimerEvent: {}
+[106.297984] (-) TimerEvent: {}
+[106.399471] (-) TimerEvent: {}
+[106.500959] (-) TimerEvent: {}
+[106.602307] (-) TimerEvent: {}
+[106.702810] (-) TimerEvent: {}
+[106.803792] (-) TimerEvent: {}
+[106.904537] (-) TimerEvent: {}
+[107.006643] (-) TimerEvent: {}
+[107.107760] (-) TimerEvent: {}
+[107.209804] (-) TimerEvent: {}
+[107.310575] (-) TimerEvent: {}
+[107.411422] (-) TimerEvent: {}
+[107.512137] (-) TimerEvent: {}
+[107.613985] (-) TimerEvent: {}
+[107.717827] (-) TimerEvent: {}
+[107.818504] (-) TimerEvent: {}
+[107.919321] (-) TimerEvent: {}
+[108.020151] (-) TimerEvent: {}
+[108.120969] (-) TimerEvent: {}
+[108.221929] (-) TimerEvent: {}
+[108.327286] (-) TimerEvent: {}
+[108.428045] (-) TimerEvent: {}
+[108.528829] (-) TimerEvent: {}
+[108.629675] (-) TimerEvent: {}
+[108.731885] (-) TimerEvent: {}
+[108.835298] (-) TimerEvent: {}
+[108.939884] (-) TimerEvent: {}
+[109.069318] (-) TimerEvent: {}
+[109.171006] (-) TimerEvent: {}
+[109.272275] (-) TimerEvent: {}
+[109.375377] (-) TimerEvent: {}
+[109.487372] (-) TimerEvent: {}
+[109.588891] (-) TimerEvent: {}
+[109.689783] (-) TimerEvent: {}
+[109.790746] (-) TimerEvent: {}
+[109.892046] (-) TimerEvent: {}
+[109.995548] (-) TimerEvent: {}
+[110.096799] (-) TimerEvent: {}
+[110.197629] (-) TimerEvent: {}
+[110.298973] (-) TimerEvent: {}
+[110.400080] (-) TimerEvent: {}
+[110.501481] (-) TimerEvent: {}
+[110.602745] (-) TimerEvent: {}
+[110.703734] (-) TimerEvent: {}
+[110.804558] (-) TimerEvent: {}
+[110.870275] (robot_hokuyo) StdoutLine: {'line': b'[100%] Built target robot_gui\n'}
+[110.898031] (robot_hokuyo) CommandEnded: {'returncode': 0}
+[110.898995] (robot_hokuyo) JobProgress: {'identifier': 'robot_hokuyo', 'progress': 'install'}
+[110.904781] (-) TimerEvent: {}
+[110.920301] (robot_hokuyo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lac/ros2_ws2/build/robot_hokuyo'], 'cwd': '/home/lac/ros2_ws2/build/robot_hokuyo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac/ros2_ws2/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1139'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=3742d5a92e400c4720080bda6a1d35aa'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1139,unix/lac-virtual-machine:/tmp/.ICE-unix/1139'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/442e76b5_7f30_42bc_bd05_a277c559257a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.QVM4P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.175'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/robot_hokuyo'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=3742d5a92e400c4720080bda6a1d35aa'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[110.935966] (robot_hokuyo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[110.936471] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/publish_lidar\n'}
+[110.942817] (robot_hokuyo) StdoutLine: {'line': b'-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/publish_lidar" to ""\n'}
+[110.943282] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/tcp_client\n'}
+[110.957781] (robot_hokuyo) StdoutLine: {'line': b'-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/tcp_client" to ""\n'}
+[110.958137] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/fake_odom\n'}
+[110.958414] (robot_hokuyo) StdoutLine: {'line': b'-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/fake_odom" to ""\n'}
+[110.960978] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/robot_gui\n'}
+[110.980677] (robot_hokuyo) StdoutLine: {'line': b'-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/robot_gui" to ""\n'}
+[110.981001] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/load_map.py\n'}
+[110.981333] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/AStar_Navigation.py\n'}
+[110.981664] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/urdf\n'}
+[110.981799] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/urdf/Final_Assembly2.xacro\n'}
+[110.982285] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes\n'}
+[110.982419] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/right_wheel.STL\n'}
+[110.993030] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/base_link.STL\n'}
+[111.006198] (-) TimerEvent: {}
+[111.032278] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/front_caster.STL\n'}
+[111.032473] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/laser_link.STL\n'}
+[111.035730] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/left_wheel.STL\n'}
+[111.041595] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/back_caster.STL\n'}
+[111.042729] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch\n'}
+[111.043688] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch/gazebo.launch.py\n'}
+[111.044198] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch/display.launch.py\n'}
+[111.044467] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/rviz\n'}
+[111.044575] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/rviz/display.rviz\n'}
+[111.044651] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps\n'}
+[111.045293] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/my_map_save.pgm\n'}
+[111.045898] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/config_map\n'}
+[111.046182] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/config_map/test.txt\n'}
+[111.046593] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/my_map_serial.data\n'}
+[111.048830] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/my_map_save.yaml\n'}
+[111.051330] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/package_run_dependencies/robot_hokuyo\n'}
+[111.051618] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/parent_prefix_path/robot_hokuyo\n'}
+[111.051763] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/ament_prefix_path.sh\n'}
+[111.051933] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/ament_prefix_path.dsv\n'}
+[111.052003] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/path.sh\n'}
+[111.052066] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/path.dsv\n'}
+[111.052509] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.bash\n'}
+[111.052590] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.sh\n'}
+[111.052654] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.zsh\n'}
+[111.052724] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.dsv\n'}
+[111.052845] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/package.dsv\n'}
+[111.052913] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/packages/robot_hokuyo\n'}
+[111.052976] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/cmake/robot_hokuyoConfig.cmake\n'}
+[111.053084] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/cmake/robot_hokuyoConfig-version.cmake\n'}
+[111.053173] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/package.xml\n'}
+[111.055906] (robot_hokuyo) CommandEnded: {'returncode': 0}
+[111.104572] (robot_hokuyo) JobEnded: {'identifier': 'robot_hokuyo', 'rc': 0}
+[111.106653] (-) TimerEvent: {}
+[111.108075] (-) EventReactorShutdown: {}

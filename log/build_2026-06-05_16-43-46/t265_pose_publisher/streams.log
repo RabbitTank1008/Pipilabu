@@ -1,0 +1,40 @@
+[0.029s] Invoking command in '/home/lac/ros2_ws2/build/t265_pose_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2
+[0.096s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.467s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.573s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.586s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.595s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.624s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.676s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.770s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.775s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.811s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.939s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.129s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.154s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[1.161s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.163s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.166s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.300s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.301s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.301s] -- Configured cppcheck include dirs: 
+[1.302s] -- Configured cppcheck exclude dirs and/or files: 
+[1.302s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.303s] -- Configured cpplint exclude dirs and/or files: 
+[1.303s] -- Added test 'lint_cmake' to check CMake code style
+[1.304s] -- Added test 'uncrustify' to check C / C++ code style
+[1.304s] -- Configured uncrustify additional arguments: 
+[1.305s] -- Added test 'xmllint' to check XML markup files
+[1.308s] -- Configuring done
+[1.334s] -- Generating done
+[1.345s] -- Build files have been written to: /home/lac/ros2_ws2/build/t265_pose_publisher
+[1.393s] [35m[1mConsolidate compiler generated dependencies of target pose[0m
+[1.423s] [ 50%] [32mBuilding CXX object CMakeFiles/pose.dir/src/pose.cpp.o[0m
+[1.949s] [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:7:10:[m[K [01;31m[Kfatal error: [m[Ktf2_geometry_msgs/tf2_geometry_msgs.hpp: No such file or directory
+[1.949s]     7 | #include [01;31m[K<tf2_geometry_msgs/tf2_geometry_msgs.hpp>[m[K
+[1.949s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.949s] compilation terminated.
+[1.955s] gmake[2]: *** [CMakeFiles/pose.dir/build.make:76: CMakeFiles/pose.dir/src/pose.cpp.o] Error 1
+[1.956s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pose.dir/all] Error 2
+[1.959s] gmake: *** [Makefile:146: all] Error 2
+[1.964s] Invoked command in '/home/lac/ros2_ws2/build/t265_pose_publisher' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2

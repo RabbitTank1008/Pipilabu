@@ -1,0 +1,109 @@
+[0.038s] Invoking command in '/home/lac/ros2_ws2/build/realsense2_camera': AMENT_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/lac/ros2_ws2/src/realsense-ros/realsense2_camera -DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/realsense2_camera
+[0.252s] -- The C compiler identification is GNU 11.4.0
+[0.449s] -- The CXX compiler identification is GNU 11.4.0
+[0.484s] -- Detecting C compiler ABI info
+[0.720s] -- Detecting C compiler ABI info - done
+[0.747s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.751s] -- Detecting C compile features
+[0.751s] -- Detecting C compile features - done
+[0.758s] -- Detecting CXX compiler ABI info
+[1.065s] -- Detecting CXX compiler ABI info - done
+[1.087s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.087s] -- Detecting CXX compile features
+[1.091s] -- Detecting CXX compile features - done
+[1.093s] -- Create Release Build.
+[1.099s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.579s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.819s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[1.889s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.897s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.911s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.935s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.966s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.014s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[2.198s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[2.329s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.334s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[2.390s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[2.416s] -- Looking for pthread.h
+[2.689s] -- Looking for pthread.h - found
+[2.694s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.931s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.935s] -- Found Threads: TRUE  
+[3.185s] -- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)
+[3.252s] -- Found realsense2_camera_msgs: 4.51.1 (/home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake)
+[3.312s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[3.354s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[3.572s] -- Found diagnostic_updater: 4.0.6 (/opt/ros/humble/share/diagnostic_updater/cmake)
+[3.613s] -- Build for ROS2 Humble
+[3.863s] -- Configuring done
+[3.943s] -- Generating done
+[3.971s] -- Build files have been written to: /home/lac/ros2_ws2/build/realsense2_camera
+[4.011s] Invoked command in '/home/lac/ros2_ws2/build/realsense2_camera' returned '0': AMENT_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/lac/ros2_ws2/src/realsense-ros/realsense2_camera -DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/realsense2_camera
+[4.014s] Invoking command in '/home/lac/ros2_ws2/build/realsense2_camera': AMENT_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lac/ros2_ws2/build/realsense2_camera -- -j2 -l2
+[4.194s] [  6%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/realsense_node_factory.cpp.o[0m
+[28.276s] [ 12%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/base_realsense_node.cpp.o[0m
+[67.359s] [ 18%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/t265_realsense_node.cpp.o[0m
+[91.928s] [ 25%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/parameters.cpp.o[0m
+[101.449s] [ 31%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/rs_node_setup.cpp.o[0m
+[119.493s] [ 37%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/ros_sensor.cpp.o[0m
+[130.088s] [ 43%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/ros_utils.cpp.o[0m
+[135.417s] [ 50%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/dynamic_params.cpp.o[0m
+[143.624s] [ 56%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/sensor_params.cpp.o[0m
+[151.575s] [ 62%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/named_filter.cpp.o[0m
+[162.853s] [ 68%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/profile_manager.cpp.o[0m
+[175.947s] [ 75%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/image_publisher.cpp.o[0m
+[183.567s] [ 81%] [32mBuilding CXX object CMakeFiles/realsense2_camera.dir/src/ros_param_backend_foxy.cpp.o[0m
+[188.026s] [ 87%] [32m[1mLinking CXX shared library librealsense2_camera.so[0m
+[189.074s] [ 87%] Built target realsense2_camera
+[189.105s] [ 93%] [32mBuilding CXX object CMakeFiles/realsense2_camera_node.dir/rclcpp_components/node_main_realsense2_camera_node.cpp.o[0m
+[194.371s] [100%] [32m[1mLinking CXX executable realsense2_camera_node[0m
+[194.557s] [100%] Built target realsense2_camera_node
+[194.574s] Invoked command in '/home/lac/ros2_ws2/build/realsense2_camera' returned '0': AMENT_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lac/ros2_ws2/build/realsense2_camera -- -j2 -l2
+[194.574s] Invoking command in '/home/lac/ros2_ws2/build/realsense2_camera': AMENT_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lac/ros2_ws2/build/realsense2_camera
+[194.584s] -- Install configuration: "Release"
+[194.584s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/lib/realsense2_camera/realsense2_camera_node
+[194.585s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera/lib/realsense2_camera/realsense2_camera_node" to ""
+[194.585s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/lib/librealsense2_camera.so
+[194.590s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera/lib/librealsense2_camera.so" to ""
+[194.590s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include
+[194.590s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/ros_param_backend.h
+[194.590s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/realsense_node_factory.h
+[194.591s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/ros_sensor.h
+[194.591s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/ros_utils.h
+[194.591s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/sensor_params.h
+[194.591s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/image_publisher.h
+[194.591s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/t265_realsense_node.h
+[194.591s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/constants.h
+[194.591s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/base_realsense_node.h
+[194.592s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/profile_manager.h
+[194.592s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/named_filter.h
+[194.592s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/include/dynamic_params.h
+[194.592s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch
+[194.592s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch/rs_d400_and_t265_launch.py
+[194.593s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch/rs_launch.py
+[194.593s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch/default.rviz
+[194.593s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch/rs_intra_process_demo_launch.py
+[194.593s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch/rs_multi_camera_launch.py
+[194.594s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/library_path.sh
+[194.594s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/library_path.dsv
+[194.594s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/ament_index/resource_index/package_run_dependencies/realsense2_camera
+[194.594s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/ament_index/resource_index/parent_prefix_path/realsense2_camera
+[194.595s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/ament_prefix_path.sh
+[194.595s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/ament_prefix_path.dsv
+[194.595s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/path.sh
+[194.595s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/path.dsv
+[194.596s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/local_setup.bash
+[194.596s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/local_setup.sh
+[194.596s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/local_setup.zsh
+[194.597s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/local_setup.dsv
+[194.597s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/package.dsv
+[194.597s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/ament_index/resource_index/packages/realsense2_camera
+[194.597s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/ament_index/resource_index/rclcpp_components/realsense2_camera
+[194.598s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/cmake/ament_cmake_export_include_directories-extras.cmake
+[194.598s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/cmake/ament_cmake_export_libraries-extras.cmake
+[194.598s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/cmake/ament_cmake_export_dependencies-extras.cmake
+[194.598s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/cmake/realsense2_cameraConfig.cmake
+[194.599s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/cmake/realsense2_cameraConfig-version.cmake
+[194.599s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/package.xml
+[194.605s] Invoked command in '/home/lac/ros2_ws2/build/realsense2_camera' returned '0': AMENT_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lac/ros2_ws2/build/realsense2_camera

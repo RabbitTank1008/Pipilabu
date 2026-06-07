@@ -1,0 +1,11 @@
+[0.021s] Invoking command in '/home/lac/ros2_ws2/build/t265_pose_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2
+[0.131s] [35m[1mConsolidate compiler generated dependencies of target pose[0m
+[0.171s] [ 50%] [32mBuilding CXX object CMakeFiles/pose.dir/src/pose.cpp.o[0m
+[10.975s] [100%] [32m[1mLinking CXX executable pose[0m
+[12.282s] /usr/bin/ld: CMakeFiles/pose.dir/src/pose.cpp.o: in function `tf2::impl::toQuaternion(geometry_msgs::msg::Quaternion_<std::allocator<void> > const&)':
+[12.282s] pose.cpp:(.text._ZN3tf24impl12toQuaternionERKN13geometry_msgs3msg11Quaternion_ISaIvEEE[_ZN3tf24impl12toQuaternionERKN13geometry_msgs3msg11Quaternion_ISaIvEEE]+0x2f): undefined reference to `tf2::fromMsg(geometry_msgs::msg::Quaternion_<std::allocator<void> > const&, tf2::Quaternion&)'
+[12.322s] collect2: error: ld returned 1 exit status
+[12.325s] gmake[2]: *** [CMakeFiles/pose.dir/build.make:261: pose] Error 1
+[12.325s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pose.dir/all] Error 2
+[12.325s] gmake: *** [Makefile:146: all] Error 2
+[12.328s] Invoked command in '/home/lac/ros2_ws2/build/t265_pose_publisher' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2

@@ -1,0 +1,142 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-5436f87fe180144ff402.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "robot_hokuyo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "fake_odom::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fake_odom-d132c3b1b9e9fefeada2.json",
+					"name" : "fake_odom",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fake_odom_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fake_odom_autogen-39a7dd8783699f13d772.json",
+					"name" : "fake_odom_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "publish_lidar::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-publish_lidar-13cbbec8707b53749863.json",
+					"name" : "publish_lidar",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "publish_lidar_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-publish_lidar_autogen-04a67913a8396e24f015.json",
+					"name" : "publish_lidar_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_gui::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_gui-2f351fa060ec99f334ce.json",
+					"name" : "robot_gui",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_gui_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_gui_autogen-2a8f3aed370e75074c08.json",
+					"name" : "robot_gui_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hokuyo_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hokuyo_uninstall-e0a48e6567ef47088486.json",
+					"name" : "robot_hokuyo_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tcp_client::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tcp_client-9463b199a88ba7d5136d.json",
+					"name" : "tcp_client",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tcp_client_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tcp_client_autogen-c6dc0edd3c36f7844f50.json",
+					"name" : "tcp_client_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-2dbfb2da7147753803c4.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/lac/ros2_ws2/build/robot_hokuyo",
+		"source" : "/home/lac/ros2_ws2/src/robot_hokuyo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

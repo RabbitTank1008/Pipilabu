@@ -1,0 +1,22 @@
+[0.008s] Invoking command in '/home/lac/ros2_ws2/build/t265_camera': /usr/bin/cmake /home/lac/ros2_ws2/src/t265_camera -DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/t265_camera
+[0.303s] -- The C compiler identification is GNU 11.4.0
+[0.654s] -- The CXX compiler identification is GNU 11.4.0
+[0.680s] -- Detecting C compiler ABI info
+[0.843s] -- Detecting C compiler ABI info - done
+[0.859s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.861s] -- Detecting C compile features
+[0.864s] -- Detecting C compile features - done
+[0.876s] -- Detecting CXX compiler ABI info
+[1.053s] -- Detecting CXX compiler ABI info - done
+[1.070s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.071s] -- Detecting CXX compile features
+[1.074s] -- Detecting CXX compile features - done
+[1.087s] -- Configuring done
+[1.097s] -- Generating done
+[1.100s] -- Build files have been written to: /home/lac/ros2_ws2/build/t265_camera
+[1.110s] Invoked command in '/home/lac/ros2_ws2/build/t265_camera' returned '0': /usr/bin/cmake /home/lac/ros2_ws2/src/t265_camera -DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/t265_camera
+[1.112s] Invoking command in '/home/lac/ros2_ws2/build/t265_camera': /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_camera -- -j2 -l2
+[1.231s] [ 50%] [32mBuilding CXX object CMakeFiles/t265_pose.dir/pose.cpp.o[0m
+[4.613s] [100%] [32m[1mLinking CXX executable t265_pose[0m
+[4.999s] [100%] Built target t265_pose
+[5.033s] Invoked command in '/home/lac/ros2_ws2/build/t265_camera' returned '0': /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_camera -- -j2 -l2

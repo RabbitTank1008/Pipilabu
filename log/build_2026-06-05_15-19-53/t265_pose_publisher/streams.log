@@ -1,0 +1,52 @@
+[0.032s] Invoking command in '/home/lac/ros2_ws2/build/t265_pose_publisher': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2
+[0.201s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.781s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.989s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.995s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.046s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.095s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.261s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.414s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.424s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[1.568s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[1.746s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[2.109s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[2.181s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.321s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.324s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.324s] -- Configured cppcheck include dirs: 
+[2.325s] -- Configured cppcheck exclude dirs and/or files: 
+[2.326s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.327s] -- Configured cpplint exclude dirs and/or files: 
+[2.329s] -- Added test 'lint_cmake' to check CMake code style
+[2.331s] -- Added test 'uncrustify' to check C / C++ code style
+[2.332s] -- Configured uncrustify additional arguments: 
+[2.333s] -- Added test 'xmllint' to check XML markup files
+[2.337s] -- Configuring done
+[2.379s] -- Generating done
+[2.388s] -- Build files have been written to: /home/lac/ros2_ws2/build/t265_pose_publisher
+[2.434s] [35m[1mConsolidate compiler generated dependencies of target pose[0m
+[2.463s] [ 50%] [32mBuilding CXX object CMakeFiles/pose.dir/src/pose.cpp.o[0m
+[12.790s] [100%] [32m[1mLinking CXX executable pose[0m
+[14.214s] [100%] Built target pose
+[14.231s] Invoked command in '/home/lac/ros2_ws2/build/t265_pose_publisher' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2
+[14.236s] Invoking command in '/home/lac/ros2_ws2/build/t265_pose_publisher': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/t265_pose_publisher
+[14.247s] -- Install configuration: ""
+[14.251s] -- Installing: /home/lac/ros2_ws2/install/t265_pose_publisher/lib/t265_pose_publisher/pose
+[14.254s] -- Set runtime path of "/home/lac/ros2_ws2/install/t265_pose_publisher/lib/t265_pose_publisher/pose" to ""
+[14.254s] -- Installing: /home/lac/ros2_ws2/install/t265_pose_publisher/share/ament_index/resource_index/package_run_dependencies/t265_pose_publisher
+[14.255s] -- Up-to-date: /home/lac/ros2_ws2/install/t265_pose_publisher/share/ament_index/resource_index/parent_prefix_path/t265_pose_publisher
+[14.255s] -- Up-to-date: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/environment/ament_prefix_path.sh
+[14.255s] -- Installing: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/environment/ament_prefix_path.dsv
+[14.256s] -- Up-to-date: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/environment/path.sh
+[14.256s] -- Installing: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/environment/path.dsv
+[14.257s] -- Up-to-date: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/local_setup.bash
+[14.257s] -- Up-to-date: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/local_setup.sh
+[14.257s] -- Up-to-date: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/local_setup.zsh
+[14.257s] -- Installing: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/local_setup.dsv
+[14.257s] -- Installing: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/package.dsv
+[14.258s] -- Up-to-date: /home/lac/ros2_ws2/install/t265_pose_publisher/share/ament_index/resource_index/packages/t265_pose_publisher
+[14.258s] -- Up-to-date: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/cmake/t265_pose_publisherConfig.cmake
+[14.258s] -- Up-to-date: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/cmake/t265_pose_publisherConfig-version.cmake
+[14.258s] -- Installing: /home/lac/ros2_ws2/install/t265_pose_publisher/share/t265_pose_publisher/package.xml
+[14.262s] Invoked command in '/home/lac/ros2_ws2/build/t265_pose_publisher' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/t265_pose_publisher

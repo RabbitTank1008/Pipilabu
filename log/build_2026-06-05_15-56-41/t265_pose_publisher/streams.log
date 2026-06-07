@@ -1,0 +1,18 @@
+[0.026s] Invoking command in '/home/lac/ros2_ws2/build/t265_pose_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2
+[0.161s] [35m[1mConsolidate compiler generated dependencies of target pose[0m
+[0.197s] [ 50%] [32mBuilding CXX object CMakeFiles/pose.dir/src/pose.cpp.o[0m
+[5.327s] [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:[m[K In member function ‘[01m[Kvoid PosePublisher::fetch_and_publish_pose()[m[K’:
+[5.327s] [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:60:39:[m[K [01;31m[Kerror: [m[Kinvalid conversion from ‘[01m[Krs2::frame*[m[K’ to ‘[01m[Krs2::frameset*[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[5.327s]    60 |         if (pipe_.try_wait_for_frames([01;31m[K&frame[m[K, 1)) {
+[5.327s]       |                                       [01;31m[K^~~~~~[m[K
+[5.327s]       |                                       [01;31m[K|[m[K
+[5.328s]       |                                       [01;31m[Krs2::frame*[m[K
+[5.328s] In file included from [01m[K/usr/local/include/librealsense2/rs.hpp:15[m[K,
+[5.328s]                  from [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:1[m[K:
+[5.328s] [01m[K/usr/local/include/librealsense2/hpp/rs_pipeline.hpp:548:44:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kbool rs2::pipeline::try_wait_for_frames(rs2::frameset*, unsigned int) const[m[K’
+[5.328s]   548 |         bool try_wait_for_frames([01;36m[Kframeset* f[m[K, unsigned int timeout_ms = RS2_DEFAULT_TIMEOUT) const
+[5.329s]       |                                  [01;36m[K~~~~~~~~~~^[m[K
+[6.968s] gmake[2]: *** [CMakeFiles/pose.dir/build.make:76: CMakeFiles/pose.dir/src/pose.cpp.o] Error 1
+[6.968s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pose.dir/all] Error 2
+[6.968s] gmake: *** [Makefile:146: all] Error 2
+[6.973s] Invoked command in '/home/lac/ros2_ws2/build/t265_pose_publisher' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2

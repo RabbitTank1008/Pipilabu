@@ -1,0 +1,174 @@
+[0.024s] Invoking command in '/home/lac/ros2_ws2/build/robot_hokuyo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lac/ros2_ws2/src/robot_hokuyo -DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/robot_hokuyo
+[0.114s] -- The C compiler identification is GNU 11.4.0
+[0.224s] -- The CXX compiler identification is GNU 11.4.0
+[0.235s] -- Detecting C compiler ABI info
+[0.362s] -- Detecting C compiler ABI info - done
+[0.377s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.379s] -- Detecting C compile features
+[0.379s] -- Detecting C compile features - done
+[0.382s] -- Detecting CXX compiler ABI info
+[0.524s] -- Detecting CXX compiler ABI info - done
+[0.533s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.534s] -- Detecting CXX compile features
+[0.537s] -- Detecting CXX compile features - done
+[0.542s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.806s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.004s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.054s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.059s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.073s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.090s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.112s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.182s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.184s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[1.221s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[1.233s] -- Looking for pthread.h
+[1.363s] -- Looking for pthread.h - found
+[1.363s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.501s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.501s] -- Found Threads: TRUE  
+[1.592s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.661s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.701s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[1.720s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.910s] -- Found rviz_common: 11.2.26 (/opt/ros/humble/share/rviz_common/cmake)
+[1.919s] -- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'
+[1.930s] -- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[1.938s] -- Found OGRE
+[1.939s] --   static     : OFF
+[1.939s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[1.939s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[1.939s] --   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media
+[1.939s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[1.939s] -- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib
+[1.939s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[1.939s] -- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE
+[1.939s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[1.939s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[1.939s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[1.939s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[1.952s] -- Could not find freeimage library
+[1.986s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[1.991s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[2.145s] -- Found X11: /usr/include   
+[2.145s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[2.279s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[2.279s] -- Looking for gethostbyname
+[2.411s] -- Looking for gethostbyname - found
+[2.411s] -- Looking for connect
+[2.552s] -- Looking for connect - found
+[2.552s] -- Looking for remove
+[2.684s] -- Looking for remove - found
+[2.686s] -- Looking for shmat
+[2.798s] -- Looking for shmat - found
+[2.799s] -- Looking for IceConnectionNumber in ICE
+[2.919s] -- Looking for IceConnectionNumber in ICE - found
+[3.083s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[3.183s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.185s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.260s] -- Found rviz_default_plugins: 11.2.26 (/opt/ros/humble/share/rviz_default_plugins/cmake)
+[3.456s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.777s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.782s] -- Configured cppcheck include dirs: /home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/c;/home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/cpp;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/lidar;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/robot;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/ros;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/rviz;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/slam
+[3.782s] -- Configured cppcheck exclude dirs and/or files: 
+[3.790s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.809s] -- Added test 'lint_cmake' to check CMake code style
+[3.814s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.871s] -- Added test 'uncrustify' to check C / C++ code style
+[3.871s] -- Configured uncrustify additional arguments: 
+[3.882s] -- Added test 'xmllint' to check XML markup files
+[3.890s] -- Configuring done
+[4.077s] -- Generating done
+[4.101s] -- Build files have been written to: /home/lac/ros2_ws2/build/robot_hokuyo
+[4.131s] Invoked command in '/home/lac/ros2_ws2/build/robot_hokuyo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lac/ros2_ws2/src/robot_hokuyo -DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/robot_hokuyo
+[4.131s] Invoking command in '/home/lac/ros2_ws2/build/robot_hokuyo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/robot_hokuyo -- -j2 -l2
+[4.274s] [  3%] [34m[1mAutomatic MOC and UIC for target publish_lidar[0m
+[4.277s] [  7%] [34m[1mAutomatic MOC and UIC for target tcp_client[0m
+[4.370s] [  7%] Built target tcp_client_autogen
+[4.403s] [ 10%] [34m[1mAutomatic MOC and UIC for target fake_odom[0m
+[4.417s] [ 10%] Built target publish_lidar_autogen
+[4.491s] [ 14%] [34m[1mAutomatic MOC and UIC for target robot_gui[0m
+[4.517s] [ 14%] Built target fake_odom_autogen
+[4.549s] AutoGen warning: "SRC:/QTApp/robot_gui/ros/ros_manager.h" is empty.
+[4.549s] 
+[4.653s] [ 17%] [32mBuilding CXX object CMakeFiles/publish_lidar.dir/publish_lidar_autogen/mocs_compilation.cpp.o[0m
+[4.658s] AutoUic: /home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget1'.
+[4.772s] [ 21%] [32mBuilding CXX object CMakeFiles/publish_lidar.dir/src/publish_lidar.cpp.o[0m
+[7.662s] [ 21%] Built target robot_gui_autogen
+[7.764s] [ 25%] [32mBuilding CXX object CMakeFiles/tcp_client.dir/tcp_client_autogen/mocs_compilation.cpp.o[0m
+[7.830s] [ 28%] [32mBuilding CXX object CMakeFiles/tcp_client.dir/src/tcp_client.cpp.o[0m
+[18.463s] [01m[K/home/lac/ros2_ws2/src/robot_hokuyo/src/publish_lidar.cpp:22:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid print_data(urg_t*, long int*, int, long int)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[18.463s]    22 | static void [01;35m[Kprint_data[m[K(urg_t *urg, long data[], int data_n, long time_stamp)
+[18.464s]       |             [01;35m[K^~~~~~~~~~[m[K
+[22.748s] [ 32%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_sensor.c.o[0m
+[22.836s] [01m[K/home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/c/urg_sensor.c:1349:8:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[22.836s]  1349 | static [01;35m[Kconst[m[K int receive_II_command_response(urg_t *urg,
+[22.836s]       |        [01;35m[K^~~~~[m[K
+[23.000s] [ 35%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_utils.c.o[0m
+[23.204s] [ 39%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_connection.c.o[0m
+[23.360s] [ 42%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_serial.c.o[0m
+[23.566s] [ 46%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_tcpclient.c.o[0m
+[23.752s] [ 50%] [32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_ring_buffer.c.o[0m
+[23.865s] [ 53%] [32m[1mLinking CXX executable publish_lidar[0m
+[24.476s] [ 53%] Built target publish_lidar
+[24.550s] [ 57%] [32mBuilding CXX object CMakeFiles/fake_odom.dir/fake_odom_autogen/mocs_compilation.cpp.o[0m
+[24.617s] [ 60%] [32mBuilding CXX object CMakeFiles/fake_odom.dir/src/fake_odom.cpp.o[0m
+[39.231s] [ 64%] [32m[1mLinking CXX executable tcp_client[0m
+[40.742s] [ 64%] Built target tcp_client
+[47.543s] [ 67%] [32m[1mLinking CXX executable fake_odom[0m
+[48.933s] [ 67%] Built target fake_odom
+[48.973s] [ 71%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/robot_gui_autogen/mocs_compilation.cpp.o[0m
+[59.847s] [ 75%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/main.cpp.o[0m
+[74.324s] [ 78%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/mainwindow.cpp.o[0m
+[90.268s] [ 82%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/lidar/lidar_manager.cpp.o[0m
+[92.076s] [ 85%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/robot/robot_manager.cpp.o[0m
+[93.749s] [ 89%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/ros/ros_manager.cpp.o[0m
+[93.782s] [ 92%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/rviz/rviz_manager.cpp.o[0m
+[107.495s] [ 96%] [32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/slam/slam_manager.cpp.o[0m
+[109.691s] [100%] [32m[1mLinking CXX executable robot_gui[0m
+[115.049s] [100%] Built target robot_gui
+[115.067s] Invoked command in '/home/lac/ros2_ws2/build/robot_hokuyo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/robot_hokuyo -- -j2 -l2
+[115.069s] Invoking command in '/home/lac/ros2_ws2/build/robot_hokuyo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/robot_hokuyo
+[115.082s] -- Install configuration: ""
+[115.083s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/publish_lidar
+[115.085s] -- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/publish_lidar" to ""
+[115.087s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/tcp_client
+[115.092s] -- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/tcp_client" to ""
+[115.093s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/fake_odom
+[115.099s] -- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/fake_odom" to ""
+[115.099s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/robot_gui
+[115.103s] -- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/robot_gui" to ""
+[115.104s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/urdf
+[115.104s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/urdf/Final_Assembly2.xacro
+[115.106s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes
+[115.107s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/right_wheel.STL
+[115.123s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/base_link.STL
+[115.216s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/front_caster.STL
+[115.220s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/laser_link.STL
+[115.226s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/left_wheel.STL
+[115.243s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/back_caster.STL
+[115.246s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch
+[115.247s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch/gazebo.launch.py
+[115.248s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch/display.launch.py
+[115.249s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/rviz
+[115.250s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/rviz/display.rviz
+[115.250s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps
+[115.251s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/map.txt
+[115.251s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/nav2_params.yaml
+[115.253s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/mapper_params_online_sync.yaml
+[115.254s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/package_run_dependencies/robot_hokuyo
+[115.255s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/parent_prefix_path/robot_hokuyo
+[115.256s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/ament_prefix_path.sh
+[115.257s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/ament_prefix_path.dsv
+[115.257s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/path.sh
+[115.257s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/path.dsv
+[115.258s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.bash
+[115.259s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.sh
+[115.260s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.zsh
+[115.260s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.dsv
+[115.261s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/package.dsv
+[115.262s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/packages/robot_hokuyo
+[115.263s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/cmake/robot_hokuyoConfig.cmake
+[115.263s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/cmake/robot_hokuyoConfig-version.cmake
+[115.265s] -- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/package.xml
+[115.268s] Invoked command in '/home/lac/ros2_ws2/build/robot_hokuyo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/robot_hokuyo

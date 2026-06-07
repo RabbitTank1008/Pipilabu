@@ -1,0 +1,1376 @@
+[0.000000] (-) TimerEvent: {}
+[0.000533] (odom_fil) JobQueued: {'identifier': 'odom_fil', 'dependencies': OrderedDict()}
+[0.000615] (realsense2_camera_msgs) JobQueued: {'identifier': 'realsense2_camera_msgs', 'dependencies': OrderedDict()}
+[0.000646] (robot_hokuyo) JobQueued: {'identifier': 'robot_hokuyo', 'dependencies': OrderedDict()}
+[0.000668] (realsense2_camera) JobQueued: {'identifier': 'realsense2_camera', 'dependencies': OrderedDict([('realsense2_camera_msgs', '/home/lac/ros2_ws2/install/realsense2_camera_msgs')])}
+[0.000693] (realsense2_description) JobQueued: {'identifier': 'realsense2_description', 'dependencies': OrderedDict([('realsense2_camera_msgs', '/home/lac/ros2_ws2/install/realsense2_camera_msgs')])}
+[0.000775] (realsense2_camera_msgs) JobStarted: {'identifier': 'realsense2_camera_msgs'}
+[0.022678] (odom_fil) JobStarted: {'identifier': 'odom_fil'}
+[0.039175] (realsense2_camera_msgs) JobProgress: {'identifier': 'realsense2_camera_msgs', 'progress': 'cmake'}
+[0.041312] (realsense2_camera_msgs) JobProgress: {'identifier': 'realsense2_camera_msgs', 'progress': 'build'}
+[0.043107] (realsense2_camera_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lac/ros2_ws2/build/realsense2_camera_msgs', '--', '-j2', '-l2'], 'cwd': '/home/lac/ros2_ws2/build/realsense2_camera_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/realsense2_camera_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.055994] (odom_fil) JobProgress: {'identifier': 'odom_fil', 'progress': 'cmake'}
+[0.062170] (odom_fil) Command: {'cmd': ['/usr/bin/cmake', '/home/lac/ros2_ws2/src/odom_fil', '-DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/odom_fil'], 'cwd': '/home/lac/ros2_ws2/build/odom_fil', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/odom_fil'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.098432] (-) TimerEvent: {}
+[0.202771] (-) TimerEvent: {}
+[0.304189] (-) TimerEvent: {}
+[0.318084] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_generator_c\x1b[0m\n'}
+[0.331365] (realsense2_camera_msgs) StdoutLine: {'line': b'[  1%] Built target realsense2_camera_msgs__cpp\n'}
+[0.388601] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 12%] Built target realsense2_camera_msgs__rosidl_generator_c\n'}
+[0.404525] (-) TimerEvent: {}
+[0.408480] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 14%] Built target realsense2_camera_msgs__rs\n'}
+[0.431099] (odom_fil) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.446284] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[0.505153] (-) TimerEvent: {}
+[0.510596] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 25%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_cpp\n'}
+[0.550800] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 25%] Built target ament_cmake_python_copy_realsense2_camera_msgs\n'}
+[0.561998] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_typesupport_cpp\x1b[0m\n'}
+[0.595641] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 35%] Built target realsense2_camera_msgs__rosidl_typesupport_cpp\n'}
+[0.602120] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[0.605382] (-) TimerEvent: {}
+[0.652189] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[0.655824] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 46%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c\n'}
+[0.690052] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 57%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_c\n'}
+[0.705717] (-) TimerEvent: {}
+[0.814434] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[0.814815] (-) TimerEvent: {}
+[0.817113] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_typesupport_c\x1b[0m\n'}
+[0.874948] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 67%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[0.888270] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 78%] Built target realsense2_camera_msgs__rosidl_typesupport_c\n'}
+[0.892464] (odom_fil) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.915115] (-) TimerEvent: {}
+[0.931497] (odom_fil) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.961648] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 78%] Built target realsense2_camera_msgs\n'}
+[1.015344] (-) TimerEvent: {}
+[1.052605] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 80%] Built target realsense2_camera_msgs__py\n'}
+[1.101305] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_generator_py\x1b[0m\n'}
+[1.116233] (-) TimerEvent: {}
+[1.141345] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 89%] Built target realsense2_camera_msgs__rosidl_generator_py\n'}
+[1.195848] (odom_fil) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.206979] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[1.216347] (-) TimerEvent: {}
+[1.220375] (odom_fil) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.222393] (odom_fil) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.226353] (odom_fil) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.240791] (odom_fil) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.247038] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 92%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[1.294367] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[1.316692] (-) TimerEvent: {}
+[1.341929] (realsense2_camera_msgs) StdoutLine: {'line': b'[ 96%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[1.386320] (realsense2_camera_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_msgs__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[1.417122] (-) TimerEvent: {}
+[1.463719] (realsense2_camera_msgs) StdoutLine: {'line': b'[100%] Built target realsense2_camera_msgs__rosidl_typesupport_c__pyext\n'}
+[1.500838] (odom_fil) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.515708] (odom_fil) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.516585] (odom_fil) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.517368] (-) TimerEvent: {}
+[1.518158] (odom_fil) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.530470] (odom_fil) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.618025] (-) TimerEvent: {}
+[1.667475] (realsense2_camera_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[1.671049] (realsense2_camera_msgs) StdoutLine: {'line': b'writing realsense2_camera_msgs.egg-info/PKG-INFO\n'}
+[1.672330] (realsense2_camera_msgs) StdoutLine: {'line': b'writing dependency_links to realsense2_camera_msgs.egg-info/dependency_links.txt\n'}
+[1.672523] (realsense2_camera_msgs) StdoutLine: {'line': b'writing top-level names to realsense2_camera_msgs.egg-info/top_level.txt\n'}
+[1.680933] (realsense2_camera_msgs) StdoutLine: {'line': b"reading manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'\n"}
+[1.683005] (realsense2_camera_msgs) StdoutLine: {'line': b"writing manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'\n"}
+[1.719566] (-) TimerEvent: {}
+[1.737340] (realsense2_camera_msgs) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_realsense2_camera_msgs_egg\n'}
+[1.820391] (-) TimerEvent: {}
+[1.824939] (realsense2_camera_msgs) CommandEnded: {'returncode': 0}
+[1.835268] (realsense2_camera_msgs) JobProgress: {'identifier': 'realsense2_camera_msgs', 'progress': 'install'}
+[1.860604] (realsense2_camera_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lac/ros2_ws2/build/realsense2_camera_msgs'], 'cwd': '/home/lac/ros2_ws2/build/realsense2_camera_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/realsense2_camera_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.876917] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.878904] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/ament_index/resource_index/rosidl_interfaces/realsense2_camera_msgs\n'}
+[1.879960] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs\n'}
+[1.881159] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg\n'}
+[1.881353] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/metadata.h\n'}
+[1.881435] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/imu_info.h\n'}
+[1.881502] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail\n'}
+[1.884253] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__functions.h\n'}
+[1.884618] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__struct.h\n'}
+[1.885996] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__functions.c\n'}
+[1.886581] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__functions.h\n'}
+[1.886772] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__functions.c\n'}
+[1.886851] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__functions.c\n'}
+[1.886916] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.h\n'}
+[1.886977] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__struct.h\n'}
+[1.887037] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.h\n'}
+[1.887099] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.h\n'}
+[1.887242] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__struct.h\n'}
+[1.887311] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__functions.h\n'}
+[1.887372] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[1.887434] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/extrinsics.h\n'}
+[1.887494] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv\n'}
+[1.887554] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/device_info.h\n'}
+[1.887613] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail\n'}
+[1.887672] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__functions.c\n'}
+[1.887730] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__struct.h\n'}
+[1.887790] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.h\n'}
+[1.887849] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__functions.h\n'}
+[1.887908] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/library_path.sh\n'}
+[1.889133] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/library_path.dsv\n'}
+[1.890376] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_generator_c.so\n'}
+[1.893885] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs\n'}
+[1.894172] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg\n'}
+[1.894255] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail\n'}
+[1.894321] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_fastrtps_c.h\n'}
+[1.894385] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_c.h\n'}
+[1.894446] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_c.h\n'}
+[1.894521] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[1.894581] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv\n'}
+[1.894650] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail\n'}
+[1.894710] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_fastrtps_c.h\n'}
+[1.895738] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[1.896043] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs\n'}
+[1.896308] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg\n'}
+[1.896390] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail\n'}
+[1.896454] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_introspection_c.h\n'}
+[1.896591] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.c\n'}
+[1.896727] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.c\n'}
+[1.896801] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_c.h\n'}
+[1.896868] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.c\n'}
+[1.896942] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_c.h\n'}
+[1.897012] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[1.897074] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv\n'}
+[1.897206] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail\n'}
+[1.897291] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.c\n'}
+[1.897432] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_introspection_c.h\n'}
+[1.900232] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_introspection_c.so\n'}
+[1.903499] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_c.so\n'}
+[1.903752] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs\n'}
+[1.904023] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg\n'}
+[1.904169] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail\n'}
+[1.904306] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.hpp\n'}
+[1.904615] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__builder.hpp\n'}
+[1.904814] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__traits.hpp\n'}
+[1.904885] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__builder.hpp\n'}
+[1.904946] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__struct.hpp\n'}
+[1.905006] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.hpp\n'}
+[1.905083] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__builder.hpp\n'}
+[1.905207] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__struct.hpp\n'}
+[1.905271] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__struct.hpp\n'}
+[1.905332] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__traits.hpp\n'}
+[1.905392] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__traits.hpp\n'}
+[1.905452] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.hpp\n'}
+[1.905600] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/metadata.hpp\n'}
+[1.905676] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/extrinsics.hpp\n'}
+[1.905738] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[1.905813] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/imu_info.hpp\n'}
+[1.906019] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv\n'}
+[1.906093] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail\n'}
+[1.906156] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__struct.hpp\n'}
+[1.906219] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__builder.hpp\n'}
+[1.906281] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__traits.hpp\n'}
+[1.906342] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.hpp\n'}
+[1.906418] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/device_info.hpp\n'}
+[1.906480] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs\n'}
+[1.906542] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg\n'}
+[1.906678] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail\n'}
+[1.906744] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/dds_fastrtps\n'}
+[1.907303] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.907679] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.908141] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.908326] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[1.908476] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv\n'}
+[1.908649] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail\n'}
+[1.908885] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.909036] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/dds_fastrtps\n'}
+[1.909808] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[1.911476] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs\n'}
+[1.911938] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg\n'}
+[1.912385] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail\n'}
+[1.912562] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.cpp\n'}
+[1.912695] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.cpp\n'}
+[1.912812] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.912928] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.913035] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.cpp\n'}
+[1.914341] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.914643] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv\n'}
+[1.918022] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail\n'}
+[1.918399] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.cpp\n'}
+[1.918607] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.919442] (odom_fil) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.920608] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[1.920802] (-) TimerEvent: {}
+[1.922992] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_cpp.so\n'}
+[1.923279] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/pythonpath.sh\n'}
+[1.923370] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/pythonpath.dsv\n'}
+[1.925795] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.51.1-py3.10.egg-info\n'}
+[1.926128] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.51.1-py3.10.egg-info/top_level.txt\n'}
+[1.926266] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.51.1-py3.10.egg-info/dependency_links.txt\n'}
+[1.927583] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.51.1-py3.10.egg-info/SOURCES.txt\n'}
+[1.928530] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.51.1-py3.10.egg-info/PKG-INFO\n'}
+[1.930036] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs\n'}
+[1.930718] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.932701] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[1.932814] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.932889] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg\n'}
+[1.932953] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_imu_info.py\n'}
+[1.933016] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_extrinsics.py\n'}
+[1.933076] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_extrinsics_s.c\n'}
+[1.933136] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_metadata.py\n'}
+[1.933197] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_imu_info_s.c\n'}
+[1.933355] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_metadata_s.c\n'}
+[1.933430] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/__init__.py\n'}
+[1.933492] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv\n'}
+[1.933553] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/_device_info.py\n'}
+[1.933627] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/__init__.py\n'}
+[1.933688] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/_device_info_s.c\n'}
+[1.933759] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[1.933846] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/__init__.py\n'}
+[1.933910] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/librealsense2_camera_msgs__rosidl_generator_py.so\n'}
+[1.934127] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[1.934282] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[2.020946] (-) TimerEvent: {}
+[2.034978] (realsense2_camera_msgs) StdoutLine: {'line': b"Listing '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs'...\n"}
+[2.035216] (realsense2_camera_msgs) StdoutLine: {'line': b"Listing '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg'...\n"}
+[2.035297] (realsense2_camera_msgs) StdoutLine: {'line': b"Listing '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv'...\n"}
+[2.042732] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[2.045824] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[2.047959] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[2.059609] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_generator_py.so\n'}
+[2.062943] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/ament_index/resource_index/rust_packages/realsense2_camera_msgs\n'}
+[2.063281] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust\n'}
+[2.063373] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/Cargo.toml\n'}
+[2.063483] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src\n'}
+[2.064159] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/msg\n'}
+[2.065515] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/msg/rmw.rs\n'}
+[2.065617] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/lib.rs\n'}
+[2.065687] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/srv.rs\n'}
+[2.065904] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/srv\n'}
+[2.066071] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/srv/rmw.rs\n'}
+[2.066272] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/msg.rs\n'}
+[2.066409] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/build.rs\n'}
+[2.067517] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/IMUInfo.idl\n'}
+[2.068558] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Extrinsics.idl\n'}
+[2.068711] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Metadata.idl\n'}
+[2.068893] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo.idl\n'}
+[2.069426] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/IMUInfo.msg\n'}
+[2.069837] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Extrinsics.msg\n'}
+[2.070860] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Metadata.msg\n'}
+[2.071494] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo.srv\n'}
+[2.072232] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo_Request.msg\n'}
+[2.072796] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo_Response.msg\n'}
+[2.073632] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/ament_index/resource_index/package_run_dependencies/realsense2_camera_msgs\n'}
+[2.074574] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/ament_index/resource_index/parent_prefix_path/realsense2_camera_msgs\n'}
+[2.075190] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/ament_prefix_path.sh\n'}
+[2.076836] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/ament_prefix_path.dsv\n'}
+[2.077233] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/path.sh\n'}
+[2.077794] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/path.dsv\n'}
+[2.078284] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.bash\n'}
+[2.078596] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.sh\n'}
+[2.078986] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.zsh\n'}
+[2.079487] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.dsv\n'}
+[2.080001] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.dsv\n'}
+[2.083086] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/ament_index/resource_index/packages/realsense2_camera_msgs\n'}
+[2.086548] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_cExport.cmake\n'}
+[2.087118] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[2.088913] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[2.089576] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[2.090530] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[2.091381] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[2.092529] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cExport.cmake\n'}
+[2.093176] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[2.094545] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_cppExport.cmake\n'}
+[2.096157] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[2.096490] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[2.097403] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[2.098537] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[2.100063] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[2.100868] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[2.102126] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_pyExport.cmake\n'}
+[2.103029] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[2.103268] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[2.103342] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[2.103957] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[2.104117] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[2.104222] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[2.104816] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[2.105037] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[2.105514] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgsConfig.cmake\n'}
+[2.106232] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgsConfig-version.cmake\n'}
+[2.107098] (realsense2_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.xml\n'}
+[2.112376] (realsense2_camera_msgs) CommandEnded: {'returncode': 0}
+[2.121333] (-) TimerEvent: {}
+[2.192602] (realsense2_camera_msgs) JobEnded: {'identifier': 'realsense2_camera_msgs', 'rc': 0}
+[2.195385] (robot_hokuyo) JobStarted: {'identifier': 'robot_hokuyo'}
+[2.207226] (odom_fil) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.210155] (robot_hokuyo) JobProgress: {'identifier': 'robot_hokuyo', 'progress': 'cmake'}
+[2.214988] (robot_hokuyo) JobProgress: {'identifier': 'robot_hokuyo', 'progress': 'build'}
+[2.215599] (robot_hokuyo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lac/ros2_ws2/build/robot_hokuyo', '--', '-j2', '-l2'], 'cwd': '/home/lac/ros2_ws2/build/robot_hokuyo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/robot_hokuyo'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.222709] (-) TimerEvent: {}
+[2.323428] (-) TimerEvent: {}
+[2.342398] (robot_hokuyo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.362151] (odom_fil) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.375998] (odom_fil) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.412488] (odom_fil) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.424846] (-) TimerEvent: {}
+[2.457736] (odom_fil) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.515505] (odom_fil) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.525354] (-) TimerEvent: {}
+[2.627829] (-) TimerEvent: {}
+[2.696787] (odom_fil) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.740373] (-) TimerEvent: {}
+[2.741943] (odom_fil) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[2.788348] (robot_hokuyo) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.824680] (odom_fil) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[2.837218] (robot_hokuyo) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.842281] (-) TimerEvent: {}
+[2.843850] (robot_hokuyo) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.854172] (odom_fil) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[2.854688] (robot_hokuyo) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.891168] (robot_hokuyo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.915935] (robot_hokuyo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.942790] (-) TimerEvent: {}
+[3.019296] (robot_hokuyo) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.019637] (robot_hokuyo) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[3.043065] (-) TimerEvent: {}
+[3.046505] (odom_fil) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.047990] (odom_fil) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.056859] (robot_hokuyo) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[3.143804] (-) TimerEvent: {}
+[3.227295] (odom_fil) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.229466] (odom_fil) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.244227] (-) TimerEvent: {}
+[3.249198] (robot_hokuyo) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[3.344595] (-) TimerEvent: {}
+[3.394241] (odom_fil) StdoutLine: {'line': b'-- Found robot_localization: 3.5.4 (/opt/ros/humble/share/robot_localization/cmake)\n'}
+[3.406210] (robot_hokuyo) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[3.445000] (-) TimerEvent: {}
+[3.455378] (robot_hokuyo) StdoutLine: {'line': b'-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)\n'}
+[3.469930] (robot_hokuyo) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[3.545342] (-) TimerEvent: {}
+[3.618242] (odom_fil) StdoutLine: {'line': b'-- Found rviz2: 11.2.26 (/opt/ros/humble/share/rviz2/cmake)\n'}
+[3.622581] (odom_fil) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.648000] (-) TimerEvent: {}
+[3.751480] (-) TimerEvent: {}
+[3.759633] (robot_hokuyo) StdoutLine: {'line': b'-- Found rviz_common: 11.2.26 (/opt/ros/humble/share/rviz_common/cmake)\n'}
+[3.771173] (robot_hokuyo) StdoutLine: {'line': b"-- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'\n"}
+[3.789899] (robot_hokuyo) StdoutLine: {'line': b"-- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'\n"}
+[3.795545] (robot_hokuyo) StdoutLine: {'line': b'-- Found OGRE\n'}
+[3.795868] (robot_hokuyo) StdoutLine: {'line': b'--   static     : OFF\n'}
+[3.796086] (robot_hokuyo) StdoutLine: {'line': b'--   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume\n'}
+[3.796258] (robot_hokuyo) StdoutLine: {'line': b'--   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI\n'}
+[3.796543] (robot_hokuyo) StdoutLine: {'line': b'--   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media\n'}
+[3.796793] (robot_hokuyo) StdoutLine: {'line': b'-- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain\n'}
+[3.796878] (robot_hokuyo) StdoutLine: {'line': b'-- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib\n'}
+[3.796941] (robot_hokuyo) StdoutLine: {'line': b'-- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI\n'}
+[3.797005] (robot_hokuyo) StdoutLine: {'line': b'-- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE\n'}
+[3.797064] (robot_hokuyo) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so\n'}
+[3.797125] (robot_hokuyo) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so\n'}
+[3.797184] (robot_hokuyo) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so\n'}
+[3.797320] (robot_hokuyo) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so\n'}
+[3.805321] (robot_hokuyo) StdoutLine: {'line': b'-- Could not find freeimage library\n'}
+[3.828071] (odom_fil) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[3.829443] (odom_fil) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.831105] (odom_fil) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[3.839865] (odom_fil) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.842020] (odom_fil) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.853290] (-) TimerEvent: {}
+[3.855417] (odom_fil) StdoutLine: {'line': b'-- Generating done\n'}
+[3.867687] (odom_fil) StdoutLine: {'line': b'-- Build files have been written to: /home/lac/ros2_ws2/build/odom_fil\n'}
+[3.888994] (odom_fil) CommandEnded: {'returncode': 0}
+[3.889966] (odom_fil) JobProgress: {'identifier': 'odom_fil', 'progress': 'build'}
+[3.896465] (odom_fil) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lac/ros2_ws2/build/odom_fil', '--', '-j2', '-l2'], 'cwd': '/home/lac/ros2_ws2/build/odom_fil', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/odom_fil'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.953885] (-) TimerEvent: {}
+[3.996925] (odom_fil) CommandEnded: {'returncode': 0}
+[4.004354] (odom_fil) JobProgress: {'identifier': 'odom_fil', 'progress': 'install'}
+[4.004396] (odom_fil) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lac/ros2_ws2/build/odom_fil'], 'cwd': '/home/lac/ros2_ws2/build/odom_fil', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/odom_fil'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[4.022361] (odom_fil) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.022601] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/config\n'}
+[4.022803] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/config/ekf.0\n'}
+[4.022927] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/config/t265_params.yaml\n'}
+[4.023099] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/launch\n'}
+[4.023180] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/launch/odomfilter_launch.py\n'}
+[4.024174] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/launch/t265_odom_rviz.launch.py\n'}
+[4.024655] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/ament_index/resource_index/package_run_dependencies/odom_fil\n'}
+[4.024839] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/ament_index/resource_index/parent_prefix_path/odom_fil\n'}
+[4.024948] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/environment/ament_prefix_path.sh\n'}
+[4.025094] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/environment/ament_prefix_path.dsv\n'}
+[4.025163] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/environment/path.sh\n'}
+[4.025224] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/environment/path.dsv\n'}
+[4.026538] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/local_setup.bash\n'}
+[4.026641] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/local_setup.sh\n'}
+[4.026711] (robot_hokuyo) StdoutLine: {'line': b'-- library: /usr/lib/x86_64-linux-gnu/libcurl.so\n'}
+[4.026791] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/local_setup.zsh\n'}
+[4.026974] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/local_setup.dsv\n'}
+[4.027048] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/package.dsv\n'}
+[4.027308] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/ament_index/resource_index/packages/odom_fil\n'}
+[4.027518] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/cmake/odom_filConfig.cmake\n'}
+[4.027745] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/cmake/odom_filConfig-version.cmake\n'}
+[4.027875] (odom_fil) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/package.xml\n'}
+[4.030542] (odom_fil) CommandEnded: {'returncode': 0}
+[4.056100] (-) TimerEvent: {}
+[4.065469] (odom_fil) JobEnded: {'identifier': 'odom_fil', 'rc': 0}
+[4.066757] (realsense2_camera) JobStarted: {'identifier': 'realsense2_camera'}
+[4.099937] (realsense2_camera) JobProgress: {'identifier': 'realsense2_camera', 'progress': 'cmake'}
+[4.104451] (realsense2_camera) JobProgress: {'identifier': 'realsense2_camera', 'progress': 'build'}
+[4.104848] (realsense2_camera) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lac/ros2_ws2/build/realsense2_camera', '--', '-j2', '-l2'], 'cwd': '/home/lac/ros2_ws2/build/realsense2_camera', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/realsense2_camera'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[4.106812] (robot_hokuyo) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[4.148730] (robot_hokuyo) StdoutLine: {'line': b'-- Found rviz_default_plugins: 11.2.26 (/opt/ros/humble/share/rviz_default_plugins/cmake)\n'}
+[4.156618] (-) TimerEvent: {}
+[4.229034] (realsense2_camera) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera_node\x1b[0m\n'}
+[4.257416] (-) TimerEvent: {}
+[4.271775] (realsense2_camera) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target realsense2_camera\x1b[0m\n'}
+[4.331025] (realsense2_camera) StdoutLine: {'line': b'[ 12%] Built target realsense2_camera_node\n'}
+[4.358214] (-) TimerEvent: {}
+[4.410234] (robot_hokuyo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[4.462083] (realsense2_camera) StdoutLine: {'line': b'[100%] Built target realsense2_camera\n'}
+[4.462309] (-) TimerEvent: {}
+[4.478391] (realsense2_camera) CommandEnded: {'returncode': 0}
+[4.483873] (realsense2_camera) JobProgress: {'identifier': 'realsense2_camera', 'progress': 'install'}
+[4.484283] (realsense2_camera) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lac/ros2_ws2/build/realsense2_camera'], 'cwd': '/home/lac/ros2_ws2/build/realsense2_camera', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/realsense2_camera'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[4.507631] (realsense2_camera) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[4.511174] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/lib/realsense2_camera/realsense2_camera_node\n'}
+[4.515601] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/lib/librealsense2_camera.so\n'}
+[4.516061] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include\n'}
+[4.518982] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/ros_param_backend.h\n'}
+[4.519571] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/realsense_node_factory.h\n'}
+[4.519776] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/ros_sensor.h\n'}
+[4.519931] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/ros_utils.h\n'}
+[4.520422] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/sensor_params.h\n'}
+[4.521032] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/image_publisher.h\n'}
+[4.521639] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/t265_realsense_node.h\n'}
+[4.522310] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/constants.h\n'}
+[4.522661] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/base_realsense_node.h\n'}
+[4.523023] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/profile_manager.h\n'}
+[4.523154] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/named_filter.h\n'}
+[4.523270] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/include/dynamic_params.h\n'}
+[4.523337] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch\n'}
+[4.523398] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch/rs_d400_and_t265_launch.py\n'}
+[4.523459] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch/rs_launch.py\n'}
+[4.523534] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch/default.rviz\n'}
+[4.523594] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch/rs_intra_process_demo_launch.py\n'}
+[4.523654] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/launch/rs_multi_camera_launch.py\n'}
+[4.525060] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/library_path.sh\n'}
+[4.525570] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/library_path.dsv\n'}
+[4.526155] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/ament_index/resource_index/package_run_dependencies/realsense2_camera\n'}
+[4.529811] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/ament_index/resource_index/parent_prefix_path/realsense2_camera\n'}
+[4.530186] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/ament_prefix_path.sh\n'}
+[4.530442] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/ament_prefix_path.dsv\n'}
+[4.530923] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/path.sh\n'}
+[4.531017] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/environment/path.dsv\n'}
+[4.531086] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/local_setup.bash\n'}
+[4.531150] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/local_setup.sh\n'}
+[4.531352] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/local_setup.zsh\n'}
+[4.531515] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/local_setup.dsv\n'}
+[4.531585] (realsense2_camera) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/package.dsv\n'}
+[4.533058] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/ament_index/resource_index/packages/realsense2_camera\n'}
+[4.533238] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/ament_index/resource_index/rclcpp_components/realsense2_camera\n'}
+[4.533316] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[4.533388] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[4.533706] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[4.533806] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/cmake/realsense2_cameraConfig.cmake\n'}
+[4.533870] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/cmake/realsense2_cameraConfig-version.cmake\n'}
+[4.533931] (realsense2_camera) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera/share/realsense2_camera/package.xml\n'}
+[4.537779] (realsense2_camera) CommandEnded: {'returncode': 0}
+[4.564008] (-) TimerEvent: {}
+[4.586261] (realsense2_camera) JobEnded: {'identifier': 'realsense2_camera', 'rc': 0}
+[4.593440] (realsense2_description) JobStarted: {'identifier': 'realsense2_description'}
+[4.616056] (realsense2_description) JobProgress: {'identifier': 'realsense2_description', 'progress': 'cmake'}
+[4.618028] (realsense2_description) JobProgress: {'identifier': 'realsense2_description', 'progress': 'build'}
+[4.618937] (realsense2_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lac/ros2_ws2/build/realsense2_description', '--', '-j2', '-l2'], 'cwd': '/home/lac/ros2_ws2/build/realsense2_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/realsense2_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[4.661236] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[4.661682] (robot_hokuyo) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/c;/home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/cpp;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/lidar;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/robot;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/ros;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/rviz;/home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/slam\n'}
+[4.661836] (robot_hokuyo) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[4.664323] (-) TimerEvent: {}
+[4.670962] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[4.684054] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[4.690886] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[4.764862] (-) TimerEvent: {}
+[4.772315] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[4.773475] (robot_hokuyo) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[4.781784] (realsense2_description) CommandEnded: {'returncode': 0}
+[4.784845] (robot_hokuyo) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[4.790342] (realsense2_description) JobProgress: {'identifier': 'realsense2_description', 'progress': 'install'}
+[4.790500] (realsense2_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lac/ros2_ws2/build/realsense2_description'], 'cwd': '/home/lac/ros2_ws2/build/realsense2_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/realsense2_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/lac/ros2_ws2/install/realsense2_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[4.792596] (robot_hokuyo) StdoutLine: {'line': b'-- Configuring done\n'}
+[4.809677] (realsense2_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.812109] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/launch\n'}
+[4.812536] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/launch/launch_utils.py\n'}
+[4.812868] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/launch/view_model.launch.py\n'}
+[4.813027] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/meshes\n'}
+[4.813949] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/meshes/plug_collision.stl\n'}
+[4.814429] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/meshes/l515.dae\n'}
+[4.814760] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/meshes/plug.stl\n'}
+[4.815848] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/meshes/d435.dae\n'}
+[4.816238] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/meshes/d455.stl\n'}
+[4.818467] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/meshes/d415.stl\n'}
+[4.818596] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/rviz\n'}
+[4.818781] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/rviz/urdf.rviz\n'}
+[4.818863] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf\n'}
+[4.819126] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/test_d435_camera.urdf.xacro\n'}
+[4.819330] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/test_d415_camera.urdf.xacro\n'}
+[4.820229] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/_l515.urdf.xacro\n'}
+[4.820696] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/_r430.urdf.xacro\n'}
+[4.821199] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/_d455.urdf.xacro\n'}
+[4.821582] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/test_r430_camera.urdf.xacro\n'}
+[4.823939] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/_d435i.urdf.xacro\n'}
+[4.824516] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/test_l515_camera.urdf.xacro\n'}
+[4.827182] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/test_d435_multiple_cameras.urdf.xacro\n'}
+[4.827417] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/_d435i_imu_modules.urdf.xacro\n'}
+[4.827581] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/test_d455_camera.urdf.xacro\n'}
+[4.828069] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/test_r410_camera.urdf.xacro\n'}
+[4.828292] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/_materials.urdf.xacro\n'}
+[4.828497] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/test_d435i_camera.urdf.xacro\n'}
+[4.828644] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/_usb_plug.urdf.xacro\n'}
+[4.828845] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/_r410.urdf.xacro\n'}
+[4.828972] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/_d415.urdf.xacro\n'}
+[4.829114] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/urdf/_d435.urdf.xacro\n'}
+[4.829256] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/ament_index/resource_index/package_run_dependencies/realsense2_description\n'}
+[4.829399] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/ament_index/resource_index/parent_prefix_path/realsense2_description\n'}
+[4.829573] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/environment/ament_prefix_path.sh\n'}
+[4.830497] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/environment/ament_prefix_path.dsv\n'}
+[4.831214] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/environment/path.sh\n'}
+[4.832016] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/environment/path.dsv\n'}
+[4.832282] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/local_setup.bash\n'}
+[4.832936] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/local_setup.sh\n'}
+[4.833153] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/local_setup.zsh\n'}
+[4.833621] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/local_setup.dsv\n'}
+[4.833897] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/package.dsv\n'}
+[4.834462] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/ament_index/resource_index/packages/realsense2_description\n'}
+[4.835065] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/cmake/realsense2_descriptionConfig.cmake\n'}
+[4.835345] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/cmake/realsense2_descriptionConfig-version.cmake\n'}
+[4.836023] (realsense2_description) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/realsense2_description/share/realsense2_description/package.xml\n'}
+[4.837968] (realsense2_description) CommandEnded: {'returncode': 0}
+[4.865427] (-) TimerEvent: {}
+[4.878478] (realsense2_description) JobEnded: {'identifier': 'realsense2_description', 'rc': 0}
+[4.965701] (-) TimerEvent: {}
+[5.063582] (robot_hokuyo) StdoutLine: {'line': b'-- Generating done\n'}
+[5.065894] (-) TimerEvent: {}
+[5.086262] (robot_hokuyo) StdoutLine: {'line': b'-- Build files have been written to: /home/lac/ros2_ws2/build/robot_hokuyo\n'}
+[5.164541] (robot_hokuyo) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target publish_lidar\x1b[0m\n'}
+[5.164813] (robot_hokuyo) StdoutLine: {'line': b'[  7%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target tcp_client\x1b[0m\n'}
+[5.166446] (-) TimerEvent: {}
+[5.203655] (robot_hokuyo) StdoutLine: {'line': b'[  7%] Built target tcp_client_autogen\n'}
+[5.216248] (robot_hokuyo) StdoutLine: {'line': b'[  7%] Built target publish_lidar_autogen\n'}
+[5.248502] (robot_hokuyo) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target fake_odom\x1b[0m\n'}
+[5.254081] (robot_hokuyo) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target robot_gui\x1b[0m\n'}
+[5.267006] (-) TimerEvent: {}
+[5.274563] (robot_hokuyo) StdoutLine: {'line': b'AutoGen warning: "SRC:/QTApp/robot_gui/ros/ros_manager.h" is empty.\n'}
+[5.274996] (robot_hokuyo) StdoutLine: {'line': b'\n'}
+[5.294581] (robot_hokuyo) StdoutLine: {'line': b'[ 14%] Built target fake_odom_autogen\n'}
+[5.317202] (robot_hokuyo) StdoutLine: {'line': b"AutoUic: /home/lac/ros2_ws2/src/robot_hokuyo/QTApp/robot_gui/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget1'.\n"}
+[5.351245] (robot_hokuyo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target publish_lidar\x1b[0m\n'}
+[5.368467] (-) TimerEvent: {}
+[5.401950] (robot_hokuyo) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/publish_lidar.dir/src/publish_lidar.cpp.o\x1b[0m\n'}
+[5.470093] (-) TimerEvent: {}
+[5.570761] (-) TimerEvent: {}
+[5.671326] (-) TimerEvent: {}
+[5.774201] (-) TimerEvent: {}
+[5.877458] (-) TimerEvent: {}
+[5.979114] (-) TimerEvent: {}
+[6.081394] (-) TimerEvent: {}
+[6.181899] (-) TimerEvent: {}
+[6.284095] (-) TimerEvent: {}
+[6.385234] (-) TimerEvent: {}
+[6.486425] (-) TimerEvent: {}
+[6.588469] (-) TimerEvent: {}
+[6.688918] (-) TimerEvent: {}
+[6.789484] (-) TimerEvent: {}
+[6.894855] (-) TimerEvent: {}
+[6.996279] (-) TimerEvent: {}
+[7.096985] (-) TimerEvent: {}
+[7.198226] (-) TimerEvent: {}
+[7.298937] (-) TimerEvent: {}
+[7.401152] (-) TimerEvent: {}
+[7.502433] (-) TimerEvent: {}
+[7.561662] (robot_hokuyo) StdoutLine: {'line': b'[ 17%] Built target robot_gui_autogen\n'}
+[7.585827] (robot_hokuyo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tcp_client\x1b[0m\n'}
+[7.603137] (-) TimerEvent: {}
+[7.616506] (robot_hokuyo) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/tcp_client.dir/src/tcp_client.cpp.o\x1b[0m\n'}
+[7.722283] (-) TimerEvent: {}
+[7.822820] (-) TimerEvent: {}
+[7.923348] (-) TimerEvent: {}
+[8.026117] (-) TimerEvent: {}
+[8.126652] (-) TimerEvent: {}
+[8.227163] (-) TimerEvent: {}
+[8.327838] (-) TimerEvent: {}
+[8.428537] (-) TimerEvent: {}
+[8.529419] (-) TimerEvent: {}
+[8.632315] (-) TimerEvent: {}
+[8.816856] (-) TimerEvent: {}
+[8.917604] (-) TimerEvent: {}
+[9.018170] (-) TimerEvent: {}
+[9.121038] (-) TimerEvent: {}
+[9.222081] (-) TimerEvent: {}
+[9.322800] (-) TimerEvent: {}
+[9.423524] (-) TimerEvent: {}
+[9.526235] (-) TimerEvent: {}
+[9.627060] (-) TimerEvent: {}
+[9.903966] (-) TimerEvent: {}
+[10.004942] (-) TimerEvent: {}
+[10.107659] (-) TimerEvent: {}
+[10.208241] (-) TimerEvent: {}
+[10.308842] (-) TimerEvent: {}
+[10.411759] (-) TimerEvent: {}
+[10.513234] (-) TimerEvent: {}
+[10.613846] (-) TimerEvent: {}
+[10.715931] (-) TimerEvent: {}
+[10.818565] (-) TimerEvent: {}
+[10.919453] (-) TimerEvent: {}
+[11.021290] (-) TimerEvent: {}
+[11.122244] (-) TimerEvent: {}
+[11.223311] (-) TimerEvent: {}
+[11.324575] (-) TimerEvent: {}
+[11.426862] (-) TimerEvent: {}
+[11.528742] (-) TimerEvent: {}
+[11.629610] (-) TimerEvent: {}
+[11.730616] (-) TimerEvent: {}
+[11.832556] (-) TimerEvent: {}
+[11.933566] (-) TimerEvent: {}
+[12.037108] (-) TimerEvent: {}
+[12.138759] (-) TimerEvent: {}
+[12.240075] (-) TimerEvent: {}
+[12.342649] (-) TimerEvent: {}
+[12.443577] (-) TimerEvent: {}
+[12.544759] (-) TimerEvent: {}
+[12.645539] (-) TimerEvent: {}
+[12.748522] (-) TimerEvent: {}
+[12.849804] (-) TimerEvent: {}
+[12.964571] (-) TimerEvent: {}
+[13.067479] (-) TimerEvent: {}
+[13.168197] (-) TimerEvent: {}
+[13.269448] (-) TimerEvent: {}
+[13.372052] (-) TimerEvent: {}
+[13.472845] (-) TimerEvent: {}
+[13.576268] (-) TimerEvent: {}
+[13.677458] (-) TimerEvent: {}
+[13.816261] (-) TimerEvent: {}
+[13.919739] (-) TimerEvent: {}
+[14.020651] (-) TimerEvent: {}
+[14.121450] (-) TimerEvent: {}
+[14.222419] (-) TimerEvent: {}
+[14.323432] (-) TimerEvent: {}
+[14.425822] (-) TimerEvent: {}
+[14.527355] (-) TimerEvent: {}
+[14.627854] (-) TimerEvent: {}
+[14.685472] (robot_hokuyo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lac/ros2_ws2/src/robot_hokuyo/src/publish_lidar.cpp:22:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid print_data(urg_t*, long int*, int, long int)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[14.685808] (robot_hokuyo) StderrLine: {'line': b'   22 | static void \x1b[01;35m\x1b[Kprint_data\x1b[m\x1b[K(urg_t *urg, long data[], int data_n, long time_stamp)\n'}
+[14.686202] (robot_hokuyo) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[14.728602] (-) TimerEvent: {}
+[14.945932] (-) TimerEvent: {}
+[15.054221] (-) TimerEvent: {}
+[15.155167] (-) TimerEvent: {}
+[15.258881] (-) TimerEvent: {}
+[15.360107] (-) TimerEvent: {}
+[15.460978] (-) TimerEvent: {}
+[15.562076] (-) TimerEvent: {}
+[15.663204] (-) TimerEvent: {}
+[15.892835] (-) TimerEvent: {}
+[15.997157] (-) TimerEvent: {}
+[16.097914] (-) TimerEvent: {}
+[16.198514] (-) TimerEvent: {}
+[16.301054] (-) TimerEvent: {}
+[16.402156] (-) TimerEvent: {}
+[16.502938] (-) TimerEvent: {}
+[16.605177] (-) TimerEvent: {}
+[16.705790] (-) TimerEvent: {}
+[16.813205] (-) TimerEvent: {}
+[16.914967] (-) TimerEvent: {}
+[17.017657] (-) TimerEvent: {}
+[17.118792] (-) TimerEvent: {}
+[17.219539] (-) TimerEvent: {}
+[17.320523] (-) TimerEvent: {}
+[17.421012] (-) TimerEvent: {}
+[17.521958] (-) TimerEvent: {}
+[17.624881] (-) TimerEvent: {}
+[17.725847] (-) TimerEvent: {}
+[17.826546] (-) TimerEvent: {}
+[17.933600] (robot_hokuyo) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_sensor.c.o\x1b[0m\n'}
+[17.933861] (-) TimerEvent: {}
+[18.034762] (-) TimerEvent: {}
+[18.058633] (robot_hokuyo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/c/urg_sensor.c:1349:8:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktype qualifiers ignored on function return type [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers\x07-Wignored-qualifiers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[18.058825] (robot_hokuyo) StderrLine: {'line': b' 1349 | static \x1b[01;35m\x1b[Kconst\x1b[m\x1b[K int receive_II_command_response(urg_t *urg,\n'}
+[18.058900] (robot_hokuyo) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[18.136251] (-) TimerEvent: {}
+[18.220243] (robot_hokuyo) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_utils.c.o\x1b[0m\n'}
+[18.236811] (-) TimerEvent: {}
+[18.337485] (-) TimerEvent: {}
+[18.372191] (robot_hokuyo) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_connection.c.o\x1b[0m\n'}
+[18.440086] (-) TimerEvent: {}
+[18.479665] (robot_hokuyo) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_serial.c.o\x1b[0m\n'}
+[18.540626] (-) TimerEvent: {}
+[18.601581] (robot_hokuyo) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_tcpclient.c.o\x1b[0m\n'}
+[18.641091] (-) TimerEvent: {}
+[18.784139] (-) TimerEvent: {}
+[18.864776] (robot_hokuyo) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/publish_lidar.dir/include/lidar_hokuyo/c/urg_ring_buffer.c.o\x1b[0m\n'}
+[18.885282] (-) TimerEvent: {}
+[18.914214] (robot_hokuyo) StdoutLine: {'line': b'[ 46%] \x1b[32m\x1b[1mLinking CXX executable publish_lidar\x1b[0m\n'}
+[18.985454] (-) TimerEvent: {}
+[19.087668] (-) TimerEvent: {}
+[19.188210] (-) TimerEvent: {}
+[19.289232] (-) TimerEvent: {}
+[19.391998] (-) TimerEvent: {}
+[19.492516] (-) TimerEvent: {}
+[19.495181] (robot_hokuyo) StdoutLine: {'line': b'[ 50%] Built target publish_lidar\n'}
+[19.524471] (robot_hokuyo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fake_odom\x1b[0m\n'}
+[19.565395] (robot_hokuyo) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/fake_odom.dir/src/fake_odom.cpp.o\x1b[0m\n'}
+[19.593042] (-) TimerEvent: {}
+[19.693701] (-) TimerEvent: {}
+[19.795027] (-) TimerEvent: {}
+[19.895526] (-) TimerEvent: {}
+[19.998281] (-) TimerEvent: {}
+[20.098743] (-) TimerEvent: {}
+[20.200497] (-) TimerEvent: {}
+[20.301463] (-) TimerEvent: {}
+[20.402710] (-) TimerEvent: {}
+[20.418995] (robot_hokuyo) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX executable tcp_client\x1b[0m\n'}
+[20.503760] (-) TimerEvent: {}
+[20.605971] (-) TimerEvent: {}
+[20.765340] (-) TimerEvent: {}
+[20.868897] (-) TimerEvent: {}
+[20.969640] (-) TimerEvent: {}
+[21.070647] (-) TimerEvent: {}
+[21.171370] (-) TimerEvent: {}
+[21.240324] (robot_hokuyo) StdoutLine: {'line': b'[ 60%] Built target tcp_client\n'}
+[21.274145] (-) TimerEvent: {}
+[21.274445] (robot_hokuyo) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target robot_gui\x1b[0m\n'}
+[21.337556] (robot_hokuyo) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/robot_gui_autogen/mocs_compilation.cpp.o\x1b[0m\n'}
+[21.374339] (-) TimerEvent: {}
+[21.475366] (-) TimerEvent: {}
+[21.576414] (-) TimerEvent: {}
+[21.677320] (-) TimerEvent: {}
+[21.778257] (-) TimerEvent: {}
+[21.881602] (-) TimerEvent: {}
+[21.982289] (-) TimerEvent: {}
+[22.082939] (-) TimerEvent: {}
+[22.183623] (-) TimerEvent: {}
+[22.284455] (-) TimerEvent: {}
+[22.389392] (-) TimerEvent: {}
+[22.490240] (-) TimerEvent: {}
+[22.591126] (-) TimerEvent: {}
+[22.691987] (-) TimerEvent: {}
+[22.806008] (-) TimerEvent: {}
+[22.909065] (-) TimerEvent: {}
+[23.010201] (-) TimerEvent: {}
+[23.111127] (-) TimerEvent: {}
+[23.212075] (-) TimerEvent: {}
+[23.313351] (-) TimerEvent: {}
+[23.414730] (-) TimerEvent: {}
+[23.516206] (-) TimerEvent: {}
+[23.617025] (-) TimerEvent: {}
+[23.800192] (-) TimerEvent: {}
+[23.901089] (-) TimerEvent: {}
+[24.001739] (-) TimerEvent: {}
+[24.103501] (-) TimerEvent: {}
+[24.204543] (-) TimerEvent: {}
+[24.305844] (-) TimerEvent: {}
+[24.408742] (-) TimerEvent: {}
+[24.509692] (-) TimerEvent: {}
+[24.614181] (-) TimerEvent: {}
+[24.717926] (-) TimerEvent: {}
+[24.818643] (-) TimerEvent: {}
+[24.920447] (-) TimerEvent: {}
+[25.022187] (-) TimerEvent: {}
+[25.124734] (-) TimerEvent: {}
+[25.225877] (-) TimerEvent: {}
+[25.326612] (-) TimerEvent: {}
+[25.428594] (-) TimerEvent: {}
+[25.532010] (-) TimerEvent: {}
+[25.632881] (-) TimerEvent: {}
+[25.824228] (-) TimerEvent: {}
+[25.927701] (-) TimerEvent: {}
+[26.030641] (-) TimerEvent: {}
+[26.131701] (-) TimerEvent: {}
+[26.232458] (-) TimerEvent: {}
+[26.333271] (-) TimerEvent: {}
+[26.435330] (-) TimerEvent: {}
+[26.536048] (-) TimerEvent: {}
+[26.636631] (-) TimerEvent: {}
+[26.737539] (-) TimerEvent: {}
+[26.838269] (-) TimerEvent: {}
+[26.941753] (-) TimerEvent: {}
+[27.042780] (-) TimerEvent: {}
+[27.143768] (-) TimerEvent: {}
+[27.244210] (-) TimerEvent: {}
+[27.346844] (-) TimerEvent: {}
+[27.447454] (-) TimerEvent: {}
+[27.548428] (-) TimerEvent: {}
+[27.649133] (-) TimerEvent: {}
+[27.799399] (-) TimerEvent: {}
+[27.903641] (-) TimerEvent: {}
+[28.006899] (-) TimerEvent: {}
+[28.107848] (-) TimerEvent: {}
+[28.208815] (-) TimerEvent: {}
+[28.311060] (-) TimerEvent: {}
+[28.412777] (-) TimerEvent: {}
+[28.513865] (-) TimerEvent: {}
+[28.616073] (-) TimerEvent: {}
+[28.799152] (-) TimerEvent: {}
+[28.903177] (-) TimerEvent: {}
+[29.007252] (-) TimerEvent: {}
+[29.108874] (-) TimerEvent: {}
+[29.209485] (-) TimerEvent: {}
+[29.310241] (-) TimerEvent: {}
+[29.412847] (-) TimerEvent: {}
+[29.513598] (-) TimerEvent: {}
+[29.614175] (-) TimerEvent: {}
+[29.715239] (-) TimerEvent: {}
+[29.855407] (-) TimerEvent: {}
+[29.956545] (-) TimerEvent: {}
+[30.057172] (-) TimerEvent: {}
+[30.163778] (-) TimerEvent: {}
+[30.264599] (-) TimerEvent: {}
+[30.366106] (-) TimerEvent: {}
+[30.469551] (-) TimerEvent: {}
+[30.570121] (-) TimerEvent: {}
+[30.671163] (-) TimerEvent: {}
+[30.774344] (-) TimerEvent: {}
+[30.877766] (-) TimerEvent: {}
+[30.979533] (-) TimerEvent: {}
+[31.080949] (-) TimerEvent: {}
+[31.181812] (-) TimerEvent: {}
+[31.282648] (-) TimerEvent: {}
+[31.384084] (-) TimerEvent: {}
+[31.485616] (-) TimerEvent: {}
+[31.586312] (-) TimerEvent: {}
+[31.754984] (-) TimerEvent: {}
+[31.855794] (-) TimerEvent: {}
+[31.958274] (-) TimerEvent: {}
+[32.058940] (-) TimerEvent: {}
+[32.159548] (-) TimerEvent: {}
+[32.260337] (-) TimerEvent: {}
+[32.362930] (-) TimerEvent: {}
+[32.463899] (-) TimerEvent: {}
+[32.566234] (-) TimerEvent: {}
+[32.671039] (-) TimerEvent: {}
+[32.779111] (-) TimerEvent: {}
+[32.884819] (-) TimerEvent: {}
+[32.988918] (-) TimerEvent: {}
+[33.094513] (-) TimerEvent: {}
+[33.197064] (-) TimerEvent: {}
+[33.298498] (-) TimerEvent: {}
+[33.401278] (-) TimerEvent: {}
+[33.503128] (-) TimerEvent: {}
+[33.605065] (-) TimerEvent: {}
+[33.706964] (-) TimerEvent: {}
+[34.087426] (-) TimerEvent: {}
+[34.189070] (-) TimerEvent: {}
+[34.289938] (-) TimerEvent: {}
+[34.392775] (robot_hokuyo) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/main.cpp.o\x1b[0m\n'}
+[34.393266] (-) TimerEvent: {}
+[34.496858] (-) TimerEvent: {}
+[34.599617] (-) TimerEvent: {}
+[34.702145] (-) TimerEvent: {}
+[34.808037] (-) TimerEvent: {}
+[34.911409] (-) TimerEvent: {}
+[35.015239] (-) TimerEvent: {}
+[35.116594] (-) TimerEvent: {}
+[35.218717] (-) TimerEvent: {}
+[35.322690] (-) TimerEvent: {}
+[35.424705] (-) TimerEvent: {}
+[35.527000] (-) TimerEvent: {}
+[35.631047] (-) TimerEvent: {}
+[35.745964] (-) TimerEvent: {}
+[35.850162] (-) TimerEvent: {}
+[35.954920] (-) TimerEvent: {}
+[36.058835] (-) TimerEvent: {}
+[36.160015] (-) TimerEvent: {}
+[36.273507] (-) TimerEvent: {}
+[36.378158] (-) TimerEvent: {}
+[36.481323] (-) TimerEvent: {}
+[36.594619] (-) TimerEvent: {}
+[36.699417] (-) TimerEvent: {}
+[37.041877] (-) TimerEvent: {}
+[37.142632] (-) TimerEvent: {}
+[37.243880] (-) TimerEvent: {}
+[37.346817] (-) TimerEvent: {}
+[37.447969] (-) TimerEvent: {}
+[37.549263] (-) TimerEvent: {}
+[37.652607] (-) TimerEvent: {}
+[37.753186] (-) TimerEvent: {}
+[37.854322] (-) TimerEvent: {}
+[37.955088] (-) TimerEvent: {}
+[38.055902] (-) TimerEvent: {}
+[38.157975] (-) TimerEvent: {}
+[38.258553] (-) TimerEvent: {}
+[38.359409] (-) TimerEvent: {}
+[38.462617] (-) TimerEvent: {}
+[38.566300] (-) TimerEvent: {}
+[38.666754] (-) TimerEvent: {}
+[38.868156] (-) TimerEvent: {}
+[38.974158] (-) TimerEvent: {}
+[39.074784] (-) TimerEvent: {}
+[39.175524] (-) TimerEvent: {}
+[39.276376] (-) TimerEvent: {}
+[39.378337] (-) TimerEvent: {}
+[39.479388] (-) TimerEvent: {}
+[39.582067] (-) TimerEvent: {}
+[39.824018] (-) TimerEvent: {}
+[39.924597] (-) TimerEvent: {}
+[40.025055] (-) TimerEvent: {}
+[40.125907] (-) TimerEvent: {}
+[40.226458] (-) TimerEvent: {}
+[40.326832] (-) TimerEvent: {}
+[40.427933] (-) TimerEvent: {}
+[40.529256] (-) TimerEvent: {}
+[40.629884] (-) TimerEvent: {}
+[40.802968] (-) TimerEvent: {}
+[40.905347] (-) TimerEvent: {}
+[41.008737] (-) TimerEvent: {}
+[41.109692] (-) TimerEvent: {}
+[41.210745] (-) TimerEvent: {}
+[41.313711] (-) TimerEvent: {}
+[41.415843] (-) TimerEvent: {}
+[41.516514] (-) TimerEvent: {}
+[41.620101] (-) TimerEvent: {}
+[41.803274] (-) TimerEvent: {}
+[41.904404] (-) TimerEvent: {}
+[42.005263] (-) TimerEvent: {}
+[42.107032] (-) TimerEvent: {}
+[42.209610] (-) TimerEvent: {}
+[42.310657] (-) TimerEvent: {}
+[42.413886] (-) TimerEvent: {}
+[42.514744] (-) TimerEvent: {}
+[42.618129] (-) TimerEvent: {}
+[42.719234] (-) TimerEvent: {}
+[42.827008] (-) TimerEvent: {}
+[42.930889] (-) TimerEvent: {}
+[43.032446] (-) TimerEvent: {}
+[43.138883] (-) TimerEvent: {}
+[43.239830] (-) TimerEvent: {}
+[43.340783] (-) TimerEvent: {}
+[43.443641] (-) TimerEvent: {}
+[43.544131] (-) TimerEvent: {}
+[43.644594] (-) TimerEvent: {}
+[43.745195] (-) TimerEvent: {}
+[43.848304] (-) TimerEvent: {}
+[43.949412] (-) TimerEvent: {}
+[44.053402] (-) TimerEvent: {}
+[44.157285] (-) TimerEvent: {}
+[44.257970] (-) TimerEvent: {}
+[44.362621] (-) TimerEvent: {}
+[44.466589] (-) TimerEvent: {}
+[44.567111] (-) TimerEvent: {}
+[44.739457] (-) TimerEvent: {}
+[44.842759] (-) TimerEvent: {}
+[44.943336] (-) TimerEvent: {}
+[45.045411] (-) TimerEvent: {}
+[45.146077] (-) TimerEvent: {}
+[45.246630] (-) TimerEvent: {}
+[45.348777] (-) TimerEvent: {}
+[45.450442] (-) TimerEvent: {}
+[45.551248] (-) TimerEvent: {}
+[45.651723] (-) TimerEvent: {}
+[45.805439] (-) TimerEvent: {}
+[45.906339] (-) TimerEvent: {}
+[46.008897] (-) TimerEvent: {}
+[46.109747] (-) TimerEvent: {}
+[46.210252] (-) TimerEvent: {}
+[46.313309] (-) TimerEvent: {}
+[46.413970] (-) TimerEvent: {}
+[46.514535] (-) TimerEvent: {}
+[46.593091] (robot_hokuyo) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX executable fake_odom\x1b[0m\n'}
+[46.614886] (-) TimerEvent: {}
+[46.715542] (-) TimerEvent: {}
+[47.225398] (-) TimerEvent: {}
+[47.327936] (-) TimerEvent: {}
+[47.428862] (-) TimerEvent: {}
+[47.529843] (-) TimerEvent: {}
+[47.632988] (-) TimerEvent: {}
+[47.756654] (-) TimerEvent: {}
+[47.857712] (-) TimerEvent: {}
+[47.959526] (-) TimerEvent: {}
+[48.064298] (-) TimerEvent: {}
+[48.164851] (-) TimerEvent: {}
+[48.265635] (-) TimerEvent: {}
+[48.312847] (robot_hokuyo) StdoutLine: {'line': b'[ 75%] Built target fake_odom\n'}
+[48.329201] (robot_hokuyo) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/mainwindow.cpp.o\x1b[0m\n'}
+[48.366002] (-) TimerEvent: {}
+[48.468630] (-) TimerEvent: {}
+[48.570399] (-) TimerEvent: {}
+[48.670988] (-) TimerEvent: {}
+[48.771662] (-) TimerEvent: {}
+[48.872271] (-) TimerEvent: {}
+[48.974698] (-) TimerEvent: {}
+[49.075202] (-) TimerEvent: {}
+[49.176012] (-) TimerEvent: {}
+[49.277287] (-) TimerEvent: {}
+[49.381229] (-) TimerEvent: {}
+[49.485070] (-) TimerEvent: {}
+[49.526043] (robot_hokuyo) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/lidar/lidar_manager.cpp.o\x1b[0m\n'}
+[49.585680] (-) TimerEvent: {}
+[49.686454] (-) TimerEvent: {}
+[49.787229] (-) TimerEvent: {}
+[49.888126] (-) TimerEvent: {}
+[49.990011] (-) TimerEvent: {}
+[50.090843] (-) TimerEvent: {}
+[50.191697] (-) TimerEvent: {}
+[50.295150] (-) TimerEvent: {}
+[50.395833] (-) TimerEvent: {}
+[50.496479] (-) TimerEvent: {}
+[50.597574] (-) TimerEvent: {}
+[50.698214] (-) TimerEvent: {}
+[50.798888] (-) TimerEvent: {}
+[50.900600] (-) TimerEvent: {}
+[51.001312] (-) TimerEvent: {}
+[51.103986] (-) TimerEvent: {}
+[51.204522] (-) TimerEvent: {}
+[51.305561] (-) TimerEvent: {}
+[51.320532] (robot_hokuyo) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/robot/robot_manager.cpp.o\x1b[0m\n'}
+[51.406231] (-) TimerEvent: {}
+[51.506693] (-) TimerEvent: {}
+[51.612132] (-) TimerEvent: {}
+[51.712811] (-) TimerEvent: {}
+[51.813767] (-) TimerEvent: {}
+[51.914312] (-) TimerEvent: {}
+[52.015021] (-) TimerEvent: {}
+[52.115436] (-) TimerEvent: {}
+[52.217416] (-) TimerEvent: {}
+[52.317922] (-) TimerEvent: {}
+[52.420322] (-) TimerEvent: {}
+[52.521440] (-) TimerEvent: {}
+[52.622463] (-) TimerEvent: {}
+[52.723146] (-) TimerEvent: {}
+[52.824237] (-) TimerEvent: {}
+[52.925288] (-) TimerEvent: {}
+[53.029591] (-) TimerEvent: {}
+[53.130001] (-) TimerEvent: {}
+[53.232229] (-) TimerEvent: {}
+[53.332902] (-) TimerEvent: {}
+[53.433598] (-) TimerEvent: {}
+[53.436553] (robot_hokuyo) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/ros/ros_manager.cpp.o\x1b[0m\n'}
+[53.476833] (robot_hokuyo) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/rviz/rviz_manager.cpp.o\x1b[0m\n'}
+[53.536065] (-) TimerEvent: {}
+[53.636451] (-) TimerEvent: {}
+[53.737069] (-) TimerEvent: {}
+[53.840860] (-) TimerEvent: {}
+[53.941280] (-) TimerEvent: {}
+[54.043484] (-) TimerEvent: {}
+[54.144125] (-) TimerEvent: {}
+[54.246798] (-) TimerEvent: {}
+[54.350228] (-) TimerEvent: {}
+[54.452628] (-) TimerEvent: {}
+[54.553237] (-) TimerEvent: {}
+[54.662318] (-) TimerEvent: {}
+[54.762975] (-) TimerEvent: {}
+[54.865871] (-) TimerEvent: {}
+[54.966842] (-) TimerEvent: {}
+[55.069251] (-) TimerEvent: {}
+[55.173988] (-) TimerEvent: {}
+[55.275241] (-) TimerEvent: {}
+[55.375990] (-) TimerEvent: {}
+[55.477161] (-) TimerEvent: {}
+[55.579408] (-) TimerEvent: {}
+[55.680321] (-) TimerEvent: {}
+[55.781115] (-) TimerEvent: {}
+[55.881733] (-) TimerEvent: {}
+[55.984492] (-) TimerEvent: {}
+[56.085602] (-) TimerEvent: {}
+[56.186274] (-) TimerEvent: {}
+[56.287394] (-) TimerEvent: {}
+[56.388784] (-) TimerEvent: {}
+[56.494103] (-) TimerEvent: {}
+[56.594626] (-) TimerEvent: {}
+[56.695590] (-) TimerEvent: {}
+[56.796129] (-) TimerEvent: {}
+[56.896938] (-) TimerEvent: {}
+[56.998974] (-) TimerEvent: {}
+[57.099680] (-) TimerEvent: {}
+[57.200125] (-) TimerEvent: {}
+[57.301029] (-) TimerEvent: {}
+[57.401569] (-) TimerEvent: {}
+[57.504070] (-) TimerEvent: {}
+[57.608227] (-) TimerEvent: {}
+[57.711111] (-) TimerEvent: {}
+[57.813506] (-) TimerEvent: {}
+[57.917382] (-) TimerEvent: {}
+[58.017860] (-) TimerEvent: {}
+[58.125640] (-) TimerEvent: {}
+[58.226308] (-) TimerEvent: {}
+[58.329104] (-) TimerEvent: {}
+[58.436259] (-) TimerEvent: {}
+[58.539370] (-) TimerEvent: {}
+[58.640101] (-) TimerEvent: {}
+[59.228877] (-) TimerEvent: {}
+[59.335439] (-) TimerEvent: {}
+[59.436940] (-) TimerEvent: {}
+[59.537801] (-) TimerEvent: {}
+[60.152056] (-) TimerEvent: {}
+[60.258312] (-) TimerEvent: {}
+[60.359170] (-) TimerEvent: {}
+[60.460494] (-) TimerEvent: {}
+[60.564111] (-) TimerEvent: {}
+[60.873744] (-) TimerEvent: {}
+[60.975859] (-) TimerEvent: {}
+[61.076588] (-) TimerEvent: {}
+[61.178536] (-) TimerEvent: {}
+[61.279168] (-) TimerEvent: {}
+[61.382627] (-) TimerEvent: {}
+[61.483478] (-) TimerEvent: {}
+[61.584669] (-) TimerEvent: {}
+[61.711448] (-) TimerEvent: {}
+[61.812596] (-) TimerEvent: {}
+[61.917835] (-) TimerEvent: {}
+[62.022487] (-) TimerEvent: {}
+[62.125050] (-) TimerEvent: {}
+[62.225610] (-) TimerEvent: {}
+[62.326565] (-) TimerEvent: {}
+[62.430162] (-) TimerEvent: {}
+[62.531061] (-) TimerEvent: {}
+[62.633785] (-) TimerEvent: {}
+[62.876683] (-) TimerEvent: {}
+[62.979108] (-) TimerEvent: {}
+[63.083381] (-) TimerEvent: {}
+[63.185371] (-) TimerEvent: {}
+[63.287664] (-) TimerEvent: {}
+[63.392009] (-) TimerEvent: {}
+[63.494567] (-) TimerEvent: {}
+[63.598928] (-) TimerEvent: {}
+[63.701256] (-) TimerEvent: {}
+[63.802760] (-) TimerEvent: {}
+[65.121061] (-) TimerEvent: {}
+[65.223902] (-) TimerEvent: {}
+[65.324430] (-) TimerEvent: {}
+[65.424896] (-) TimerEvent: {}
+[65.525317] (-) TimerEvent: {}
+[65.625906] (-) TimerEvent: {}
+[65.726321] (-) TimerEvent: {}
+[65.830145] (-) TimerEvent: {}
+[65.933928] (-) TimerEvent: {}
+[66.034861] (-) TimerEvent: {}
+[66.136774] (-) TimerEvent: {}
+[66.237242] (-) TimerEvent: {}
+[66.337829] (-) TimerEvent: {}
+[66.438496] (-) TimerEvent: {}
+[66.541320] (-) TimerEvent: {}
+[66.642032] (-) TimerEvent: {}
+[66.745037] (-) TimerEvent: {}
+[66.849207] (-) TimerEvent: {}
+[66.949774] (-) TimerEvent: {}
+[67.052071] (-) TimerEvent: {}
+[67.152673] (-) TimerEvent: {}
+[67.304833] (-) TimerEvent: {}
+[67.405512] (-) TimerEvent: {}
+[67.508032] (-) TimerEvent: {}
+[67.610439] (-) TimerEvent: {}
+[67.713352] (-) TimerEvent: {}
+[67.813751] (-) TimerEvent: {}
+[67.914227] (-) TimerEvent: {}
+[68.014774] (-) TimerEvent: {}
+[68.227537] (-) TimerEvent: {}
+[68.329744] (-) TimerEvent: {}
+[68.430221] (-) TimerEvent: {}
+[68.534110] (-) TimerEvent: {}
+[68.634676] (-) TimerEvent: {}
+[68.735110] (-) TimerEvent: {}
+[68.851382] (-) TimerEvent: {}
+[68.990785] (-) TimerEvent: {}
+[69.094604] (-) TimerEvent: {}
+[69.230594] (-) TimerEvent: {}
+[69.331356] (-) TimerEvent: {}
+[69.432045] (-) TimerEvent: {}
+[69.532860] (-) TimerEvent: {}
+[69.633559] (-) TimerEvent: {}
+[69.736837] (-) TimerEvent: {}
+[69.837406] (-) TimerEvent: {}
+[69.938019] (-) TimerEvent: {}
+[70.038729] (-) TimerEvent: {}
+[70.139414] (-) TimerEvent: {}
+[70.239885] (-) TimerEvent: {}
+[70.340467] (-) TimerEvent: {}
+[70.442039] (-) TimerEvent: {}
+[70.542569] (-) TimerEvent: {}
+[70.644148] (-) TimerEvent: {}
+[70.744644] (-) TimerEvent: {}
+[70.845082] (-) TimerEvent: {}
+[70.949524] (-) TimerEvent: {}
+[71.050370] (-) TimerEvent: {}
+[71.155076] (-) TimerEvent: {}
+[71.568692] (-) TimerEvent: {}
+[71.670148] (-) TimerEvent: {}
+[71.770859] (-) TimerEvent: {}
+[71.871580] (-) TimerEvent: {}
+[71.972455] (-) TimerEvent: {}
+[72.072918] (-) TimerEvent: {}
+[72.279695] (-) TimerEvent: {}
+[72.380495] (-) TimerEvent: {}
+[72.481018] (-) TimerEvent: {}
+[72.582704] (-) TimerEvent: {}
+[72.684057] (-) TimerEvent: {}
+[72.784923] (-) TimerEvent: {}
+[72.885439] (-) TimerEvent: {}
+[72.986155] (-) TimerEvent: {}
+[73.108507] (-) TimerEvent: {}
+[73.209375] (-) TimerEvent: {}
+[73.312036] (-) TimerEvent: {}
+[73.412597] (-) TimerEvent: {}
+[73.513269] (-) TimerEvent: {}
+[73.615074] (-) TimerEvent: {}
+[73.715891] (-) TimerEvent: {}
+[73.817843] (-) TimerEvent: {}
+[73.918367] (-) TimerEvent: {}
+[74.019096] (-) TimerEvent: {}
+[74.144247] (-) TimerEvent: {}
+[74.244929] (-) TimerEvent: {}
+[74.345549] (-) TimerEvent: {}
+[74.447405] (-) TimerEvent: {}
+[74.548244] (-) TimerEvent: {}
+[74.648949] (-) TimerEvent: {}
+[74.750092] (-) TimerEvent: {}
+[74.850980] (-) TimerEvent: {}
+[74.952245] (-) TimerEvent: {}
+[75.054488] (-) TimerEvent: {}
+[75.216527] (-) TimerEvent: {}
+[75.317047] (-) TimerEvent: {}
+[75.417690] (-) TimerEvent: {}
+[75.518407] (-) TimerEvent: {}
+[75.619345] (-) TimerEvent: {}
+[75.719994] (-) TimerEvent: {}
+[75.822026] (-) TimerEvent: {}
+[75.922771] (-) TimerEvent: {}
+[76.023413] (-) TimerEvent: {}
+[76.125584] (-) TimerEvent: {}
+[76.238978] (-) TimerEvent: {}
+[76.339733] (-) TimerEvent: {}
+[76.441657] (-) TimerEvent: {}
+[76.542285] (-) TimerEvent: {}
+[76.644259] (-) TimerEvent: {}
+[76.744974] (-) TimerEvent: {}
+[76.845797] (-) TimerEvent: {}
+[76.948445] (-) TimerEvent: {}
+[77.049043] (-) TimerEvent: {}
+[77.149702] (-) TimerEvent: {}
+[77.206354] (robot_hokuyo) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding CXX object CMakeFiles/robot_gui.dir/QTApp/robot_gui/slam/slam_manager.cpp.o\x1b[0m\n'}
+[77.250034] (-) TimerEvent: {}
+[77.351642] (-) TimerEvent: {}
+[77.456123] (-) TimerEvent: {}
+[77.557329] (-) TimerEvent: {}
+[77.658274] (-) TimerEvent: {}
+[77.760706] (-) TimerEvent: {}
+[77.861276] (-) TimerEvent: {}
+[77.961818] (-) TimerEvent: {}
+[78.064282] (-) TimerEvent: {}
+[78.201857] (-) TimerEvent: {}
+[78.303149] (-) TimerEvent: {}
+[78.404540] (-) TimerEvent: {}
+[78.507100] (-) TimerEvent: {}
+[78.607886] (-) TimerEvent: {}
+[78.708815] (-) TimerEvent: {}
+[78.809741] (-) TimerEvent: {}
+[78.911885] (-) TimerEvent: {}
+[79.012738] (-) TimerEvent: {}
+[79.113205] (-) TimerEvent: {}
+[79.215542] (-) TimerEvent: {}
+[79.316786] (-) TimerEvent: {}
+[79.417916] (-) TimerEvent: {}
+[79.520213] (-) TimerEvent: {}
+[79.622249] (-) TimerEvent: {}
+[79.723276] (-) TimerEvent: {}
+[79.823861] (-) TimerEvent: {}
+[79.926699] (-) TimerEvent: {}
+[80.027419] (-) TimerEvent: {}
+[80.128273] (-) TimerEvent: {}
+[80.229066] (-) TimerEvent: {}
+[80.329525] (-) TimerEvent: {}
+[80.430825] (-) TimerEvent: {}
+[80.531428] (-) TimerEvent: {}
+[80.632005] (-) TimerEvent: {}
+[80.732900] (-) TimerEvent: {}
+[80.833871] (-) TimerEvent: {}
+[80.934894] (-) TimerEvent: {}
+[81.036126] (-) TimerEvent: {}
+[81.511992] (-) TimerEvent: {}
+[81.532014] (robot_hokuyo) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable robot_gui\x1b[0m\n'}
+[81.612913] (-) TimerEvent: {}
+[81.714010] (-) TimerEvent: {}
+[81.814994] (-) TimerEvent: {}
+[81.915608] (-) TimerEvent: {}
+[82.016861] (-) TimerEvent: {}
+[82.117953] (-) TimerEvent: {}
+[82.219198] (-) TimerEvent: {}
+[82.319868] (-) TimerEvent: {}
+[82.420819] (-) TimerEvent: {}
+[82.521630] (-) TimerEvent: {}
+[82.622783] (-) TimerEvent: {}
+[83.081634] (-) TimerEvent: {}
+[83.210406] (-) TimerEvent: {}
+[83.311692] (-) TimerEvent: {}
+[83.414790] (-) TimerEvent: {}
+[83.515283] (-) TimerEvent: {}
+[83.616808] (-) TimerEvent: {}
+[83.717721] (-) TimerEvent: {}
+[83.818358] (-) TimerEvent: {}
+[83.919100] (-) TimerEvent: {}
+[84.020140] (-) TimerEvent: {}
+[84.200528] (-) TimerEvent: {}
+[84.648694] (-) TimerEvent: {}
+[84.756859] (-) TimerEvent: {}
+[84.860084] (-) TimerEvent: {}
+[84.960836] (-) TimerEvent: {}
+[85.062157] (-) TimerEvent: {}
+[85.163196] (-) TimerEvent: {}
+[85.263822] (-) TimerEvent: {}
+[85.365263] (-) TimerEvent: {}
+[85.466426] (-) TimerEvent: {}
+[85.567316] (-) TimerEvent: {}
+[85.668300] (-) TimerEvent: {}
+[85.769585] (-) TimerEvent: {}
+[86.231016] (-) TimerEvent: {}
+[86.333770] (-) TimerEvent: {}
+[86.434896] (-) TimerEvent: {}
+[86.535758] (-) TimerEvent: {}
+[86.636851] (-) TimerEvent: {}
+[86.737485] (-) TimerEvent: {}
+[86.838730] (-) TimerEvent: {}
+[86.941287] (-) TimerEvent: {}
+[87.042338] (-) TimerEvent: {}
+[87.264486] (-) TimerEvent: {}
+[87.365498] (-) TimerEvent: {}
+[87.800410] (-) TimerEvent: {}
+[87.821604] (robot_hokuyo) StdoutLine: {'line': b'[100%] Built target robot_gui\n'}
+[87.840987] (robot_hokuyo) CommandEnded: {'returncode': 0}
+[87.841423] (robot_hokuyo) JobProgress: {'identifier': 'robot_hokuyo', 'progress': 'install'}
+[87.841456] (robot_hokuyo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lac/ros2_ws2/build/robot_hokuyo'], 'cwd': '/home/lac/ros2_ws2/build/robot_hokuyo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'lac'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lac'), ('OLDPWD', '/home/lac'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '1170'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lac'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lac'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lac-virtual-machine:@/tmp/.ICE-unix/1117,unix/lac-virtual-machine:/tmp/.ICE-unix/1117'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/624d5abe_7282_4d5d_b489_e2dca0ef339d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KPD3P3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.140'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lac/ros2_ws2/build/robot_hokuyo'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[87.851409] (robot_hokuyo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[87.853552] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/publish_lidar\n'}
+[87.855890] (robot_hokuyo) StdoutLine: {'line': b'-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/publish_lidar" to ""\n'}
+[87.857603] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/tcp_client\n'}
+[87.860446] (robot_hokuyo) StdoutLine: {'line': b'-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/tcp_client" to ""\n'}
+[87.861690] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/fake_odom\n'}
+[87.867155] (robot_hokuyo) StdoutLine: {'line': b'-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/fake_odom" to ""\n'}
+[87.868854] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/robot_gui\n'}
+[87.875233] (robot_hokuyo) StdoutLine: {'line': b'-- Set runtime path of "/home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/robot_gui" to ""\n'}
+[87.875453] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/load_map.py\n'}
+[87.875597] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/a_star.py\n'}
+[87.875675] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/lib/robot_hokuyo/AStar_Navigation.py\n'}
+[87.876349] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/urdf\n'}
+[87.876799] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/urdf/Final_Assembly2.xacro\n'}
+[87.877007] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes\n'}
+[87.877572] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/right_wheel.STL\n'}
+[87.881469] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/base_link.STL\n'}
+[87.901029] (-) TimerEvent: {}
+[87.914228] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/front_caster.STL\n'}
+[87.914929] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/laser_link.STL\n'}
+[87.917082] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/left_wheel.STL\n'}
+[87.921198] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/meshes/back_caster.STL\n'}
+[87.921959] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch\n'}
+[87.922574] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch/gazebo.launch.py\n'}
+[87.922852] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/launch/display.launch.py\n'}
+[87.923147] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/rviz\n'}
+[87.923738] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/rviz/display.rviz\n'}
+[87.923951] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps\n'}
+[87.924493] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/my_map_save.pgm\n'}
+[87.924743] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/config_map\n'}
+[87.925219] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/config_map/test.txt\n'}
+[87.925447] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/my_map_serial.data\n'}
+[87.927349] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/maps/my_map_save.yaml\n'}
+[87.928369] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/package_run_dependencies/robot_hokuyo\n'}
+[87.929539] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/parent_prefix_path/robot_hokuyo\n'}
+[87.930377] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/ament_prefix_path.sh\n'}
+[87.930676] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/ament_prefix_path.dsv\n'}
+[87.931044] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/path.sh\n'}
+[87.931355] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/environment/path.dsv\n'}
+[87.931703] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.bash\n'}
+[87.931948] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.sh\n'}
+[87.932115] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.zsh\n'}
+[87.932220] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/local_setup.dsv\n'}
+[87.932358] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/package.dsv\n'}
+[87.933162] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/ament_index/resource_index/packages/robot_hokuyo\n'}
+[87.933839] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/cmake/robot_hokuyoConfig.cmake\n'}
+[87.935641] (robot_hokuyo) StdoutLine: {'line': b'-- Up-to-date: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/cmake/robot_hokuyoConfig-version.cmake\n'}
+[87.935965] (robot_hokuyo) StdoutLine: {'line': b'-- Installing: /home/lac/ros2_ws2/install/robot_hokuyo/share/robot_hokuyo/package.xml\n'}
+[87.937994] (robot_hokuyo) CommandEnded: {'returncode': 0}
+[87.962301] (robot_hokuyo) JobEnded: {'identifier': 'robot_hokuyo', 'rc': 0}
+[87.964336] (-) EventReactorShutdown: {}

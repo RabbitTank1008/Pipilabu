@@ -1,0 +1,23 @@
+[0.025s] Invoking command in '/home/lac/ros2_ws2/build/t265_pose_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2
+[0.118s] [35m[1mConsolidate compiler generated dependencies of target pose[0m
+[0.166s] [ 50%] [32mBuilding CXX object CMakeFiles/pose.dir/src/pose.cpp.o[0m
+[4.739s] [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:[m[K In member function ‘[01m[Kvoid PoseTfPublisher::loop()[m[K’:
+[4.740s] [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:46:52:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krs2::pipeline::poll_for_frames()[m[K’
+[4.740s]    46 |                 auto frames = [01;31m[Kpipe_.poll_for_frames()[m[K;  // non‑blocking
+[4.743s]       |                               [01;31m[K~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[4.745s] In file included from [01m[K/usr/local/include/librealsense2/rs.hpp:15[m[K,
+[4.745s]                  from [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:1[m[K:
+[4.746s] [01m[K/usr/local/include/librealsense2/hpp/rs_pipeline.hpp:533:14:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool rs2::pipeline::poll_for_frames(rs2::frameset*) const[m[K’
+[4.746s]   533 |         bool [01;36m[Kpoll_for_frames[m[K(frameset* f) const
+[4.746s]       |              [01;36m[K^~~~~~~~~~~~~~~[m[K
+[4.746s] [01m[K/usr/local/include/librealsense2/hpp/rs_pipeline.hpp:533:14:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[4.747s] [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:48:54:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[4.747s]    48 |                     auto pose = pf.as<rs2::pose_frame[01;31m[K>[m[K().get_pose_data();
+[4.747s]       |                                                      [01;31m[K^[m[K
+[4.747s] [01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:48:56:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+[4.748s]    48 |                     auto pose = pf.as<rs2::pose_frame>([01;31m[K)[m[K.get_pose_data();
+[4.748s]       |                                                        [01;31m[K^[m[K
+[6.222s] gmake[2]: *** [CMakeFiles/pose.dir/build.make:76: CMakeFiles/pose.dir/src/pose.cpp.o] Error 1
+[6.223s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pose.dir/all] Error 2
+[6.223s] gmake: *** [Makefile:146: all] Error 2
+[6.228s] Invoked command in '/home/lac/ros2_ws2/build/t265_pose_publisher' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/t265_pose_publisher -- -j2 -l2

@@ -1,0 +1,7 @@
+[01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:[m[K In member function ‘[01m[Kvoid PosePublisher::process_pose_data(const rs2::pose_frame&)[m[K’:
+[01m[K/home/lac/ros2_ws2/src/t265_pose_publisher/src/pose.cpp:114:35:[m[K [01;31m[Kerror: [m[K‘[01m[KgetYaw[m[K’ is not a member of ‘[01m[Ktf2[m[K’
+  114 |                 double yaw = tf2::[01;31m[KgetYaw[m[K(odom_msg.pose.pose.orientation);
+      |                                   [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pose.dir/build.make:76: CMakeFiles/pose.dir/src/pose.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pose.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

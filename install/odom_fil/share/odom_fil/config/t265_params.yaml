@@ -1,0 +1,11 @@
+/camera/camera:
+  ros__parameters:
+    enable_pose: true
+    enable_fisheye1: true
+    enable_fisheye2: true
+    publish_tf: true
+    # Đây mới là nơi quy định tên frame chính xác của T265
+    tracking_module:
+      odom_frame_id: "odom"
+      pose_frame_id: "camera_link"
+      base_frame_id: "camera_link"

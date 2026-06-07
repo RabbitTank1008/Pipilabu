@@ -1,0 +1,6 @@
+[01m[K/home/lac/ros2_ws2/src/robot_hokuyo/src/publish_lidar.cpp:22:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid print_data(urg_t*, long int*, int, long int)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+   22 | static void [01;35m[Kprint_data[m[K(urg_t *urg, long data[], int data_n, long time_stamp)
+      |             [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/lac/ros2_ws2/src/robot_hokuyo/include/lidar_hokuyo/c/urg_sensor.c:1349:8:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+ 1349 | static [01;35m[Kconst[m[K int receive_II_command_response(urg_t *urg,
+      |        [01;35m[K^~~~~[m[K

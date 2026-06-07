@@ -1,0 +1,26 @@
+[0.039s] Invoking command in '/home/lac/ros2_ws2/build/odom_fil': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/odom_fil -- -j2 -l2
+[0.153s] Invoked command in '/home/lac/ros2_ws2/build/odom_fil' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/odom_fil -- -j2 -l2
+[0.178s] Invoking command in '/home/lac/ros2_ws2/build/odom_fil': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/odom_fil
+[0.193s] -- Install configuration: ""
+[0.194s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/config
+[0.194s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/config/t265_params.yaml
+[0.195s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/config/ekf.yaml
+[0.195s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/launch
+[0.195s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/launch/odomfilter_launch.py
+[0.195s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/launch/t265_odom_rviz.launch.py
+[0.195s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/ament_index/resource_index/package_run_dependencies/odom_fil
+[0.196s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/ament_index/resource_index/parent_prefix_path/odom_fil
+[0.196s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/environment/ament_prefix_path.sh
+[0.196s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/environment/ament_prefix_path.dsv
+[0.196s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/environment/path.sh
+[0.197s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/environment/path.dsv
+[0.197s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/local_setup.bash
+[0.197s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/local_setup.sh
+[0.197s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/local_setup.zsh
+[0.198s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/local_setup.dsv
+[0.198s] -- Installing: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/package.dsv
+[0.201s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/ament_index/resource_index/packages/odom_fil
+[0.201s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/cmake/odom_filConfig.cmake
+[0.201s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/cmake/odom_filConfig-version.cmake
+[0.202s] -- Up-to-date: /home/lac/ros2_ws2/install/odom_fil/share/odom_fil/package.xml
+[0.203s] Invoked command in '/home/lac/ros2_ws2/build/odom_fil' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/odom_fil

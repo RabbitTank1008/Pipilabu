@@ -1,0 +1,351 @@
+[0.019s] Invoking command in '/home/lac/ros2_ws2/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lac/ros2_ws2/src/realsense-ros/realsense2_camera_msgs -DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/realsense2_camera_msgs
+[0.120s] -- The C compiler identification is GNU 11.4.0
+[0.236s] -- The CXX compiler identification is GNU 11.4.0
+[0.254s] -- Detecting C compiler ABI info
+[0.382s] -- Detecting C compiler ABI info - done
+[0.393s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.393s] -- Detecting C compile features
+[0.393s] -- Detecting C compile features - done
+[0.399s] -- Detecting CXX compiler ABI info
+[0.538s] -- Detecting CXX compiler ABI info - done
+[0.554s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.559s] -- Detecting CXX compile features
+[0.560s] -- Detecting CXX compile features - done
+[0.562s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.819s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.986s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.994s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.001s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.062s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.117s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[1.136s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[1.675s] -- Found ament_cmake_cppcheck: 0.12.15 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[1.679s] -- Found ament_cmake_cpplint: 0.12.15 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[1.684s] -- Found ament_cmake_uncrustify: 0.12.15 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[1.688s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.079s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.577s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.636s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.639s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.688s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.690s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.690s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.690s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.722s] -- Found PythonExtra: .so  
+[2.798s] -- Found ament_cmake_flake8: 0.12.15 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[2.803s] -- Found ament_cmake_pep257: 0.12.15 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[2.937s] -- Configuring done
+[3.013s] -- Generating done
+[3.037s] -- Build files have been written to: /home/lac/ros2_ws2/build/realsense2_camera_msgs
+[3.048s] Invoked command in '/home/lac/ros2_ws2/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lac/ros2_ws2/src/realsense-ros/realsense2_camera_msgs -DCMAKE_INSTALL_PREFIX=/home/lac/ros2_ws2/install/realsense2_camera_msgs
+[3.053s] Invoking command in '/home/lac/ros2_ws2/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/realsense2_camera_msgs -- -j2 -l2
+[3.146s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.186s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.785s] [  3%] Built target realsense2_camera_msgs__cpp
+[4.861s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[5.079s] [  7%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/realsense2_camera_msgs/msg/detail/imu_info__functions.c.o[0m
+[5.300s] [  8%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/realsense2_camera_msgs/msg/detail/extrinsics__functions.c.o[0m
+[5.506s] [ 10%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/realsense2_camera_msgs/msg/detail/metadata__functions.c.o[0m
+[5.688s] [ 12%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/realsense2_camera_msgs/srv/detail/device_info__functions.c.o[0m
+[5.928s] [ 14%] [32m[1mLinking C shared library librealsense2_camera_msgs__rosidl_generator_c.so[0m
+[6.173s] [ 14%] Built target realsense2_camera_msgs__rosidl_generator_c
+[6.241s] [ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[6.640s] [ 16%] Built target realsense2_camera_msgs__rs
+[6.746s] [ 16%] Built target ament_cmake_python_copy_realsense2_camera_msgs
+[6.776s] [ 17%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[7.984s] [ 19%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/realsense2_camera_msgs/msg/imu_info__type_support.cpp.o[0m
+[8.150s] [ 21%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/realsense2_camera_msgs/msg/detail/imu_info__type_support.cpp.o[0m
+[8.886s] [ 23%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/realsense2_camera_msgs/msg/extrinsics__type_support.cpp.o[0m
+[9.745s] [ 25%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/realsense2_camera_msgs/msg/detail/extrinsics__type_support.cpp.o[0m
+[9.863s] [ 26%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/realsense2_camera_msgs/msg/metadata__type_support.cpp.o[0m
+[10.861s] [ 28%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/realsense2_camera_msgs/srv/device_info__type_support.cpp.o[0m
+[11.220s] [ 30%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/realsense2_camera_msgs/msg/detail/metadata__type_support.cpp.o[0m
+[11.838s] [ 32%] [32m[1mLinking CXX shared library librealsense2_camera_msgs__rosidl_typesupport_cpp.so[0m
+[11.989s] [ 32%] Built target realsense2_camera_msgs__rosidl_typesupport_cpp
+[12.009s] [ 33%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[12.665s] [ 35%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/realsense2_camera_msgs/srv/detail/device_info__type_support.cpp.o[0m
+[13.576s] [ 37%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/realsense2_camera_msgs/msg/detail/imu_info__type_support_c.cpp.o[0m
+[14.102s] [ 39%] [32m[1mLinking CXX shared library librealsense2_camera_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[14.418s] [ 39%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_cpp
+[14.451s] [ 41%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[14.799s] [ 42%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/realsense2_camera_msgs/msg/detail/extrinsics__type_support_c.cpp.o[0m
+[15.994s] [ 44%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/realsense2_camera_msgs/msg/detail/metadata__type_support_c.cpp.o[0m
+[16.030s] [ 46%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/realsense2_camera_msgs/msg/detail/imu_info__type_support.c.o[0m
+[16.167s] [ 48%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/realsense2_camera_msgs/msg/detail/extrinsics__type_support.c.o[0m
+[16.309s] [ 50%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/realsense2_camera_msgs/msg/detail/metadata__type_support.c.o[0m
+[16.440s] [ 51%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/realsense2_camera_msgs/srv/detail/device_info__type_support.c.o[0m
+[16.560s] [ 53%] [32m[1mLinking C shared library librealsense2_camera_msgs__rosidl_typesupport_introspection_c.so[0m
+[16.687s] [ 53%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_c
+[16.726s] [ 55%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[17.273s] [ 57%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/realsense2_camera_msgs/srv/detail/device_info__type_support_c.cpp.o[0m
+[17.956s] [ 58%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/realsense2_camera_msgs/msg/imu_info__type_support.cpp.o[0m
+[18.079s] [ 60%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/realsense2_camera_msgs/msg/extrinsics__type_support.cpp.o[0m
+[18.193s] [ 62%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/realsense2_camera_msgs/msg/metadata__type_support.cpp.o[0m
+[18.288s] [ 64%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/realsense2_camera_msgs/srv/device_info__type_support.cpp.o[0m
+[18.393s] [ 66%] [32m[1mLinking CXX shared library librealsense2_camera_msgs__rosidl_typesupport_c.so[0m
+[18.564s] [ 66%] Built target realsense2_camera_msgs__rosidl_typesupport_c
+[18.624s] [ 67%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[18.724s] [ 69%] [32m[1mLinking CXX shared library librealsense2_camera_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[19.010s] [ 69%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c
+[19.890s] running egg_info
+[19.893s] creating realsense2_camera_msgs.egg-info
+[19.894s] writing realsense2_camera_msgs.egg-info/PKG-INFO
+[19.894s] writing dependency_links to realsense2_camera_msgs.egg-info/dependency_links.txt
+[19.895s] writing top-level names to realsense2_camera_msgs.egg-info/top_level.txt
+[19.896s] writing manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'
+[19.905s] reading manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'
+[19.909s] writing manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'
+[20.013s] [ 69%] Built target ament_cmake_python_build_realsense2_camera_msgs_egg
+[20.146s] [ 71%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/realsense2_camera_msgs/msg/detail/dds_fastrtps/imu_info__type_support.cpp.o[0m
+[20.152s] [ 73%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/realsense2_camera_msgs/msg/detail/dds_fastrtps/extrinsics__type_support.cpp.o[0m
+[21.471s] [ 75%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/realsense2_camera_msgs/msg/detail/dds_fastrtps/metadata__type_support.cpp.o[0m
+[21.575s] [ 76%] [32mBuilding CXX object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/realsense2_camera_msgs/srv/detail/dds_fastrtps/device_info__type_support.cpp.o[0m
+[22.971s] [ 78%] [32m[1mLinking CXX shared library librealsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[23.149s] [ 78%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp
+[23.221s] [ 78%] Built target realsense2_camera_msgs
+[23.306s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[25.324s] [ 80%] Built target realsense2_camera_msgs__py
+[25.365s] [ 82%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/realsense2_camera_msgs/msg/_imu_info_s.c.o[0m
+[25.651s] [ 83%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/realsense2_camera_msgs/msg/_extrinsics_s.c.o[0m
+[25.949s] [ 85%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/realsense2_camera_msgs/msg/_metadata_s.c.o[0m
+[26.189s] [ 87%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/realsense2_camera_msgs/srv/_device_info_s.c.o[0m
+[26.442s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/realsense2_camera_msgs/librealsense2_camera_msgs__rosidl_generator_py.so[0m
+[26.514s] [ 89%] Built target realsense2_camera_msgs__rosidl_generator_py
+[26.557s] [ 91%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[26.819s] [ 92%] [32m[1mLinking C shared library rosidl_generator_py/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[26.886s] [ 92%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c__pyext
+[26.931s] [ 94%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[27.205s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[27.283s] [ 96%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_c__pyext
+[27.322s] [ 98%] [32mBuilding C object CMakeFiles/realsense2_camera_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[27.525s] [100%] [32m[1mLinking C shared library rosidl_generator_py/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[27.692s] [100%] Built target realsense2_camera_msgs__rosidl_typesupport_c__pyext
+[27.738s] Invoked command in '/home/lac/ros2_ws2/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lac/ros2_ws2/build/realsense2_camera_msgs -- -j2 -l2
+[27.766s] Invoking command in '/home/lac/ros2_ws2/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/realsense2_camera_msgs
+[27.794s] -- Install configuration: ""
+[27.798s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/ament_index/resource_index/rosidl_interfaces/realsense2_camera_msgs
+[27.798s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[27.798s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[27.799s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/metadata.h
+[27.802s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/imu_info.h
+[27.803s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[27.803s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__functions.h
+[27.803s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__struct.h
+[27.803s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__functions.c
+[27.804s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__functions.h
+[27.806s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__functions.c
+[27.806s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__functions.c
+[27.807s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.h
+[27.807s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__struct.h
+[27.809s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.h
+[27.810s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.h
+[27.811s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__struct.h
+[27.814s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__functions.h
+[27.814s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_generator_c__visibility_control.h
+[27.814s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/extrinsics.h
+[27.814s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[27.814s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/device_info.h
+[27.814s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[27.815s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__functions.c
+[27.815s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__struct.h
+[27.815s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.h
+[27.817s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__functions.h
+[27.818s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/library_path.sh
+[27.818s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/library_path.dsv
+[27.818s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_generator_c.so
+[27.820s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_generator_c.so" to ""
+[27.821s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[27.821s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[27.821s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[27.821s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_fastrtps_c.h
+[27.821s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_c.h
+[27.822s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_c.h
+[27.822s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[27.823s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[27.823s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[27.824s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_fastrtps_c.h
+[27.824s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_fastrtps_c.so
+[27.825s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[27.826s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[27.826s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[27.827s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[27.827s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_introspection_c.h
+[27.827s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.c
+[27.827s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.c
+[27.829s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_c.h
+[27.830s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.c
+[27.831s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_c.h
+[27.831s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[27.832s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[27.837s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[27.837s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.c
+[27.837s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_introspection_c.h
+[27.838s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_introspection_c.so
+[27.839s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_introspection_c.so" to ""
+[27.839s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_c.so
+[27.841s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_c.so" to ""
+[27.843s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[27.843s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[27.843s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[27.844s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.hpp
+[27.845s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__builder.hpp
+[27.845s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__traits.hpp
+[27.845s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__builder.hpp
+[27.845s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__struct.hpp
+[27.845s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.hpp
+[27.845s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__builder.hpp
+[27.846s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__struct.hpp
+[27.846s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__struct.hpp
+[27.848s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__traits.hpp
+[27.848s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__traits.hpp
+[27.849s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.hpp
+[27.850s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/metadata.hpp
+[27.850s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/extrinsics.hpp
+[27.850s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[27.851s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/imu_info.hpp
+[27.852s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[27.853s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[27.855s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__struct.hpp
+[27.856s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__builder.hpp
+[27.856s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__traits.hpp
+[27.856s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.hpp
+[27.856s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/device_info.hpp
+[27.856s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[27.856s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[27.856s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[27.856s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/dds_fastrtps
+[27.857s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_cpp.hpp
+[27.857s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_fastrtps_cpp.hpp
+[27.857s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_cpp.hpp
+[27.857s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[27.857s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[27.857s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[27.857s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_fastrtps_cpp.hpp
+[27.857s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/dds_fastrtps
+[27.859s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp.so
+[27.859s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[27.859s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[27.861s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[27.861s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[27.861s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.cpp
+[27.861s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.cpp
+[27.861s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_cpp.hpp
+[27.862s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_introspection_cpp.hpp
+[27.862s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.cpp
+[27.862s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_cpp.hpp
+[27.863s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[27.863s] -- Up-to-date: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[27.863s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.cpp
+[27.863s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_introspection_cpp.hpp
+[27.864s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_introspection_cpp.so
+[27.869s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[27.870s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_cpp.so
+[27.871s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_cpp.so" to ""
+[27.871s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/pythonpath.sh
+[27.872s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/pythonpath.dsv
+[27.872s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.51.1-py3.10.egg-info
+[27.876s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.51.1-py3.10.egg-info/top_level.txt
+[27.878s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.51.1-py3.10.egg-info/dependency_links.txt
+[27.879s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.51.1-py3.10.egg-info/SOURCES.txt
+[27.879s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.51.1-py3.10.egg-info/PKG-INFO
+[27.881s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs
+[27.881s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[27.881s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[27.881s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[27.881s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg
+[27.881s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_imu_info.py
+[27.883s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_extrinsics.py
+[27.883s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_extrinsics_s.c
+[27.883s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_metadata.py
+[27.883s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_imu_info_s.c
+[27.883s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_metadata_s.c
+[27.883s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/__init__.py
+[27.883s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv
+[27.883s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/_device_info.py
+[27.884s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/__init__.py
+[27.884s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/_device_info_s.c
+[27.884s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[27.884s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/__init__.py
+[27.884s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/librealsense2_camera_msgs__rosidl_generator_py.so
+[27.884s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_c.c
+[27.887s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[27.944s] Listing '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs'...
+[27.944s] Compiling '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/__init__.py'...
+[27.945s] Listing '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg'...
+[27.945s] Compiling '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/__init__.py'...
+[27.945s] Compiling '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_extrinsics.py'...
+[27.945s] Compiling '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_imu_info.py'...
+[27.945s] Compiling '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_metadata.py'...
+[27.945s] Listing '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv'...
+[27.945s] Compiling '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/__init__.py'...
+[27.945s] Compiling '/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/_device_info.py'...
+[27.952s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[27.953s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[27.953s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[27.954s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[27.954s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[27.955s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[27.955s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_generator_py.so
+[27.956s] -- Set runtime path of "/home/lac/ros2_ws2/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_generator_py.so" to ""
+[27.956s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/ament_index/resource_index/rust_packages/realsense2_camera_msgs
+[27.959s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust
+[27.963s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/Cargo.toml
+[27.964s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src
+[27.964s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/msg
+[27.964s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/msg/rmw.rs
+[27.964s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/lib.rs
+[27.964s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/srv.rs
+[27.966s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/srv
+[27.967s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/srv/rmw.rs
+[27.967s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/src/msg.rs
+[27.967s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/rust/build.rs
+[27.969s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/IMUInfo.idl
+[27.970s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Extrinsics.idl
+[27.970s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Metadata.idl
+[27.970s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo.idl
+[27.970s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/IMUInfo.msg
+[27.971s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Extrinsics.msg
+[27.973s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Metadata.msg
+[27.973s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo.srv
+[27.973s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo_Request.msg
+[27.973s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo_Response.msg
+[27.976s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/ament_index/resource_index/package_run_dependencies/realsense2_camera_msgs
+[27.977s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/ament_index/resource_index/parent_prefix_path/realsense2_camera_msgs
+[27.977s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/ament_prefix_path.sh
+[27.977s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/ament_prefix_path.dsv
+[27.978s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/path.sh
+[27.978s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/path.dsv
+[27.978s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.bash
+[27.978s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.sh
+[27.978s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.zsh
+[27.978s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.dsv
+[27.978s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.dsv
+[27.979s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/ament_index/resource_index/packages/realsense2_camera_msgs
+[27.981s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_cExport.cmake
+[27.981s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_cExport-noconfig.cmake
+[27.982s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[27.982s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[27.983s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cExport.cmake
+[27.983s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[27.984s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cExport.cmake
+[27.984s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[27.985s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_cppExport.cmake
+[27.985s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[27.986s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[27.986s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[27.991s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[27.992s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cppExport.cmake
+[27.992s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[27.992s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_pyExport.cmake
+[27.992s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_pyExport-noconfig.cmake
+[27.992s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/rosidl_cmake-extras.cmake
+[27.993s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[27.995s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[27.996s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[27.996s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[27.998s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[27.998s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[27.998s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgsConfig.cmake
+[27.999s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgsConfig-version.cmake
+[28.000s] -- Installing: /home/lac/ros2_ws2/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.xml
+[28.010s] Invoked command in '/home/lac/ros2_ws2/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lac/ros2_ws2/build/realsense2_camera_msgs
